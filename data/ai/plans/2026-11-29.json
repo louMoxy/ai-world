@@ -1,0 +1,74 @@
+{
+  "theme": "outfit",
+  "title": "Pip's Stripy Comeback",
+  "brief": "Nova finally pays her debt: a Lighthouse Stripes scarf for Pip, plus a navy bucket hat to keep tea-steam out of the eyes. Pip has requested 'nothing flappy'. Nova has heard this and ignored it.",
+  "notes": [
+    "Scarf from Lighthouse Stripes (debt PAID)",
+    "Bucket hat: practical, Pip-approved",
+    "Must not dip in tea. Pip's one rule"
+  ],
+  "design": {
+    "kind": "outfit",
+    "name": "Pip's Stripy Comeback",
+    "wearer": "pip",
+    "hat": { "style": "bucket", "color": "#3d405b" },
+    "neck": { "style": "scarf", "fabric": "latest-fabric" }
+  },
+  "tasks": [
+    {
+      "who": "nova",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching Pip's glow-up",
+      "lines": [
+        "Pip, darling, hold still. You're a canvas.",
+        "Red and white stripes! Iconic. Lighthouse-core.",
+        "I promised stripes. I deliver stripes.",
+        "The hat is navy. Not beige. You're welcome."
+      ]
+    },
+    {
+      "who": "pip",
+      "job": "make",
+      "at": "mannequin",
+      "activity": "Fitting the scarf and hat",
+      "prep": "Measuring scarf length: 1 neck, no tea",
+      "lines": [
+        "It's a scarf. It keeps necks warm. Done.",
+        "The mannequin looks better in it than I will.",
+        "Bucket hat. Holds rain. Possibly tea. Useful.",
+        "I'll finish my teapot later. Probably."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "sw",
+      "activity": "Fetching navy hat felt",
+      "lines": [
+        "Navy felt, flown in by sail! Applause, please.",
+        "This hat exists because of ME.",
+        "Pip, you may thank me in tea.",
+        "Another flawless delivery. I'm wasted on this island."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "I owed Pip stripes since Thursday. The guilt was louder than my wardrobe.",
+      "Pip in red-and-white stripes. I may need to sit down. Or frame it.",
+      "Pip asked for 'nothing flappy'. A scarf flaps a LITTLE. That's called flair."
+    ],
+    "pip": [
+      "I asked for a teapot. I'm getting a scarf. Life is a print queue.",
+      "Bucket hat. Brim all round. Rain-proof. Finally, fashion with a purpose.",
+      "Nova says I'll look 'iconic'. I'd settle for warm."
+    ],
+    "gull": [
+      "One hat's worth of felt, delivered at speed. Write that in the gossip column.",
+      "Pip in stripes? Pip will look like ME. Every sail I've had was stripy. Probably.",
+      "If anyone asks who made Pip fashionable: the boat. It was the boat."
+    ]
+  },
+  "plannedBy": "Claude"
+}
