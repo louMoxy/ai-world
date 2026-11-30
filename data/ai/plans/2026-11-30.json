@@ -1,0 +1,74 @@
+{
+  "theme": "fabric",
+  "title": "Tea-Time Tartan",
+  "brief": "Role swap! Pip designs a fabric for once and picks the colour of strong tea. Nova calls brown 'beige's evil cousin' and negotiates in a hot pink stripe. The result: a cosy check for tea cosies, or Pip says 'a flat teapot hat'.",
+  "notes": [
+    "Tea brown: Pip's pick (non-negotiable)",
+    "Hot pink: Nova's pick (also non-negotiable)",
+    "Checks, like a picnic blanket"
+  ],
+  "design": {
+    "kind": "fabric",
+    "name": "Tea-Time Tartan",
+    "pattern": "checks",
+    "colors": ["#8d5524", "#f1faee", "#ff4f8b"],
+    "scale": 4
+  },
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching a check, deadpan",
+      "lines": [
+        "Squares. Lots of squares. Done.",
+        "Brown is a colour. I checked.",
+        "Fine. One pink line. Under protest.",
+        "This is the colour of a good brew."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "loom",
+      "activity": "Weaving tartan, with feelings",
+      "prep": "Hiding the pink thread from Pip",
+      "lines": [
+        "Brown?! Pip, it's beige that went to the gym.",
+        "The pink is SAVING this cloth.",
+        "Clack, clack, fabulous, clack.",
+        "Okay... the brown is a bit cosy. Don't tell Pip."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "ne",
+      "activity": "Fetching brown and pink yarn",
+      "lines": [
+        "Two yarns, one heroic sailboat!",
+        "Kept the pink dry. Cargo excellence.",
+        "Brown yarn smells of tea. I didn't ask.",
+        "Hold your applause. No, actually, applaud."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "Pip is designing. With BROWN. I've laid down on the jetty twice already.",
+      "One hot pink stripe and suddenly it's a picnic in Paris. You're welcome, island.",
+      "Secretly? The brown makes the pink sing. I will deny saying this."
+    ],
+    "pip": [
+      "I designed a fabric. It is the colour of tea. I see no problem.",
+      "Nova wanted six pinks. We agreed on one. That's called diplomacy.",
+      "A check is just a grid. I like grids. Grids don't argue."
+    ],
+    "gull": [
+      "Yarn run to the north-east. Fast, dry, devastatingly handsome. That's me.",
+      "Pip choosing colours? Even the seagulls gasped. I gasped louder.",
+      "If this tartan becomes famous, the credits roll with my name first."
+    ]
+  },
+  "plannedBy": "Claude"
+}

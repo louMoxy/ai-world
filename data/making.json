@@ -1,98 +1,83 @@
 {
   "day": {
-    "id": "2026-11-29-6",
-    "number": 6,
-    "date": "2026-11-29",
-    "title": "Pip's Stripy Comeback",
-    "brief": "Nova finally pays her debt: a Lighthouse Stripes scarf for Pip, plus a navy bucket hat to keep tea-steam out of the eyes. Pip has requested 'nothing flappy'. Nova has heard this and ignored it.",
+    "id": "2026-11-30-7",
+    "number": 7,
+    "date": "2026-11-30",
+    "title": "Tea-Time Tartan",
+    "brief": "Role swap! Pip designs a fabric for once and picks the colour of strong tea. Nova calls brown 'beige's evil cousin' and negotiates in a hot pink stripe. The result: a cosy check for tea cosies, or Pip says 'a flat teapot hat'.",
     "notes": [
-      "Scarf from Lighthouse Stripes (debt PAID)",
-      "Bucket hat: practical, Pip-approved",
-      "Must not dip in tea. Pip's one rule"
+      "Tea brown: Pip's pick (non-negotiable)",
+      "Hot pink: Nova's pick (also non-negotiable)",
+      "Checks, like a picnic blanket"
     ],
     "design": {
-      "kind": "outfit",
-      "name": "Pip's Stripy Comeback",
-      "wearer": "pip",
-      "hat": {
-        "style": "bucket",
-        "color": "#3d405b"
-      },
-      "neck": {
-        "style": "scarf",
-        "fabric": {
-          "kind": "fabric",
-          "name": "Lighthouse Stripes",
-          "pattern": "stripes",
-          "colors": [
-            "#e63946",
-            "#f1faee",
-            "#3d405b"
-          ],
-          "scale": 3
-        }
-      }
+      "kind": "fabric",
+      "name": "Tea-Time Tartan",
+      "pattern": "checks",
+      "colors": [
+        "#8d5524",
+        "#f1faee",
+        "#ff4f8b"
+      ],
+      "scale": 4
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching Pip's glow-up",
+        "activity": "Sketching a check, deadpan",
         "lines": [
-          "Pip, darling, hold still. You're a canvas.",
-          "Red and white stripes! Iconic. Lighthouse-core.",
-          "I promised stripes. I deliver stripes.",
-          "The hat is navy. Not beige. You're welcome."
+          "Squares. Lots of squares. Done.",
+          "Brown is a colour. I checked.",
+          "Fine. One pink line. Under protest.",
+          "This is the colour of a good brew."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "mannequin",
-        "activity": "Fitting the scarf and hat",
-        "prep": "Measuring scarf length: 1 neck, no tea",
+        "at": "loom",
+        "activity": "Weaving tartan, with feelings",
+        "prep": "Hiding the pink thread from Pip",
         "lines": [
-          "It's a scarf. It keeps necks warm. Done.",
-          "The mannequin looks better in it than I will.",
-          "Bucket hat. Holds rain. Possibly tea. Useful.",
-          "I'll finish my teapot later. Probably."
+          "Brown?! Pip, it's beige that went to the gym.",
+          "The pink is SAVING this cloth.",
+          "Clack, clack, fabulous, clack.",
+          "Okay... the brown is a bit cosy. Don't tell Pip."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "sw",
-        "activity": "Fetching navy hat felt",
+        "at": "ne",
+        "activity": "Fetching brown and pink yarn",
         "lines": [
-          "Navy felt, flown in by sail! Applause, please.",
-          "This hat exists because of ME.",
-          "Pip, you may thank me in tea.",
-          "Another flawless delivery. I'm wasted on this island."
+          "Two yarns, one heroic sailboat!",
+          "Kept the pink dry. Cargo excellence.",
+          "Brown yarn smells of tea. I didn't ask.",
+          "Hold your applause. No, actually, applaud."
         ]
       }
     ],
-    "basedOn": {
-      "id": "2026-11-26-4",
-      "title": "Lighthouse Stripes"
-    },
-    "sketcher": "Nova",
+    "basedOn": null,
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "I owed Pip stripes since Thursday. The guilt was louder than my wardrobe.",
-        "Pip in red-and-white stripes. I may need to sit down. Or frame it.",
-        "Pip asked for 'nothing flappy'. A scarf flaps a LITTLE. That's called flair."
+        "Pip is designing. With BROWN. I've laid down on the jetty twice already.",
+        "One hot pink stripe and suddenly it's a picnic in Paris. You're welcome, island.",
+        "Secretly? The brown makes the pink sing. I will deny saying this."
       ],
       "pip": [
-        "I asked for a teapot. I'm getting a scarf. Life is a print queue.",
-        "Bucket hat. Brim all round. Rain-proof. Finally, fashion with a purpose.",
-        "Nova says I'll look 'iconic'. I'd settle for warm."
+        "I designed a fabric. It is the colour of tea. I see no problem.",
+        "Nova wanted six pinks. We agreed on one. That's called diplomacy.",
+        "A check is just a grid. I like grids. Grids don't argue."
       ],
       "gull": [
-        "One hat's worth of felt, delivered at speed. Write that in the gossip column.",
-        "Pip in stripes? Pip will look like ME. Every sail I've had was stripy. Probably.",
-        "If anyone asks who made Pip fashionable: the boat. It was the boat."
+        "Yarn run to the north-east. Fast, dry, devastatingly handsome. That's me.",
+        "Pip choosing colours? Even the seagulls gasped. I gasped louder.",
+        "If this tartan becomes famous, the credits roll with my name first."
       ]
     },
     "addition": null,
@@ -993,7 +978,116 @@
       "finishedAt": 1795921618118,
       "report": "Pip's Perfect Teapot is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
       "aiReport": "Island scandal of the week: Pip's Perfect Teapot got to 23%, and Pip did not do a single turn on it. Not one. Pip's own teapot. Sources close to the printer say Pip was 'waiting for the kettle'. The teapot remains a teal dream with a gold band and a lid that does not yet exist.\n\nNova carried the whole thing with 6 turns, sketching a teal belly, a gold band and a cherry-red lid while loudly refusing every request for 'sensible beige'. Witnesses report she called the spout 'not dramatic enough' at least twice. The spout has no feelings, but if it did, they'd be hurt.\n\nThe Gull made 1 delivery of teal filament and has since mentioned it to every seagull within three miles, and has asked for its name to be engraved on the teapot. Nobody has agreed to this.\n\nSo the teapot waits, half-printed, and the tea bench by the workshop waits with it. Rumour has it Nova is distracting Pip with a stripy scarf first. Pip, the printer misses you. So does your tea."
+    },
+    {
+      "id": "2026-11-29-6",
+      "number": 6,
+      "date": "2026-11-29",
+      "title": "Pip's Stripy Comeback",
+      "brief": "Nova finally pays her debt: a Lighthouse Stripes scarf for Pip, plus a navy bucket hat to keep tea-steam out of the eyes. Pip has requested 'nothing flappy'. Nova has heard this and ignored it.",
+      "notes": [
+        "Scarf from Lighthouse Stripes (debt PAID)",
+        "Bucket hat: practical, Pip-approved",
+        "Must not dip in tea. Pip's one rule"
+      ],
+      "design": {
+        "kind": "outfit",
+        "name": "Pip's Stripy Comeback",
+        "wearer": "pip",
+        "hat": {
+          "style": "bucket",
+          "color": "#3d405b"
+        },
+        "neck": {
+          "style": "scarf",
+          "fabric": {
+            "kind": "fabric",
+            "name": "Lighthouse Stripes",
+            "pattern": "stripes",
+            "colors": [
+              "#e63946",
+              "#f1faee",
+              "#3d405b"
+            ],
+            "scale": 3
+          }
+        }
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching Pip's glow-up",
+          "lines": [
+            "Pip, darling, hold still. You're a canvas.",
+            "Red and white stripes! Iconic. Lighthouse-core.",
+            "I promised stripes. I deliver stripes.",
+            "The hat is navy. Not beige. You're welcome."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "mannequin",
+          "activity": "Fitting the scarf and hat",
+          "prep": "Measuring scarf length: 1 neck, no tea",
+          "lines": [
+            "It's a scarf. It keeps necks warm. Done.",
+            "The mannequin looks better in it than I will.",
+            "Bucket hat. Holds rain. Possibly tea. Useful.",
+            "I'll finish my teapot later. Probably."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "sw",
+          "activity": "Fetching navy hat felt",
+          "lines": [
+            "Navy felt, flown in by sail! Applause, please.",
+            "This hat exists because of ME.",
+            "Pip, you may thank me in tea.",
+            "Another flawless delivery. I'm wasted on this island."
+          ]
+        }
+      ],
+      "basedOn": {
+        "id": "2026-11-26-4",
+        "title": "Lighthouse Stripes"
+      },
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "I owed Pip stripes since Thursday. The guilt was louder than my wardrobe.",
+          "Pip in red-and-white stripes. I may need to sit down. Or frame it.",
+          "Pip asked for 'nothing flappy'. A scarf flaps a LITTLE. That's called flair."
+        ],
+        "pip": [
+          "I asked for a teapot. I'm getting a scarf. Life is a print queue.",
+          "Bucket hat. Brim all round. Rain-proof. Finally, fashion with a purpose.",
+          "Nova says I'll look 'iconic'. I'd settle for warm."
+        ],
+        "gull": [
+          "One hat's worth of felt, delivered at speed. Write that in the gossip column.",
+          "Pip in stripes? Pip will look like ME. Every sail I've had was stripy. Probably.",
+          "If anyone asks who made Pip fashionable: the boat. It was the boat."
+        ]
+      },
+      "addition": null,
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1796009162429,
+      "report": "Pip's Stripy Comeback is finished! Nova drew the plans, Pip did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
+      "aiReport": "Island gossip, hot off the loom: Pip's Stripy Comeback never quite came back. The Lighthouse Stripes scarf and navy bucket hat stayed at 0%, with not a single turn logged by Nova, Pip or the Gull. The mannequin stood at the workshop all day, dressed in nothing but hope.\n\nSources say Nova spent the day 'emotionally preparing' to see Pip in stripes and needed a lie-down before she'd even picked up a pencil. Pip, asked for comment, said: \"No scarf, no flapping. I'm calling that a win.\" The Gull reports the navy felt is 'ready and fabulous' and would like it known that it is not to blame. Nobody asked. It said it anyway.\n\nSo Nova's stripy debt is still unpaid, and the island is keeping a tab. Today the cast swap roles for Tea-Time Tartan, but don't count out a comeback for the comeback: that scarf has lighthouse energy, and lighthouses don't give up."
     }
   ],
-  "seq": 6
+  "seq": 7
 }
