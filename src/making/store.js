@@ -31,7 +31,7 @@ async function api(path, body) {
   return data
 }
 
-const pick = ({ day, history, seq }) => ({ day, history, seq })
+const pick = ({ day, history, seq, growth = [] }) => ({ day, history, seq, growth })
 
 export const useMaking = create((set, get) => ({
   ready: false,
@@ -39,6 +39,7 @@ export const useMaking = create((set, get) => ({
   day: null, // today's challenge
   history: [], // every earlier day, oldest first
   seq: 0, // how many days have been created
+  growth: [], // Claude's weekly notes on how the cast is growing (see src/minds/story.js)
 
   async start() {
     if (ONLINE) {

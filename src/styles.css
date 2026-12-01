@@ -657,3 +657,18 @@ body[data-look='toon'] .thought-dot { border: 2px solid #1d2433; }
   .about { padding: 20px 18px; }
   body:has(.panel) .challenge { display: none; } /* one card at a time on a small screen */
 }
+
+/* ---------- Growing ---------- */
+.growing h4 { margin: 4px 0 6px; }
+.growing p { margin: 4px 0; }
+.lately { font-size: 13px; }
+.skills { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
+.skills .progress { margin-top: 3px; }
+.wishes { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.wishes li.granted { color: #7a5b00; }
+.wish-note {
+  background: #f3efff;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+.wish-note.granted { background: #fff6d6; }

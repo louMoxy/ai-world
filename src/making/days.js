@@ -2,13 +2,14 @@ import { SAMPLE_DAYS } from './samples'
 import { validateDesign, THEMES } from './designs'
 import { AGENTS, RETIRED_NAMES } from '../agents/agents'
 import { SHIPS } from '../ships/ships'
+import { formWishes, findOpenWish } from '../minds/story'
 
 /**
  * The rules of a making day, as pure functions. The server uses them (server/makingApi.js),
  * and so does the browser when there's no server. Nothing here touches files, the network
  * or the page.
  *
- * State: { day, history, seq }
+ * State: { day, history, seq, growth? }
  *   day      today's challenge (or null)
  *   history  every earlier day, oldest first
  *   seq      how many days have been created
@@ -136,6 +137,8 @@ export function createDay(date, history, seq, plan) {
     plannedBy: plan.plannedBy ?? 'sample',
     thoughts: plan.thoughts ?? null,
     addition: plan.addition ?? null,
+    grants: grantedWish(history, plan.grants),
+    wishes: [],
     done: 0,
     needed: NEEDED,
     credits: {},
@@ -143,6 +146,12 @@ export function createDay(date, history, seq, plan) {
     finishedAt: null,
     report: null,
   }
+}
+
+/** The open wish a plan grants ("pip:kettle"), kept on the day as { who, id, text }. */
+function grantedWish(history, key) {
+  const wish = key ? findOpenWish(history, key) : null
+  return wish ? { who: wish.who, id: wish.id, text: wish.text } : null
 }
 
 /** The end-of-day report. Stage 3 will have the AI write this instead. */
@@ -180,7 +189,7 @@ export function closeDay(day) {
 export function startDay(state, date, plan, now = Date.now()) {
   state = catchUp(state, now) // a day from an earlier date is finished by the clock first
   const history = state.day ? [...state.history, closeDay(state.day)] : state.history
-  return { day: createDay(date, history, state.seq, plan), history, seq: state.seq + 1 }
+  return { ...state, day: createDay(date, history, state.seq, plan), history, seq: state.seq + 1 }
 }
 
 /** Someone finished a job for today's challenge. Returns the new state (or the same one). */
@@ -192,6 +201,7 @@ export function addWork(state, who, amount = 1, now = Date.now()) {
   if (done >= day.needed) {
     next = { ...next, status: 'finished', finishedAt: now }
     next.report = writeReport(next)
+    next.wishes = formWishes(next, state.history, state.growth) // someone may wish for something
   }
   return { ...state, day: next }
 }

@@ -22,9 +22,14 @@ export const ADDITION_KINDS = {
   signpost: 'a signpost',
   birdbath: 'a bird bath',
   beehive: 'a beehive',
+  kettle: 'a tea stand with a kettle',
+  lighthouse: 'a lighthouse',
+  greenhouse: 'a greenhouse',
+  windmill: 'a windmill',
+  mural: 'a mural wall',
 }
 /** Stations an addition can be placed near. */
-export const ADDITION_PLACES = ['hub', 'library', 'workshop', 'garden', 'observatory', 'gallery']
+export const ADDITION_PLACES = ['hub', 'library', 'workshop', 'garden', 'observatory', 'gallery', 'harbour']
 
 const dist = (a, b) => Math.hypot(a.x - b.x, a.z - b.z)
 const onLand = (p) => heightAt(p.x, p.z) > 0.5
@@ -79,13 +84,13 @@ export const BUNTING_ROUTES = ROUTES.map(([a, b]) => {
   return from && to ? { from, to } : null
 }).filter(Boolean)
 
-/** Plots for additions: up to 3 around each station. */
+/** Plots for additions: up to 4 around each station. */
 export const PLOTS = ADDITION_PLACES.flatMap((stationId) => {
   const [sx, sz] = getStation(stationId).position
   const out = []
-  for (let k = 0; k < 12 && out.length < 3; k++) {
-    const a = (k / 12) * Math.PI * 2 + (stationId === 'hub' ? 0.26 : 0)
-    const p = { x: sx + Math.cos(a) * 4.8, z: sz + Math.sin(a) * 4.8 }
+  for (let k = 0; k < 16 && out.length < 4; k++) {
+    const a = (k / 16) * Math.PI * 2 + (stationId === 'hub' ? 0.26 : 0)
+    const p = { x: sx + Math.cos(a) * 5, z: sz + Math.sin(a) * 5 }
     if (!clear(p, taken, 2.4)) continue
     // Face the station.
     const plot = { ...p, stationId, rotation: Math.atan2(sx - p.x, sz - p.z) }

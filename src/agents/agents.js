@@ -10,6 +10,8 @@
  *   voice        how they sound when "Hear thoughts" is on (browser speech)
  *   lines        things they say out loud when off duty ({station} is filled in)
  *   thoughts     what goes through their head, by situation (see src/minds/mind.js)
+ *   wishes       things they might wish for when a day is finished (see src/minds/story.js).
+ *                suggest tells the daily AI how it could grant it.
  *
  * In stage 3 the AI can add a few thoughts each day about that day's project.
  */
@@ -84,7 +86,24 @@ export const AGENTS = [
       sketchDone: ['The sketch is done! Over to you, {maker}.', 'Finished drawing! Now the fun part.'],
       finished: ['We MADE that. Us! Out of nothing!', '{project}… it’s even better than my sketch.', 'Iconic. Truly iconic. You’re welcome, island.'],
       newDay: ['New day, new thing to make! I wonder what it is…', 'Today feels like a {theme} kind of day.'],
+      friend: {
+        friendly: ['{friend} is quite nice, actually. For someone who likes grey.', 'I think {friend} laughed at my joke. Progress!'],
+        good: ['{friend} and me? Unstoppable. Mostly.', 'I saved {friend} the best colour today. That’s love.'],
+        best: ['{friend} is my favourite on this whole island. Don’t tell the others.', 'Me and {friend} should have matching outfits. I’ll sketch them.'],
+      },
+      memory: ['Remember {memory}? Iconic. Still thinking about it.', '{memory} was my best work. So far.', 'I miss making {memory}. Is that weird? It’s not weird.'],
+      levelUp: ['I’m officially a {skill} now! Somebody make me a badge.', '{skill}! Me! I KNEW it.'],
+      wishGranted: ['My wish came TRUE! I’m going to cry. Glitter tears.', 'They listened to me! Best. Island. Ever.'],
     },
+    wishes: [
+      { id: 'mural', text: 'The Gallery needs a mural. A BIG one. Plain walls are a cry for help.', suggest: 'addition: mural near gallery' },
+      { id: 'gallery-flowers', text: 'Flowers round the Gallery. Lots. Yesterday, ideally.', suggest: 'addition: flowers near gallery' },
+      { id: 'sparkle-print', text: 'I want to print something that sparkles. Like, properly sparkles.', suggest: 'a print in gold and pale colours, like a crown or a gem' },
+      { id: 'rainbow-cloth', text: 'A fabric with every colour in it. Every. Single. One.', suggest: 'a fabric with 4 bright colours' },
+      { id: 'greenhouse', text: 'A greenhouse by Garden Gate, so I can grow my own colours.', suggest: 'addition: greenhouse near garden' },
+      { id: 'crown', text: 'A crown. For me. For no reason at all.', suggest: 'an outfit for nova with a crown' },
+      { id: 'twin-outfits', text: 'Matching outfits for me and Pip. He’ll hate it. He’ll love it.', suggest: 'an outfit, then another for the other maker in the same fabric' },
+    ],
   },
   {
     id: 'pip',
@@ -155,7 +174,24 @@ export const AGENTS = [
         'Finished. Nova will want a celebration. I want a sit-down.',
       ],
       newDay: ['New project. Let’s see what we’re up against.', 'Tea first. Then {theme}.'],
+      friend: {
+        friendly: ['{friend} talks a lot. I’m getting used to it.', '{friend} passed me the right spanner today. Without being asked.'],
+        good: ['{friend}’s ideas are growing on me. Don’t tell them.', 'Working with {friend} is… fine. Better than fine. Don’t make it a thing.'],
+        best: ['I’d share my last teabag with {friend}. My LAST one.', 'If anything happened to {friend}, I’d build a robot of them. Obviously.'],
+      },
+      memory: ['{memory}. Good day, that. Nothing jammed.', 'I still think about {memory}. The tolerances were perfect.', '{memory} is still standing. As expected.'],
+      levelUp: ['{skill}. Took long enough. I’ll allow myself one biscuit.', 'Apparently I’m a {skill} now. I’ll update my business cards.'],
+      wishGranted: ['They’re actually doing it. My wish. I’m… fine. I’m fine.', 'Someone listened. Mark the date.'],
     },
+    wishes: [
+      { id: 'kettle', text: 'A kettle by the Workshop. Is that too much to ask?', suggest: 'addition: kettle near workshop' },
+      { id: 'toolbox', text: 'A proper toolbox. Printed. With compartments. I’d be unbearable about it.', suggest: 'a print of a toolbox with compartments' },
+      { id: 'windmill', text: 'A windmill. Free power for the printer. Very sensible.', suggest: 'addition: windmill near workshop' },
+      { id: 'apron', text: 'Work clothes that aren’t covered in Nova’s glitter.', suggest: 'an outfit for pip in plain, practical colours' },
+      { id: 'quiet-bench', text: 'A bench by the Library where nobody talks to me. For thinking.', suggest: 'addition: bench near library' },
+      { id: 'mug', text: 'A mug that says “do not disturb”. Printed. Today.', suggest: 'a print of a mug' },
+      { id: 'mark-three', text: 'I could make {project} better. Mark III. Hear me out.', suggest: 'a print that improves the latest print (basedOn latest-print)' },
+    ],
   },
 ]
 

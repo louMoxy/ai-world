@@ -20,6 +20,11 @@ export function About({ onClose }) {
           <li>When it's finished it goes in the Gallery, and it changes the island: prints stand on the pier, fabrics become bunting and the Gull's sail, and about once a week something new is built.</li>
           <li>Claude writes a report of the day for the Island Log.</li>
         </ol>
+        <p>
+          The cast grows too. When a day is done, someone may make a <strong>wish</strong> (a kettle, a lighthouse, a crown…), and
+          Claude grants one every few days. They get better at their crafts, become firmer friends, remember what they made, and once
+          a week Claude notes how each of them has changed, adding new habits, likes and thoughts. Follow someone to see how they're growing.
+        </p>
         <p className="muted small">
           The work follows the island's clock (UK time): sketching starts at 8am and it's finished by 6pm, whether anyone is watching
           or not. Each morning the island's owner publishes the new day to this site.

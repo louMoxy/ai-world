@@ -12,6 +12,9 @@ import { ADDITION_KINDS, ADDITION_PLACES } from '../world/growth'
  *                                     plus optional `thoughts`: { nova: [..], pip: [..], gull: [..] }
  *                                     and optional `addition`: { kind, near, color } (about once a week)
  *   data/ai/reports/<day id>.json     { report: "…" } the end-of-day report for a day
+ *   data/ai/growth/<YYYY-MM-DD>.json  how each of the cast has grown this week (checkGrowth)
+ *
+ * A plan can also grant an open wish: grants: "pip:kettle" (see src/minds/story.js).
  */
 
 export const WAYPOINT_IDS = ['e', 'se', 's', 'sw', 'w', 'nw', 'n', 'ne']
@@ -76,6 +79,9 @@ export function checkPlan(p) {
     else thoughts = p.thoughts
   }
 
+  if (p.grants !== undefined && !(typeof p.grants === 'string' && /^(nova|pip|gull):[a-z0-9-]{1,30}$/.test(p.grants)))
+    errors.push('grants: "<who>:<wish id>", e.g. "pip:kettle", from the open wishes in the brief')
+
   let addition
   if (p.addition !== undefined && p.addition !== null) {
     const a = p.addition
@@ -104,8 +110,49 @@ export function checkPlan(p) {
       tasks: tasks.map(clean),
       ...(thoughts ? { thoughts } : {}),
       ...(addition ? { addition } : {}),
+      ...(p.grants ? { grants: p.grants } : {}),
     },
   }
+}
+
+export const GROWTH_SITUATIONS = ['walkToWork', 'sketch', 'make', 'help', 'break', 'offDuty', 'sailOut', 'loading', 'delivering', 'newDay', 'finished']
+
+/**
+ * Check a growth file: how each of the cast has changed this week.
+ *   { nova: { note, quirk?, likes?, dislikes?, thoughts?: { situation: [..] }, wishes?: [{ id, text, suggest }] }, pip: …, gull: … }
+ */
+export function checkGrowth(g) {
+  const errors = []
+  if (!g || typeof g !== 'object') return { ok: false, errors: ['Not a growth file'] }
+  const cast = {}
+  for (const [id, entry] of Object.entries(g)) {
+    if (![...MAKERS, ...SHIP_IDS].includes(id)) {
+      errors.push(`${id}: not one of the cast (${[...MAKERS, ...SHIP_IDS].join(', ')})`)
+      continue
+    }
+    const e = entry ?? {}
+    if (!text(e.note, 160)) errors.push(`${id}.note: 1–160 characters on how they've changed`)
+    if (e.quirk !== undefined && !text(e.quirk, 120)) errors.push(`${id}.quirk: up to 120 characters`)
+    for (const k of ['likes', 'dislikes']) if (e[k] !== undefined && !textList(e[k], 2, 40)) errors.push(`${id}.${k}: up to 2, 40 characters each`)
+    if (e.thoughts !== undefined) {
+      const ok = e.thoughts && typeof e.thoughts === 'object' && Object.entries(e.thoughts).every(([s, list]) => GROWTH_SITUATIONS.includes(s) && textList(list, 3, 90))
+      if (!ok) errors.push(`${id}.thoughts: { situation: up to 3 thoughts, 90 characters } with situations from ${GROWTH_SITUATIONS.join(', ')}`)
+    }
+    if (e.wishes !== undefined) {
+      const ok = Array.isArray(e.wishes) && e.wishes.length <= 2 && e.wishes.every((w) => /^[a-z0-9-]{1,30}$/.test(w?.id ?? '') && text(w.text, 90) && text(w.suggest, 80))
+      if (!ok) errors.push(`${id}.wishes: up to 2 of { id: "kebab-case", text: ≤90, suggest: ≤80 }`)
+    }
+    cast[id] = {
+      note: e.note?.trim(),
+      ...(e.quirk ? { quirk: e.quirk.trim() } : {}),
+      ...(e.likes ? { likes: e.likes } : {}),
+      ...(e.dislikes ? { dislikes: e.dislikes } : {}),
+      ...(e.thoughts ? { thoughts: e.thoughts } : {}),
+      ...(e.wishes ? { wishes: e.wishes.map(({ id: wid, text: t, suggest }) => ({ id: wid, text: t, suggest })) } : {}),
+    }
+  }
+  if (!Object.keys(cast).length && !errors.length) errors.push('Write growth for at least one of the cast')
+  return errors.length ? { ok: false, errors } : { ok: true, errors: [], growth: cast }
 }
 
 /** Check a report file: { report: text }. */

@@ -103,6 +103,16 @@ function LogEntry({ day, onOpen }) {
 
       <h4>What was made</h4>
       <DesignSummary design={day.design} />
+      {day.grants && (
+        <p className="wish-note granted">
+          🌟 Granting {nameOf(day.grants.who)}’s wish: “{day.grants.text}”
+        </p>
+      )}
+      {day.wishes?.map((w) => (
+        <p key={w.id} className="wish-note">
+          💭 {nameOf(w.who)} made a wish: “{w.text}”
+        </p>
+      ))}
       {day.addition && (
         <p className="addition">
           🌱 {day.status === 'finished' ? 'Also added to the island' : 'When it’s finished, the island gets'}: {describeAddition(day.addition)}.

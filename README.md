@@ -102,6 +102,18 @@ Follow someone to see what has been on their mind lately. Turn on **🔈 Hear th
 
 To change a personality, edit its `behaviour` numbers or add lines to its `thoughts`.
 
+### Wishes and growth
+
+The cast grows over time (`src/minds/story.js`). Everything is worked out from the saved days with fixed random seeds, so the server, the publish script and the online site always agree:
+
+- **Wishes.** When a day is finished, someone who worked on it may make a wish from their `wishes` list (a kettle by the Workshop, a lighthouse, a crown…). It shows as a thought, in their follow panel and in the Island Log. Each morning the daily AI sees the open wishes and every few days grants one with `"grants": "pip:kettle"` in the plan, building it as an addition or making it the day's project. The wisher is delighted.
+- **Skills.** Turns at each craft add up to titles: Apprentice weaver, Weaver, Skilled weaver, Master weaver (and Master designer, Sea captain). They're pleased when they level up.
+- **Friendships.** Working side by side, and bumping into each other off duty, brings them closer: Just met, Friendly, Good friends, Best friends. Friends come up in their thoughts.
+- **Memories.** They remember what they made, and are proudest of the creations they put most into.
+- **Weekly growth from Claude.** Once a week the daily AI writes `data/ai/growth/<date>.json`: a note on how each has changed, sometimes a new habit, new likes, new thoughts and new wishes. These are added permanently, so their personalities slowly drift.
+
+Follow someone to see all of this under **Growing**.
+
 ## Making things
 
 Every day the island takes on one making challenge: a **3D print**, a **fabric** or an **outfit**.

@@ -1,10 +1,11 @@
 import { useEffect } from 'react'
 import { useWorld } from '../store'
-import { useMaking, sketchProgress } from '../making/store'
+import { useMaking, sketchProgress, allDays } from '../making/store'
 import { thoughtContext } from '../making/makerBrain'
 import { AGENTS } from '../agents/agents'
 import { SHIPS } from '../ships/ships'
-import { think, personOf, setDayThoughts } from './mind'
+import { think, thinkText, personOf, setDayThoughts, setStory } from './mind'
+import { skillsOf, friendshipsOf, memoriesOf, grownPersonality } from './story'
 
 const EVERYONE = [...AGENTS, ...SHIPS].map((p) => p.id)
 
@@ -26,6 +27,7 @@ function everyoneThinks(situation, delay = 0) {
 export function Minds() {
   useDayReactions()
   useDayThoughts()
+  useStory()
   useVoice()
   return null
 }
@@ -35,16 +37,62 @@ function useDayReactions() {
     let previous = useMaking.getState()
     const fresh = (s) => s.day?.status === 'active' && s.day.done === 0
     if (previous.ready && fresh(previous)) everyoneThinks('newDay', 3000)
+    const granted = (s) => s.day?.status === 'active' && s.day.grants
+    if (previous.ready && granted(previous)) setTimeout(() => think(previous.day.grants.who, 'wishGranted', {}, { always: true }), 9000)
     return useMaking.subscribe((now) => {
       const before = previous
       previous = now
       if (!now.day) return
       if (!before.ready && now.ready) return fresh(now) && everyoneThinks('newDay', 3000)
-      if (before.day && before.day.id !== now.day.id) return everyoneThinks('newDay', 1000)
+      if (before.day && before.day.id !== now.day.id) {
+        if (now.day.grants) setTimeout(() => think(now.day.grants.who, 'wishGranted', {}, { always: true }), 7000)
+        return everyoneThinks('newDay', 1000)
+      }
       if (before.day?.id === now.day.id) {
         if (sketchProgress(before.day) < 1 && sketchProgress(now.day) >= 1) everyoneThinks('sketchDone', 500)
-        if (before.day.status === 'active' && now.day.status === 'finished') everyoneThinks('finished', 5000)
+        if (before.day.status === 'active' && now.day.status === 'finished') {
+          everyoneThinks('finished', 5000)
+          levelUps(allDays(before), allDays(now), 11000)
+          now.day.wishes?.forEach((w, i) => setTimeout(() => thinkText(w.who, w.text), 16000 + i * 2000))
+        }
       }
+    })
+  }, [])
+}
+
+/** Anyone whose skill just went up a level is pleased about it. */
+function levelUps(daysBefore, daysAfter, delay) {
+  EVERYONE.forEach((id, i) => {
+    const before = new Map(skillsOf(id, daysBefore).map((s) => [s.craft, s.level]))
+    const up = skillsOf(id, daysAfter).find((s) => s.level > (before.get(s.craft) ?? 0) && s.level > 0)
+    if (up) setTimeout(() => think(id, 'levelUp', { skill: up.title.toLowerCase() }, { always: true }), delay + i * 1500)
+  })
+}
+
+/** Keep friendships, memories and grown thoughts in the thought engine as the days change. */
+function useStory() {
+  useEffect(() => {
+    const update = (s) => {
+      const days = allDays(s)
+      setStory(
+        Object.fromEntries(
+          EVERYONE.map((id) => [
+            id,
+            {
+              friends: friendshipsOf(id, days),
+              memories: memoriesOf(id, days).map((m) => m.title),
+              thoughts: grownPersonality(id, s.growth).thoughts,
+            },
+          ]),
+        ),
+      )
+    }
+    update(useMaking.getState())
+    let last = null
+    return useMaking.subscribe((s) => {
+      const key = `${s.history.length}:${s.day?.status}:${s.growth?.length}`
+      if (key !== last) update(s)
+      last = key
     })
   }, [])
 }

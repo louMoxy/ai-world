@@ -10,6 +10,8 @@ import { useMaking, jobNow, wornOutfit, allDays, progressOf } from '../making/st
 import { IslandLog } from './IslandLog'
 import { voiceAvailable } from '../minds/Minds'
 import { placeHistory } from '../stations/history'
+import { Growing } from './Growing'
+import { grownPersonality } from '../minds/story'
 import { nameOf } from '../making/days'
 
 /** Everyone you can follow, in order. */
@@ -137,6 +139,8 @@ function FollowPanel({ type, id }) {
   const day = useMaking((s) => s.day)
   const outfit = useMaking((s) => (type === 'agent' ? wornOutfit(s, id) : null))
   const helpedMake = useMaking((s) => allDays(s).filter((d) => d.status === 'finished' && d.credits[id]).length)
+  const growth = useMaking((s) => s.growth)
+  const likes = useMemo(() => (entity ? [...(entity.likes ?? []), ...grownPersonality(id, growth).likes] : []), [entity, id, growth])
   if (!entity) return null
 
   const job = jobNow(id)
@@ -158,7 +162,7 @@ function FollowPanel({ type, id }) {
       {entity.personality && (
         <p className="personality">
           {entity.personality}
-          {entity.likes && <span className="muted"> Likes {listOf(entity.likes)}.</span>}
+          {likes.length > 0 && <span className="muted"> Likes {listOf(likes)}.</span>}
         </p>
       )}
 
@@ -194,6 +198,8 @@ function FollowPanel({ type, id }) {
       </p>
 
       <MindFeed id={id} />
+
+      <Growing id={id} />
 
       <div className="follow-actions">
         <button onClick={() => follow(next)}>Follow {(getAgent(next.id) ?? getShip(next.id)).name} ›</button>

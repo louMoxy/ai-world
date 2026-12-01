@@ -44,7 +44,22 @@ export const SHIPS = [
       sketchDone: ['Sounds like the drawing’s done. They’ll need more {cargo}!'],
       finished: ['They finished {project}! I carried some of that, you know.', 'Lovely work, everyone. Especially the boat. I’m the boat.'],
       newDay: ['A new day on the water. What shall I fetch today?', 'Morning, island! Morning, seagulls! Morning, sea!'],
+      friend: {
+        friendly: ['{friend} waved at me today. I waved back. With my sail.', '{friend} said “nice boat”. I’ll remember that forever.'],
+        good: ['{friend} always comes to see me off. Classy.', 'I saved {friend} the driest cargo. Favouritism? Yes.'],
+        best: ['{friend} is my best friend. The seagulls are second. Sorry, seagulls.', 'I’d sail to the edge of the map for {friend}. And back. Mostly back.'],
+      },
+      memory: ['I carried the stuff for {memory}. Never forget.', '{memory}! Couldn’t have done it without me. Literally.'],
+      levelUp: ['{skill}! Let the seagulls know.', 'Promoted to {skill}. I’d like a bigger flag, please.'],
+      wishGranted: ['My wish! Granted! As it should be!', 'Finally, the recognition I deserve.'],
     },
+    wishes: [
+      { id: 'lighthouse', text: 'A lighthouse. For me. Obviously.', suggest: 'addition: lighthouse near harbour' },
+      { id: 'flag', text: 'A flag for my mast. Something dashing.', suggest: 'a fabric with bold stripes (it becomes the sail)' },
+      { id: 'statue', text: 'A statue of me on the pier. For morale.', suggest: 'a print of a little sailboat (it goes on the pier)' },
+      { id: 'harbour-lamp', text: 'More lamps at the harbour. Seagulls can’t see in the dark. Neither can I.', suggest: 'addition: lamp near harbour' },
+      { id: 'seagull-bath', text: 'A bird bath for the seagulls. They’ve earned it. Mostly.', suggest: 'addition: birdbath near harbour' },
+    ],
   },
 ]
 

@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { checkPlan, checkReport } from '../src/making/aiPlans.js'
+import { checkPlan, checkReport, checkGrowth } from '../src/making/aiPlans.js'
 
 /**
  * The AI's inbox: data/ai/plans/<date>.json and data/ai/reports/<day id>.json.
@@ -10,6 +10,7 @@ import { checkPlan, checkReport } from '../src/making/aiPlans.js'
 export function aiInbox(dataDir) {
   const plansDir = path.join(dataDir, 'ai', 'plans')
   const reportsDir = path.join(dataDir, 'ai', 'reports')
+  const growthDir = path.join(dataDir, 'ai', 'growth')
   const warned = new Set()
 
   function readJson(file) {
@@ -37,6 +38,25 @@ export function aiInbox(dataDir) {
         return null
       }
       return { ...plan, plannedBy: typeof raw.plannedBy === 'string' ? raw.plannedBy.slice(0, 40) : 'Claude' }
+    },
+
+    /** Add any weekly growth notes not yet in the state (state.growth, oldest first). */
+    addGrowth(state) {
+      let names
+      try {
+        names = fs.readdirSync(growthDir).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n))
+      } catch {
+        return state
+      }
+      const have = new Set((state.growth ?? []).map((g) => g.date))
+      const added = []
+      for (const name of names.sort()) {
+        const date = name.slice(0, 10)
+        if (have.has(date)) continue
+        const { ok, growth } = checkGrowth(readJson(path.join(growthDir, name)))
+        if (ok) added.push({ date, cast: growth })
+      }
+      return added.length ? { ...state, growth: [...(state.growth ?? []), ...added] } : state
     },
 
     /** Add the AI's reports to any days that have one waiting. Returns the same state if nothing changed. */

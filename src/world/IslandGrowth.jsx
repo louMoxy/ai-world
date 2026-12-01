@@ -291,6 +291,172 @@ const MODELS = {
     )
   },
 
+  kettle({ color }) {
+    const steam = useRef()
+    useFrame(({ clock }) => {
+      if (!steam.current) return
+      const t = (clock.elapsedTime * 0.6) % 1
+      steam.current.position.y = 1.25 + t * 0.6
+      steam.current.scale.setScalar(0.6 + t)
+      steam.current.material.opacity = 0.6 * (1 - t)
+    })
+    return (
+      <>
+        <mesh position-y={0.4} castShadow>
+          <boxGeometry args={[1, 0.8, 0.6]} />
+          <Mat color={WOOD} />
+        </mesh>
+        <mesh position-y={0.82}>
+          <boxGeometry args={[1.08, 0.06, 0.66]} />
+          <Mat color={color} />
+        </mesh>
+        <mesh position={[-0.15, 1, 0]} castShadow>
+          <sphereGeometry args={[0.2, 8, 6]} />
+          <Mat color="#d8dde3" />
+        </mesh>
+        <mesh position={[0.05, 1.03, 0]} rotation-z={-0.9}>
+          <cylinderGeometry args={[0.03, 0.05, 0.25, 6]} />
+          <Mat color="#d8dde3" />
+        </mesh>
+        <mesh position={[-0.15, 1.2, 0]}>
+          <cylinderGeometry args={[0.05, 0.05, 0.06, 6]} />
+          <Mat color="#2b2d42" />
+        </mesh>
+        {[0.22, 0.38].map((x) => (
+          <mesh key={x} position={[x, 0.92, 0.1]}>
+            <cylinderGeometry args={[0.06, 0.05, 0.14, 8]} />
+            <Mat color={x > 0.3 ? '#f1faee' : color} />
+          </mesh>
+        ))}
+        <mesh ref={steam} position={[0.14, 1.25, 0]}>
+          <sphereGeometry args={[0.08, 6, 4]} />
+          <meshStandardMaterial color="#ffffff" transparent opacity={0.5} depthWrite={false} />
+        </mesh>
+      </>
+    )
+  },
+
+  lighthouse({ color }) {
+    const beam = useRef()
+    useFrame((_, dt) => {
+      if (beam.current) beam.current.rotation.y += dt * 1.2
+    })
+    return (
+      <>
+        {[0, 1, 2, 3].map((i) => (
+          <mesh key={i} position-y={0.5 + i * 0.8} castShadow>
+            <cylinderGeometry args={[0.55 - (i + 1) * 0.06, 0.55 - i * 0.06, 0.8, 10]} />
+            <Mat color={i % 2 ? '#f1faee' : color} />
+          </mesh>
+        ))}
+        <mesh position-y={3.45}>
+          <cylinderGeometry args={[0.38, 0.38, 0.1, 10]} />
+          <Mat color="#2b2d42" />
+        </mesh>
+        <mesh position-y={3.75}>
+          <cylinderGeometry args={[0.24, 0.24, 0.5, 8]} />
+          <meshStandardMaterial color="#fff3b0" emissive="#ffd166" emissiveIntensity={1.6} />
+        </mesh>
+        <mesh position-y={4.15}>
+          <coneGeometry args={[0.34, 0.35, 8]} />
+          <Mat color={color} />
+        </mesh>
+        <group ref={beam} position-y={3.75}>
+          <mesh position-x={1.1} rotation-z={Math.PI / 2}>
+            <coneGeometry args={[0.35, 2, 8, 1, true]} />
+            <meshBasicMaterial color="#fff3b0" transparent opacity={0.18} depthWrite={false} side={THREE.DoubleSide} />
+          </mesh>
+        </group>
+      </>
+    )
+  },
+
+  greenhouse({ color }) {
+    return (
+      <>
+        <mesh position-y={0.1} receiveShadow>
+          <boxGeometry args={[1.7, 0.2, 1.2]} />
+          <Mat color="#d8cfc0" />
+        </mesh>
+        <mesh position-y={0.65}>
+          <boxGeometry args={[1.6, 0.9, 1.1]} />
+          <meshStandardMaterial color="#cdeefd" transparent opacity={0.45} roughness={0.1} />
+        </mesh>
+        <mesh position-y={1.3} rotation-z={Math.PI / 4} scale={[1, 1, 1.1]}>
+          <boxGeometry args={[0.8, 0.8, 1]} />
+          <meshStandardMaterial color="#cdeefd" transparent opacity={0.45} roughness={0.1} />
+        </mesh>
+        {[-0.8, 0.8].flatMap((x) =>
+          [-0.55, 0.55].map((z) => (
+            <mesh key={`${x}${z}`} position={[x, 0.65, z]}>
+              <boxGeometry args={[0.05, 0.9, 0.05]} />
+              <Mat color={color} />
+            </mesh>
+          )),
+        )}
+        {[-0.45, 0, 0.45].map((x, i) => (
+          <mesh key={x} position={[x, 0.42, 0]}>
+            <icosahedronGeometry args={[0.18, 0]} />
+            <Mat color={['#52b788', '#f72585', '#ffd166'][i]} />
+          </mesh>
+        ))}
+      </>
+    )
+  },
+
+  windmill({ color }) {
+    const blades = useRef()
+    useFrame((_, dt) => {
+      if (blades.current) blades.current.rotation.z += dt * 1.4
+    })
+    return (
+      <>
+        <mesh position-y={1.2} castShadow>
+          <cylinderGeometry args={[0.3, 0.5, 2.4, 8]} />
+          <Mat color="#f1e3c8" />
+        </mesh>
+        <mesh position-y={2.6}>
+          <coneGeometry args={[0.45, 0.6, 8]} />
+          <Mat color={color} />
+        </mesh>
+        <group ref={blades} position={[0, 2.2, 0.45]}>
+          {[0, 1, 2, 3].map((i) => (
+            <mesh key={i} rotation-z={(i * Math.PI) / 2} position={[0, 0, 0]}>
+              <boxGeometry args={[0.18, 1.6, 0.03]} />
+              <Mat color={i % 2 ? '#f1faee' : color} />
+            </mesh>
+          ))}
+          <mesh>
+            <sphereGeometry args={[0.1, 6, 4]} />
+            <Mat color={DARK_WOOD} />
+          </mesh>
+        </group>
+      </>
+    )
+  },
+
+  mural({ color }) {
+    const stripes = useMemo(() => ['#f72585', '#ffd166', '#4cc9f0', '#52b788', color], [color])
+    return (
+      <>
+        <mesh position-y={0.8} castShadow>
+          <boxGeometry args={[2.2, 1.6, 0.25]} />
+          <Mat color="#f1e3c8" />
+        </mesh>
+        {stripes.map((c, i) => (
+          <mesh key={i} position={[-0.8 + i * 0.4, 0.8 + Math.sin(i * 1.7) * 0.25, 0.13]} rotation-z={0.4}>
+            <boxGeometry args={[0.32, 0.9, 0.02]} />
+            <Mat color={c} />
+          </mesh>
+        ))}
+        <mesh position={[0.55, 1.2, 0.14]}>
+          <circleGeometry args={[0.22, 12]} />
+          <meshStandardMaterial color="#ffd166" emissive="#ffd166" emissiveIntensity={0.3} />
+        </mesh>
+      </>
+    )
+  },
+
   beehive({ color }) {
     const bees = useRef()
     useFrame((_, dt) => {

@@ -15,6 +15,10 @@ import { useWorld } from '../store'
  *
  * The daily AI can also give each of them a few thoughts about that day's project
  * (day.thoughts). Those are mixed in while they're working on it.
+ *
+ * As they grow (src/minds/story.js), everyday moments sometimes bring up a friend
+ * ({friend}) or something they made ({memory}), and the thoughts Claude has added to
+ * their personality join their own.
  */
 
 const people = new Map([...AGENTS, ...SHIPS].map((p) => [p.id, p]))
@@ -26,6 +30,27 @@ let dayThoughts = {} // id -> today's thoughts from the daily AI
 /** Today's thoughts from the daily AI, by id (or null for none). */
 export function setDayThoughts(thoughts) {
   dayThoughts = thoughts ?? {}
+}
+
+const CASUAL = new Set(['walkToWork', 'break', 'offDuty', 'arrive'])
+let story = {} // id -> { friends: [{ name, key }], memories: [title], thoughts: { situation: [..] } }
+
+/** Who they're friends with, what they remember, and grown thoughts (from Minds.jsx). */
+export function setStory(next) {
+  story = next ?? {}
+}
+
+/** Sometimes an everyday moment brings up a friend or a memory instead. */
+function storyThought(person, situation) {
+  const mine = story[person.id]
+  if (!CASUAL.has(situation) || !mine || Math.random() > 0.25) return null
+  const friends = mine.friends?.filter((f) => f.key && person.thoughts.friend?.[f.key]) ?? []
+  if (friends.length && (Math.random() < 0.5 || !mine.memories?.length)) {
+    const f = pick(friends)
+    return { list: person.thoughts.friend[f.key], ctx: { friend: f.name } }
+  }
+  if (mine.memories?.length && person.thoughts.memory) return { list: person.thoughts.memory, ctx: { memory: pick(mine.memories.slice(0, 4)) } }
+  return null
 }
 
 const pick = (list) => list[Math.floor(Math.random() * list.length)]
@@ -51,6 +76,13 @@ export function thoughtFor(id, situation, ctx = {}, { always = false } = {}) {
   const bank = person?.thoughts?.[situation]
   if (!bank) return null
   let list = Array.isArray(bank) ? bank : (bank[ctx.stationId] ?? bank.default)
+  const grown = story[id]?.thoughts?.[situation]
+  if (grown?.length && Array.isArray(bank)) list = [...list, ...grown]
+  const memoryOrFriend = storyThought(person, situation)
+  if (memoryOrFriend) {
+    list = memoryOrFriend.list
+    ctx = { ...ctx, ...memoryOrFriend.ctx }
+  }
   const today = dayThoughts[id]
   if (WORK_SITUATIONS.has(situation) && today?.length && Math.random() < 0.4) list = today
   if (!list?.length) return null
@@ -62,6 +94,11 @@ export function thoughtFor(id, situation, ctx = {}, { always = false } = {}) {
   if (/\{\w+\}/.test(text)) return null // a placeholder we couldn't fill: better to stay quiet
   lastThought.set(id, raw)
   return text
+}
+
+/** Think this exact thought now (a wish, for example). */
+export function thinkText(id, text) {
+  if (text) useWorld.getState().think(id, text)
 }
 
 /** Have a thought right now (shown in a thought bubble and kept in their recent thoughts). */
