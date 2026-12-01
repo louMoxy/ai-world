@@ -322,7 +322,8 @@
       "status": "finished",
       "finishedAt": 1795538800569,
       "report": "Sea-Glass Weave is finished! Nova drew the plans, Pip did the weaving The ships made 2 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
-      "aiReport": "ISLAND GOSSIP: Sea-Glass Weave is finished, 30 out of 30, and the Gallery is now hanging the prettiest cloth this side of the shallows. Teal, pale blue and a whisper of foam-white, woven in a basket weave that Pip describes as \"structurally adequate\", which from Pip is basically a standing ovation.\n\nThe turn tally was a perfect tie: Nova 14, Pip 14. Nova spent hers at the easel declaring that the sea has \"at least forty greens, darling, and not one of them is beige.\" Pip spent theirs at the loom going clack, clack, clack, pausing only to say \"mind your fingers\" and to ask, for the ninth time, whether anyone had put the kettle on.\n\nThe Gull made 2 deliveries of sea-green dye and would like it entered into the island records that without those 2 deliveries there would be no cloth, no Gallery and possibly no sea. Seagull witnesses have been asked to confirm.\n\nWhat next? Nova is already eyeing the bolt and muttering the word \"scarf\". Pip has hidden the scissors. We give it a day."
+      "aiReport": "ISLAND GOSSIP: Sea-Glass Weave is finished, 30 out of 30, and the Gallery is now hanging the prettiest cloth this side of the shallows. Teal, pale blue and a whisper of foam-white, woven in a basket weave that Pip describes as \"structurally adequate\", which from Pip is basically a standing ovation.\n\nThe turn tally was a perfect tie: Nova 14, Pip 14. Nova spent hers at the easel declaring that the sea has \"at least forty greens, darling, and not one of them is beige.\" Pip spent theirs at the loom going clack, clack, clack, pausing only to say \"mind your fingers\" and to ask, for the ninth time, whether anyone had put the kettle on.\n\nThe Gull made 2 deliveries of sea-green dye and would like it entered into the island records that without those 2 deliveries there would be no cloth, no Gallery and possibly no sea. Seagull witnesses have been asked to confirm.\n\nWhat next? Nova is already eyeing the bolt and muttering the word \"scarf\". Pip has hidden the scissors. We give it a day.",
+      "wishes": []
     },
     {
       "id": "2026-11-25-2",
@@ -879,6 +880,14 @@
           "kind": "visit",
           "note": "The Spire! Hello, The Spire."
         }
+      ],
+      "wishes": [
+        {
+          "who": "gull",
+          "id": "seagull-bath",
+          "text": "A bird bath for the seagulls. They’ve earned it. Mostly.",
+          "suggest": "addition: birdbath near harbour"
+        }
       ]
     },
     {
@@ -967,7 +976,8 @@
       "status": "finished",
       "finishedAt": 1795775313384,
       "report": "Lighthouse Stripes is finished! Nova drew the plans, Pip did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
-      "aiReport": "Lighthouse Stripes didn't quite reach the shore: the cherry-red, sea-foam and night-blue cloth stopped at 11 of 30 turns (37%). Not a flop, darling, a cliffhanger.\n\nNova carried the day with 8 turns at the easel, declaring each stripe 'the happiest one yet' and hunting the loom for any thread that looked even slightly beige. Pip clocked a single turn, counted twelve red threads, said 'Good,' and went to make tea. Insiders say the tea was excellent. The stripes remain under-counted.\n\nThe Gull did its 2 deliveries and would like it known the white yarn arrived 'bone dry, thank you, by me, the boat.' It then followed the lighthouse home three times, purely for the applause.\n\nThe loom is still warm and the stripes are waiting. Meanwhile Pip, tea now firmly on the brain, is getting a teapot. Will Nova let it be beige? Sources say absolutely not."
+      "aiReport": "Lighthouse Stripes didn't quite reach the shore: the cherry-red, sea-foam and night-blue cloth stopped at 11 of 30 turns (37%). Not a flop, darling, a cliffhanger.\n\nNova carried the day with 8 turns at the easel, declaring each stripe 'the happiest one yet' and hunting the loom for any thread that looked even slightly beige. Pip clocked a single turn, counted twelve red threads, said 'Good,' and went to make tea. Insiders say the tea was excellent. The stripes remain under-counted.\n\nThe Gull did its 2 deliveries and would like it known the white yarn arrived 'bone dry, thank you, by me, the boat.' It then followed the lighthouse home three times, purely for the applause.\n\nThe loom is still warm and the stripes are waiting. Meanwhile Pip, tea now firmly on the brain, is getting a teapot. Will Nova let it be beige? Sources say absolutely not.",
+      "wishes": []
     },
     {
       "id": "2026-11-27-5",
@@ -1143,7 +1153,15 @@
       "status": "finished",
       "finishedAt": 1795921618118,
       "report": "Pip's Perfect Teapot is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
-      "aiReport": "Island scandal of the week: Pip's Perfect Teapot got to 23%, and Pip did not do a single turn on it. Not one. Pip's own teapot. Sources close to the printer say Pip was 'waiting for the kettle'. The teapot remains a teal dream with a gold band and a lid that does not yet exist.\n\nNova carried the whole thing with 6 turns, sketching a teal belly, a gold band and a cherry-red lid while loudly refusing every request for 'sensible beige'. Witnesses report she called the spout 'not dramatic enough' at least twice. The spout has no feelings, but if it did, they'd be hurt.\n\nThe Gull made 1 delivery of teal filament and has since mentioned it to every seagull within three miles, and has asked for its name to be engraved on the teapot. Nobody has agreed to this.\n\nSo the teapot waits, half-printed, and the tea bench by the workshop waits with it. Rumour has it Nova is distracting Pip with a stripy scarf first. Pip, the printer misses you. So does your tea."
+      "aiReport": "Island scandal of the week: Pip's Perfect Teapot got to 23%, and Pip did not do a single turn on it. Not one. Pip's own teapot. Sources close to the printer say Pip was 'waiting for the kettle'. The teapot remains a teal dream with a gold band and a lid that does not yet exist.\n\nNova carried the whole thing with 6 turns, sketching a teal belly, a gold band and a cherry-red lid while loudly refusing every request for 'sensible beige'. Witnesses report she called the spout 'not dramatic enough' at least twice. The spout has no feelings, but if it did, they'd be hurt.\n\nThe Gull made 1 delivery of teal filament and has since mentioned it to every seagull within three miles, and has asked for its name to be engraved on the teapot. Nobody has agreed to this.\n\nSo the teapot waits, half-printed, and the tea bench by the workshop waits with it. Rumour has it Nova is distracting Pip with a stripy scarf first. Pip, the printer misses you. So does your tea.",
+      "wishes": [
+        {
+          "who": "pip",
+          "id": "kettle",
+          "text": "A kettle by the Workshop. Is that too much to ask?",
+          "suggest": "addition: kettle near workshop"
+        }
+      ]
     },
     {
       "id": "2026-11-29-6",
@@ -1252,7 +1270,15 @@
       "status": "finished",
       "finishedAt": 1796009162429,
       "report": "Pip's Stripy Comeback is finished! Nova drew the plans, Pip did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
-      "aiReport": "Island gossip, hot off the loom: Pip's Stripy Comeback never quite came back. The Lighthouse Stripes scarf and navy bucket hat stayed at 0%, with not a single turn logged by Nova, Pip or the Gull. The mannequin stood at the workshop all day, dressed in nothing but hope.\n\nSources say Nova spent the day 'emotionally preparing' to see Pip in stripes and needed a lie-down before she'd even picked up a pencil. Pip, asked for comment, said: \"No scarf, no flapping. I'm calling that a win.\" The Gull reports the navy felt is 'ready and fabulous' and would like it known that it is not to blame. Nobody asked. It said it anyway.\n\nSo Nova's stripy debt is still unpaid, and the island is keeping a tab. Today the cast swap roles for Tea-Time Tartan, but don't count out a comeback for the comeback: that scarf has lighthouse energy, and lighthouses don't give up."
+      "aiReport": "Island gossip, hot off the loom: Pip's Stripy Comeback never quite came back. The Lighthouse Stripes scarf and navy bucket hat stayed at 0%, with not a single turn logged by Nova, Pip or the Gull. The mannequin stood at the workshop all day, dressed in nothing but hope.\n\nSources say Nova spent the day 'emotionally preparing' to see Pip in stripes and needed a lie-down before she'd even picked up a pencil. Pip, asked for comment, said: \"No scarf, no flapping. I'm calling that a win.\" The Gull reports the navy felt is 'ready and fabulous' and would like it known that it is not to blame. Nobody asked. It said it anyway.\n\nSo Nova's stripy debt is still unpaid, and the island is keeping a tab. Today the cast swap roles for Tea-Time Tartan, but don't count out a comeback for the comeback: that scarf has lighthouse energy, and lighthouses don't give up.",
+      "wishes": [
+        {
+          "who": "pip",
+          "id": "windmill",
+          "text": "A windmill. Free power for the printer. Very sensible.",
+          "suggest": "addition: windmill near workshop"
+        }
+      ]
     },
     {
       "id": "2026-11-30-7",
@@ -1346,7 +1372,8 @@
       "status": "finished",
       "finishedAt": 1796132488511,
       "report": "Tea-Time Tartan is finished! Pip drew the plans, Nova did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
-      "aiReport": "ISLAND GOSSIP: The great Tea-Time Tartan never left the loom. Zero turns, zero checks, zero per cent. Pip's first ever fabric design (tea brown, non-negotiable) and Nova's single hot pink stripe (also non-negotiable) are still sitting in a peaceful standoff on the easel.\n\nSources close to the loom say Nova spent the day lying dramatically on the jetty over the word 'brown', while Pip made tea in the exact shade under discussion and called it 'research'. The Gull, meanwhile, waited at the north-east waypoint with an empty hold and a speech prepared for a delivery that never came. He has asked for it to be noted that he was ready.\n\nNo cloth, but no hard feelings: the tartan is sketched in spirit, and a cosy brown-and-pink check is still owed to the island's tea cosies. Pip says the pattern 'isn't going anywhere'. Nova says that's exactly the problem."
+      "aiReport": "ISLAND GOSSIP: The great Tea-Time Tartan never left the loom. Zero turns, zero checks, zero per cent. Pip's first ever fabric design (tea brown, non-negotiable) and Nova's single hot pink stripe (also non-negotiable) are still sitting in a peaceful standoff on the easel.\n\nSources close to the loom say Nova spent the day lying dramatically on the jetty over the word 'brown', while Pip made tea in the exact shade under discussion and called it 'research'. The Gull, meanwhile, waited at the north-east waypoint with an empty hold and a speech prepared for a delivery that never came. He has asked for it to be noted that he was ready.\n\nNo cloth, but no hard feelings: the tartan is sketched in spirit, and a cosy brown-and-pink check is still owed to the island's tea cosies. Pip says the pattern 'isn't going anywhere'. Nova says that's exactly the problem.",
+      "wishes": []
     }
   ],
   "seq": 8
