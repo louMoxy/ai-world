@@ -1,0 +1,87 @@
+{
+  "theme": "print",
+  "title": "Gull's Tiny Twin",
+  "brief": "The Gull has demanded a statue. The budget says 'toy'. Print a pocket-sized Gull: navy hull, pink mainsail, a flag on top and a pair of googly eyes on the bow, because Nova insists boats need feelings.",
+  "notes": [
+    "Pink sail. Nova's ruling. Final.",
+    "Googly eyes on the bow (for feelings)",
+    "Flag on top, for maximum swagger"
+  ],
+  "design": {
+    "kind": "print",
+    "name": "Gull's Tiny Twin",
+    "parts": [
+      { "shape": "box", "size": [1.8, 0.4, 0.7], "at": [-0.1, 0.2, 0], "color": "#3d405b" },
+      { "shape": "cylinder", "radius": 0.35, "height": 0.4, "at": [0.8, 0.2, 0], "color": "#3d405b" },
+      { "shape": "box", "size": [1.82, 0.08, 0.72], "at": [-0.1, 0.2, 0], "color": "#ff4f8b" },
+      { "shape": "box", "size": [1.8, 0.08, 0.7], "at": [-0.1, 0.44, 0], "color": "#f1faee" },
+      { "shape": "cylinder", "radius": 0.35, "height": 0.08, "at": [0.8, 0.44, 0], "color": "#f1faee" },
+      { "shape": "cylinder", "radius": 0.05, "height": 2.0, "at": [-0.1, 1.48, 0], "color": "#e0a458" },
+      { "shape": "box", "size": [0.7, 1.56, 0.04], "at": [-0.48, 1.26, 0], "color": "#ff4f8b" },
+      { "shape": "box", "size": [0.5, 1.1, 0.04], "at": [0.2, 1.03, 0], "color": "#f1faee" },
+      { "shape": "box", "size": [0.3, 0.18, 0.03], "at": [0.08, 2.35, 0], "color": "#e63946" },
+      { "shape": "sphere", "radius": 0.08, "at": [-0.1, 2.5, 0], "color": "#e0a458" },
+      { "shape": "sphere", "radius": 0.08, "at": [1.07, 0.28, 0.2], "color": "#ffffff" },
+      { "shape": "sphere", "radius": 0.08, "at": [1.07, 0.28, -0.2], "color": "#ffffff" },
+      { "shape": "sphere", "radius": 0.04, "at": [1.14, 0.28, 0.2], "color": "#1d1d1d" },
+      { "shape": "sphere", "radius": 0.04, "at": [1.14, 0.28, -0.2], "color": "#1d1d1d" }
+    ]
+  },
+  "tasks": [
+    {
+      "who": "nova",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching the Gull, but cuter",
+      "lines": [
+        "Hold still, Gull. You're bobbing.",
+        "Pink sail. Don't fight me on this.",
+        "Googly eyes = instant personality.",
+        "It's giving 'yacht club icon'."
+      ]
+    },
+    {
+      "who": "pip",
+      "job": "make",
+      "at": "printer",
+      "activity": "Printing a very small, very loud boat",
+      "prep": "Warming up the printer. And the tea.",
+      "lines": [
+        "Fourteen parts. Two are eyes. Why.",
+        "Mast printing. Stand back. Or don't.",
+        "It's smaller than the real one. Bonus.",
+        "Same ego, less hull."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "se",
+      "activity": "Fetching filament for his own statue",
+      "lines": [
+        "Make the mast taller. Taller. TALLER.",
+        "Pink filament secured. I'm a natural.",
+        "Is my good side the port side? It's both.",
+        "Cargo delivered. Autographs at noon."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "A tiny Gull with googly eyes. Honestly the cutest thing this island has ever made.",
+      "I gave him a pink sail. He'll pretend he hates it. He won't.",
+      "Navy and pink? Iconic. Beige wasn't even invited to the meeting."
+    ],
+    "pip": [
+      "He asked for a statue. He's getting a toy. That's called managing expectations.",
+      "Printing eyes on a boat. My career has taken interesting turns.",
+      "I'll put it on the bench by the workshop. Somewhere he can't see it. Too late."
+    ],
+    "gull": [
+      "A monument to me! Finally the island recognises true greatness. And true handsomeness.",
+      "I fetched the filament for my own likeness. Talk about self-made.",
+      "The googly eyes capture my soul. The size, less so. Print it again, bigger."
+    ]
+  },
+  "plannedBy": "Claude"
+}
