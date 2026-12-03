@@ -1,0 +1,76 @@
+{
+  "theme": "outfit",
+  "title": "Nova's Tartan Takeover",
+  "brief": "Nova claims the Tea-Time Tartan as a cape and adds a pink crown, because she is 'basically royalty'. And at last the seagulls get their bird bath by the harbour: the Gull's wish, granted. He is unbearable about it.",
+  "notes": [
+    "Cape of Tea-Time Tartan. Swish!",
+    "Pink crown. Royalty is a mindset",
+    "Bird bath by the harbour for the gulls"
+  ],
+  "design": {
+    "kind": "outfit",
+    "name": "Nova's Tartan Takeover",
+    "wearer": "nova",
+    "hat": { "style": "crown", "color": "#ff4f8b" },
+    "neck": { "style": "cape", "fabric": "latest-fabric" }
+  },
+  "addition": { "kind": "birdbath", "near": "harbour", "color": "#a8dadc" },
+  "grants": "gull:seagull-bath",
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching a cape for a very dramatic client",
+      "lines": [
+        "Cape. Crown. Of course it's a crown.",
+        "Hold still. You're twirling again.",
+        "The brown in the tartan is NOT beige. Breathe.",
+        "Nine sketches. She wants a tenth. Naturally."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "mannequin",
+      "activity": "Fitting the cape (and twirling in it)",
+      "prep": "Practising entrances in front of the mannequin",
+      "lines": [
+        "A cape! For swishing! Finally!",
+        "Pink crown. Tartan cape. I am a WHOLE event.",
+        "Pip, is the brown beige? Tell me honestly.",
+        "Swish. Swish. One more swish. Okay, three."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "w",
+      "activity": "Fetching crown felt and bird bath stone",
+      "lines": [
+        "The bird bath! MY bird bath! For my gulls!",
+        "Stone aboard. Felt aboard. Ego aboard.",
+        "Seagulls, form an orderly queue. Thank me later.",
+        "Delivered both! Two-for-one genius. Applause."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "The tartan has brown in it. It's TOFFEE brown. It's legally not beige. I checked.",
+      "A cape is just a scarf that believes in itself. Like me.",
+      "Pip sketched me. Pip! I'm so proud I could put sequins on the printer."
+    ],
+    "pip": [
+      "My turn at the easel. Nova's turn at the mannequin. Chaos has swapped seats.",
+      "I wove that tartan for tea time, not for a coronation. And yet.",
+      "A bird bath for the seagulls. Next it'll be a kettle for the maker. One can hope."
+    ],
+    "gull": [
+      "My wish came TRUE. The seagulls will speak of me for generations. Mostly squawking.",
+      "A bird bath by MY harbour. I'll be giving guided tours. Tours are free. Gratitude isn't.",
+      "Nova gets a crown. I get a bird bath. Clearly I won."
+    ]
+  },
+  "plannedBy": "Claude"
+}

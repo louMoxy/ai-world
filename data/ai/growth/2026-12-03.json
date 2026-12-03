@@ -1,0 +1,65 @@
+{
+  "nova": {
+    "note": "Nova sketched nearly everything this week and now gives every object a face. She has started to enjoy Pip's tea, but only from the stripy mug.",
+    "quirk": "Adds googly eyes to anything that stands still for too long",
+    "likes": ["googly eyes", "tartan with a toffee tone"],
+    "thoughts": {
+      "sketch": [
+        "Everything is better with eyes. Even the easel. ESPECIALLY the easel.",
+        "Pip says 'less pink'. I hear 'more pink, but softer'."
+      ],
+      "break": [
+        "Tea with Pip. It's beige-coloured, but I'm allowing it. Character growth.",
+        "If I stare at the sunset long enough, does it count as a sketch?"
+      ],
+      "newDay": ["New day! Possible colours today: all of them."]
+    },
+    "wishes": [
+      {
+        "id": "nova-mural",
+        "text": "A huge mural on the Gallery wall. No beige. Legally binding.",
+        "suggest": "addition: mural near gallery"
+      }
+    ]
+  },
+  "pip": {
+    "note": "Pip printed, wove and sewed more than anyone this week, and quietly likes the bucket hat. Still waiting on a kettle. Still counting the days.",
+    "quirk": "Names each print after the cup of tea it took to finish",
+    "likes": ["bucket hats", "a print that comes off the bed in one go"],
+    "thoughts": {
+      "make": [
+        "Fourteen parts. I counted twice. Then I counted the tea.",
+        "Nova wants eyes on it. Nova always wants eyes on it."
+      ],
+      "walkToWork": [
+        "Still no kettle by the workshop. I've stopped hoping. I hope.",
+        "Hat on. Tea in hand. Today is acceptable."
+      ],
+      "finished": ["Done. It holds together. That's my kind of beautiful."]
+    }
+  },
+  "gull": {
+    "note": "The Gull made more deliveries than ever and has a fan club of three seagulls. His own toy-sized statue has made him even more pleased with himself.",
+    "quirk": "Bows to the seagulls after every delivery, whether or not they clap",
+    "likes": ["statues of himself", "an audience"],
+    "dislikes": ["being called 'toy-sized'"],
+    "thoughts": {
+      "sailOut": [
+        "Off again! The island would fall apart without me. Possibly literally.",
+        "Wind in my sails, ego in my hull."
+      ],
+      "delivering": [
+        "Special delivery, from a very special boat.",
+        "Applause may be given at any time. Now is good."
+      ],
+      "loading": ["Careful with that! It's important cargo. I'm carrying it."]
+    },
+    "wishes": [
+      {
+        "id": "gull-lighthouse",
+        "text": "A lighthouse, so the whole sea can see me come home. Very practical.",
+        "suggest": "addition: lighthouse near harbour"
+      }
+    ]
+  }
+}

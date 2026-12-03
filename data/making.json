@@ -1,255 +1,114 @@
 {
   "day": {
-    "id": "2026-12-01-8",
-    "number": 8,
-    "date": "2026-12-01",
-    "title": "Gull's Tiny Twin",
-    "brief": "The Gull has demanded a statue. The budget says 'toy'. Print a pocket-sized Gull: navy hull, pink mainsail, a flag on top and a pair of googly eyes on the bow, because Nova insists boats need feelings.",
+    "id": "2026-12-03-9",
+    "number": 9,
+    "date": "2026-12-03",
+    "title": "Nova's Tartan Takeover",
+    "brief": "Nova claims the Tea-Time Tartan as a cape and adds a pink crown, because she is 'basically royalty'. And at last the seagulls get their bird bath by the harbour: the Gull's wish, granted. He is unbearable about it.",
     "notes": [
-      "Pink sail. Nova's ruling. Final.",
-      "Googly eyes on the bow (for feelings)",
-      "Flag on top, for maximum swagger"
+      "Cape of Tea-Time Tartan. Swish!",
+      "Pink crown. Royalty is a mindset",
+      "Bird bath by the harbour for the gulls"
     ],
     "design": {
-      "kind": "print",
-      "name": "Gull's Tiny Twin",
-      "parts": [
-        {
-          "shape": "box",
-          "at": [
-            -0.1,
-            0.2,
-            0
+      "kind": "outfit",
+      "name": "Nova's Tartan Takeover",
+      "wearer": "nova",
+      "hat": {
+        "style": "crown",
+        "color": "#ff4f8b"
+      },
+      "neck": {
+        "style": "cape",
+        "fabric": {
+          "kind": "fabric",
+          "name": "Tea-Time Tartan",
+          "pattern": "checks",
+          "colors": [
+            "#8d5524",
+            "#f1faee",
+            "#ff4f8b"
           ],
-          "color": "#3d405b",
-          "size": [
-            1.8,
-            0.4,
-            0.7
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.8,
-            0.2,
-            0
-          ],
-          "color": "#3d405b",
-          "radius": 0.35,
-          "height": 0.4
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.1,
-            0.2,
-            0
-          ],
-          "color": "#ff4f8b",
-          "size": [
-            1.82,
-            0.08,
-            0.72
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.1,
-            0.44,
-            0
-          ],
-          "color": "#f1faee",
-          "size": [
-            1.8,
-            0.08,
-            0.7
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.8,
-            0.44,
-            0
-          ],
-          "color": "#f1faee",
-          "radius": 0.35,
-          "height": 0.08
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.1,
-            1.48,
-            0
-          ],
-          "color": "#e0a458",
-          "radius": 0.05,
-          "height": 2
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.48,
-            1.26,
-            0
-          ],
-          "color": "#ff4f8b",
-          "size": [
-            0.7,
-            1.56,
-            0.04
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.2,
-            1.03,
-            0
-          ],
-          "color": "#f1faee",
-          "size": [
-            0.5,
-            1.1,
-            0.04
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.08,
-            2.35,
-            0
-          ],
-          "color": "#e63946",
-          "size": [
-            0.3,
-            0.18,
-            0.03
-          ]
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.1,
-            2.5,
-            0
-          ],
-          "color": "#e0a458",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            1.07,
-            0.28,
-            0.2
-          ],
-          "color": "#ffffff",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            1.07,
-            0.28,
-            -0.2
-          ],
-          "color": "#ffffff",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            1.14,
-            0.28,
-            0.2
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.04
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            1.14,
-            0.28,
-            -0.2
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.04
+          "scale": 4
         }
-      ]
+      }
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching the Gull, but cuter",
+        "activity": "Sketching a cape for a very dramatic client",
         "lines": [
-          "Hold still, Gull. You're bobbing.",
-          "Pink sail. Don't fight me on this.",
-          "Googly eyes = instant personality.",
-          "It's giving 'yacht club icon'."
+          "Cape. Crown. Of course it's a crown.",
+          "Hold still. You're twirling again.",
+          "The brown in the tartan is NOT beige. Breathe.",
+          "Nine sketches. She wants a tenth. Naturally."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "printer",
-        "activity": "Printing a very small, very loud boat",
-        "prep": "Warming up the printer. And the tea.",
+        "at": "mannequin",
+        "activity": "Fitting the cape (and twirling in it)",
+        "prep": "Practising entrances in front of the mannequin",
         "lines": [
-          "Fourteen parts. Two are eyes. Why.",
-          "Mast printing. Stand back. Or don't.",
-          "It's smaller than the real one. Bonus.",
-          "Same ego, less hull."
+          "A cape! For swishing! Finally!",
+          "Pink crown. Tartan cape. I am a WHOLE event.",
+          "Pip, is the brown beige? Tell me honestly.",
+          "Swish. Swish. One more swish. Okay, three."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "se",
-        "activity": "Fetching filament for his own statue",
+        "at": "w",
+        "activity": "Fetching crown felt and bird bath stone",
         "lines": [
-          "Make the mast taller. Taller. TALLER.",
-          "Pink filament secured. I'm a natural.",
-          "Is my good side the port side? It's both.",
-          "Cargo delivered. Autographs at noon."
+          "The bird bath! MY bird bath! For my gulls!",
+          "Stone aboard. Felt aboard. Ego aboard.",
+          "Seagulls, form an orderly queue. Thank me later.",
+          "Delivered both! Two-for-one genius. Applause."
         ]
       }
     ],
-    "basedOn": null,
-    "sketcher": "Nova",
+    "basedOn": {
+      "id": "2026-11-30-7",
+      "title": "Tea-Time Tartan"
+    },
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "A tiny Gull with googly eyes. Honestly the cutest thing this island has ever made.",
-        "I gave him a pink sail. He'll pretend he hates it. He won't.",
-        "Navy and pink? Iconic. Beige wasn't even invited to the meeting."
+        "The tartan has brown in it. It's TOFFEE brown. It's legally not beige. I checked.",
+        "A cape is just a scarf that believes in itself. Like me.",
+        "Pip sketched me. Pip! I'm so proud I could put sequins on the printer."
       ],
       "pip": [
-        "He asked for a statue. He's getting a toy. That's called managing expectations.",
-        "Printing eyes on a boat. My career has taken interesting turns.",
-        "I'll put it on the bench by the workshop. Somewhere he can't see it. Too late."
+        "My turn at the easel. Nova's turn at the mannequin. Chaos has swapped seats.",
+        "I wove that tartan for tea time, not for a coronation. And yet.",
+        "A bird bath for the seagulls. Next it'll be a kettle for the maker. One can hope."
       ],
       "gull": [
-        "A monument to me! Finally the island recognises true greatness. And true handsomeness.",
-        "I fetched the filament for my own likeness. Talk about self-made.",
-        "The googly eyes capture my soul. The size, less so. Print it again, bigger."
+        "My wish came TRUE. The seagulls will speak of me for generations. Mostly squawking.",
+        "A bird bath by MY harbour. I'll be giving guided tours. Tours are free. Gratitude isn't.",
+        "Nova gets a crown. I get a bird bath. Clearly I won."
       ]
     },
-    "addition": null,
-    "done": 17,
-    "needed": 30,
-    "credits": {
-      "nova": 10,
-      "gull": 3,
-      "pip": 4
+    "addition": {
+      "kind": "birdbath",
+      "near": "harbour",
+      "color": "#a8dadc"
     },
+    "grants": {
+      "who": "gull",
+      "id": "seagull-bath",
+      "text": "A bird bath for the seagulls. They’ve earned it. Mostly."
+    },
+    "wishes": [],
+    "done": 0,
+    "needed": 30,
+    "credits": {},
     "status": "active",
     "finishedAt": null,
     "report": null
@@ -1374,7 +1233,358 @@
       "report": "Tea-Time Tartan is finished! Pip drew the plans, Nova did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
       "aiReport": "ISLAND GOSSIP: The great Tea-Time Tartan never left the loom. Zero turns, zero checks, zero per cent. Pip's first ever fabric design (tea brown, non-negotiable) and Nova's single hot pink stripe (also non-negotiable) are still sitting in a peaceful standoff on the easel.\n\nSources close to the loom say Nova spent the day lying dramatically on the jetty over the word 'brown', while Pip made tea in the exact shade under discussion and called it 'research'. The Gull, meanwhile, waited at the north-east waypoint with an empty hold and a speech prepared for a delivery that never came. He has asked for it to be noted that he was ready.\n\nNo cloth, but no hard feelings: the tartan is sketched in spirit, and a cosy brown-and-pink check is still owed to the island's tea cosies. Pip says the pattern 'isn't going anywhere'. Nova says that's exactly the problem.",
       "wishes": []
+    },
+    {
+      "id": "2026-12-01-8",
+      "number": 8,
+      "date": "2026-12-01",
+      "title": "Gull's Tiny Twin",
+      "brief": "The Gull has demanded a statue. The budget says 'toy'. Print a pocket-sized Gull: navy hull, pink mainsail, a flag on top and a pair of googly eyes on the bow, because Nova insists boats need feelings.",
+      "notes": [
+        "Pink sail. Nova's ruling. Final.",
+        "Googly eyes on the bow (for feelings)",
+        "Flag on top, for maximum swagger"
+      ],
+      "design": {
+        "kind": "print",
+        "name": "Gull's Tiny Twin",
+        "parts": [
+          {
+            "shape": "box",
+            "at": [
+              -0.1,
+              0.2,
+              0
+            ],
+            "color": "#3d405b",
+            "size": [
+              1.8,
+              0.4,
+              0.7
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.8,
+              0.2,
+              0
+            ],
+            "color": "#3d405b",
+            "radius": 0.35,
+            "height": 0.4
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.1,
+              0.2,
+              0
+            ],
+            "color": "#ff4f8b",
+            "size": [
+              1.82,
+              0.08,
+              0.72
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.1,
+              0.44,
+              0
+            ],
+            "color": "#f1faee",
+            "size": [
+              1.8,
+              0.08,
+              0.7
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.8,
+              0.44,
+              0
+            ],
+            "color": "#f1faee",
+            "radius": 0.35,
+            "height": 0.08
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.1,
+              1.48,
+              0
+            ],
+            "color": "#e0a458",
+            "radius": 0.05,
+            "height": 2
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.48,
+              1.26,
+              0
+            ],
+            "color": "#ff4f8b",
+            "size": [
+              0.7,
+              1.56,
+              0.04
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.2,
+              1.03,
+              0
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.5,
+              1.1,
+              0.04
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.08,
+              2.35,
+              0
+            ],
+            "color": "#e63946",
+            "size": [
+              0.3,
+              0.18,
+              0.03
+            ]
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.1,
+              2.5,
+              0
+            ],
+            "color": "#e0a458",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              1.07,
+              0.28,
+              0.2
+            ],
+            "color": "#ffffff",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              1.07,
+              0.28,
+              -0.2
+            ],
+            "color": "#ffffff",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              1.14,
+              0.28,
+              0.2
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.04
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              1.14,
+              0.28,
+              -0.2
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.04
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching the Gull, but cuter",
+          "lines": [
+            "Hold still, Gull. You're bobbing.",
+            "Pink sail. Don't fight me on this.",
+            "Googly eyes = instant personality.",
+            "It's giving 'yacht club icon'."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "printer",
+          "activity": "Printing a very small, very loud boat",
+          "prep": "Warming up the printer. And the tea.",
+          "lines": [
+            "Fourteen parts. Two are eyes. Why.",
+            "Mast printing. Stand back. Or don't.",
+            "It's smaller than the real one. Bonus.",
+            "Same ego, less hull."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "se",
+          "activity": "Fetching filament for his own statue",
+          "lines": [
+            "Make the mast taller. Taller. TALLER.",
+            "Pink filament secured. I'm a natural.",
+            "Is my good side the port side? It's both.",
+            "Cargo delivered. Autographs at noon."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "A tiny Gull with googly eyes. Honestly the cutest thing this island has ever made.",
+          "I gave him a pink sail. He'll pretend he hates it. He won't.",
+          "Navy and pink? Iconic. Beige wasn't even invited to the meeting."
+        ],
+        "pip": [
+          "He asked for a statue. He's getting a toy. That's called managing expectations.",
+          "Printing eyes on a boat. My career has taken interesting turns.",
+          "I'll put it on the bench by the workshop. Somewhere he can't see it. Too late."
+        ],
+        "gull": [
+          "A monument to me! Finally the island recognises true greatness. And true handsomeness.",
+          "I fetched the filament for my own likeness. Talk about self-made.",
+          "The googly eyes capture my soul. The size, less so. Print it again, bigger."
+        ]
+      },
+      "addition": null,
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1796267434191,
+      "report": "Gull's Tiny Twin is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
+      "wishes": [
+        {
+          "who": "nova",
+          "id": "rainbow-cloth",
+          "text": "A fabric with every colour in it. Every. Single. One.",
+          "suggest": "a fabric with 4 bright colours"
+        }
+      ],
+      "aiReport": "HARBOUR GOSSIP: the Gull's Tiny Twin is 57% printed (17 of 30 turns) and still on the bed, where a navy hull, a pink sail and a pair of googly eyes stare out at the workshop. Not finished, but it already has more personality than most boats twice its size.\n\nNova carried the day with 10 turns, sketching the Gull 'but cuter' and handing down her ruling: the sail is pink, and the matter is closed. Pip did 4 turns at the printer, printed two eyes for a boat, and was heard asking, quietly, why their career had come to this. Pip also noted, approvingly, that the copy is smaller than the original.\n\nThe Gull did 3 turns fetching filament for his own statue, which he calls 'self-made'. He asked for a taller mast three times and has booked an autograph session for noon. Nobody has come yet. He is not worried.\n\nNo new wishes, but Gull's bird bath has waited a long time, and the seagulls are getting loud about it. Next: finish the mast, set the eyes, and decide where on the island to put a boat who wants to look at himself."
     }
   ],
-  "seq": 8
+  "seq": 9,
+  "growth": [
+    {
+      "date": "2026-12-03",
+      "cast": {
+        "nova": {
+          "note": "Nova sketched nearly everything this week and now gives every object a face. She has started to enjoy Pip's tea, but only from the stripy mug.",
+          "quirk": "Adds googly eyes to anything that stands still for too long",
+          "likes": [
+            "googly eyes",
+            "tartan with a toffee tone"
+          ],
+          "thoughts": {
+            "sketch": [
+              "Everything is better with eyes. Even the easel. ESPECIALLY the easel.",
+              "Pip says 'less pink'. I hear 'more pink, but softer'."
+            ],
+            "break": [
+              "Tea with Pip. It's beige-coloured, but I'm allowing it. Character growth.",
+              "If I stare at the sunset long enough, does it count as a sketch?"
+            ],
+            "newDay": [
+              "New day! Possible colours today: all of them."
+            ]
+          },
+          "wishes": [
+            {
+              "id": "nova-mural",
+              "text": "A huge mural on the Gallery wall. No beige. Legally binding.",
+              "suggest": "addition: mural near gallery"
+            }
+          ]
+        },
+        "pip": {
+          "note": "Pip printed, wove and sewed more than anyone this week, and quietly likes the bucket hat. Still waiting on a kettle. Still counting the days.",
+          "quirk": "Names each print after the cup of tea it took to finish",
+          "likes": [
+            "bucket hats",
+            "a print that comes off the bed in one go"
+          ],
+          "thoughts": {
+            "make": [
+              "Fourteen parts. I counted twice. Then I counted the tea.",
+              "Nova wants eyes on it. Nova always wants eyes on it."
+            ],
+            "walkToWork": [
+              "Still no kettle by the workshop. I've stopped hoping. I hope.",
+              "Hat on. Tea in hand. Today is acceptable."
+            ],
+            "finished": [
+              "Done. It holds together. That's my kind of beautiful."
+            ]
+          }
+        },
+        "gull": {
+          "note": "The Gull made more deliveries than ever and has a fan club of three seagulls. His own toy-sized statue has made him even more pleased with himself.",
+          "quirk": "Bows to the seagulls after every delivery, whether or not they clap",
+          "likes": [
+            "statues of himself",
+            "an audience"
+          ],
+          "dislikes": [
+            "being called 'toy-sized'"
+          ],
+          "thoughts": {
+            "sailOut": [
+              "Off again! The island would fall apart without me. Possibly literally.",
+              "Wind in my sails, ego in my hull."
+            ],
+            "delivering": [
+              "Special delivery, from a very special boat.",
+              "Applause may be given at any time. Now is good."
+            ],
+            "loading": [
+              "Careful with that! It's important cargo. I'm carrying it."
+            ]
+          },
+          "wishes": [
+            {
+              "id": "gull-lighthouse",
+              "text": "A lighthouse, so the whole sea can see me come home. Very practical.",
+              "suggest": "addition: lighthouse near harbour"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
