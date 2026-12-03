@@ -106,9 +106,13 @@
       "text": "A bird bath for the seagulls. They’ve earned it. Mostly."
     },
     "wishes": [],
-    "done": 0,
+    "done": 14,
     "needed": 30,
-    "credits": {},
+    "credits": {
+      "pip": 9,
+      "gull": 2,
+      "nova": 3
+    },
     "status": "active",
     "finishedAt": null,
     "report": null

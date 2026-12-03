@@ -1,0 +1,41 @@
+{
+  "theme": "print",
+  "title": "Cedric the Googly Cactus",
+  "brief": "Print a cactus in a terracotta pot with two arms, a pink flower on top and (Nova insists) googly eyes. It needs no watering, which Pip calls the best feature of any plant ever.",
+  "notes": ["Two arms: one waving, one shrugging", "Googly eyes are NOT optional", "Pink flower hat, obviously"],
+  "design": {
+    "kind": "print",
+    "name": "Cedric the Googly Cactus",
+    "parts": [
+      { "shape": "cylinder", "radius": 0.55, "radiusTop": 0.68, "height": 0.7, "at": [0, 0.35, 0], "color": "#e07a5f" },
+      { "shape": "torus", "radius": 0.68, "tube": 0.08, "at": [0, 0.7, 0], "rot": [90, 0, 0], "color": "#c8553d" },
+      { "shape": "cylinder", "radius": 0.62, "height": 0.06, "at": [0, 0.7, 0], "color": "#6b4226" },
+      { "shape": "cylinder", "radius": 0.35, "height": 1.3, "at": [0, 1.35, 0], "color": "#52b788" },
+      { "shape": "sphere", "radius": 0.35, "at": [0, 2.0, 0], "color": "#52b788" },
+      { "shape": "cylinder", "radius": 0.14, "height": 0.45, "at": [-0.5, 1.3, 0], "rot": [0, 0, 90], "color": "#40916c" },
+      { "shape": "cylinder", "radius": 0.14, "height": 0.5, "at": [-0.7, 1.55, 0], "color": "#40916c" },
+      { "shape": "sphere", "radius": 0.14, "at": [-0.7, 1.8, 0], "color": "#40916c" },
+      { "shape": "cylinder", "radius": 0.14, "height": 0.45, "at": [0.5, 1.1, 0], "rot": [0, 0, 90], "color": "#40916c" },
+      { "shape": "cylinder", "radius": 0.14, "height": 0.4, "at": [0.7, 1.3, 0], "color": "#40916c" },
+      { "shape": "sphere", "radius": 0.14, "at": [0.7, 1.5, 0], "color": "#40916c" },
+      { "shape": "sphere", "radius": 0.11, "at": [-0.13, 1.75, 0.31], "color": "#ffffff" },
+      { "shape": "sphere", "radius": 0.11, "at": [0.13, 1.75, 0.31], "color": "#ffffff" },
+      { "shape": "sphere", "radius": 0.05, "at": [-0.11, 1.72, 0.41], "color": "#1d1d1d" },
+      { "shape": "sphere", "radius": 0.05, "at": [0.16, 1.77, 0.41], "color": "#1d1d1d" },
+      { "shape": "torus", "radius": 0.08, "tube": 0.025, "at": [0, 1.52, 0.33], "color": "#1d1d1d" },
+      { "shape": "sphere", "radius": 0.14, "at": [0, 2.4, 0], "color": "#ff4f8b" },
+      { "shape": "sphere", "radius": 0.06, "at": [0, 2.52, 0], "color": "#ffd166" }
+    ]
+  },
+  "tasks": [
+    { "who": "nova", "job": "sketch", "at": "easel", "activity": "Sketching Cedric's best side", "lines": ["His name is Cedric. He told me.", "Darling, the eyes MAKE the cactus.", "Pink flower. Non-negotiable.", "Terracotta: beige's fabulous cousin."] },
+    { "who": "pip", "job": "make", "at": "printer", "activity": "Printing a cactus with feelings", "prep": "Loading green filament", "lines": ["A plant I can't kill. Finally.", "The eyes are watching me print.", "Layer 212. Cedric remains smug.", "Arms printing. One of them is shrugging."] },
+    { "who": "gull", "job": "fetch", "at": "sw", "activity": "Fetching cactus-green filament", "lines": ["Green filament, delivered by ME!", "Applause welcome. Seagulls, cue.", "Not one spool got soggy. Legend."] }
+  ],
+  "thoughts": {
+    "nova": ["Cedric is the first plant with a proper personality. And eyebrows next time.", "If anyone suggests a beige pot I will simply leave the island.", "Googly eyes are just tiny spotlights for the soul."],
+    "pip": ["A plant that needs no water, no fuss and no talking to. My kind of plant.", "Nova has named it. That means we're keeping it. Noted.", "I'll name this print 'Second Cup, Slightly Stewed'.", "Still no kettle. Cedric understands. Cedric is also dry."],
+    "gull": ["The cactus only exists because of my filament run. Write that down.", "Cedric and I share one thing: we both look excellent standing still.", "Three seagulls watched me unload. A sell-out crowd."]
+  },
+  "plannedBy": "Claude"
+}
