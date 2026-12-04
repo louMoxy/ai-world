@@ -1,118 +1,291 @@
 {
   "day": {
-    "id": "2026-12-03-9",
-    "number": 9,
-    "date": "2026-12-03",
-    "title": "Nova's Tartan Takeover",
-    "brief": "Nova claims the Tea-Time Tartan as a cape and adds a pink crown, because she is 'basically royalty'. And at last the seagulls get their bird bath by the harbour: the Gull's wish, granted. He is unbearable about it.",
+    "id": "2026-12-04-10",
+    "number": 10,
+    "date": "2026-12-04",
+    "title": "Cedric the Googly Cactus",
+    "brief": "Print a cactus in a terracotta pot with two arms, a pink flower on top and (Nova insists) googly eyes. It needs no watering, which Pip calls the best feature of any plant ever.",
     "notes": [
-      "Cape of Tea-Time Tartan. Swish!",
-      "Pink crown. Royalty is a mindset",
-      "Bird bath by the harbour for the gulls"
+      "Two arms: one waving, one shrugging",
+      "Googly eyes are NOT optional",
+      "Pink flower hat, obviously"
     ],
     "design": {
-      "kind": "outfit",
-      "name": "Nova's Tartan Takeover",
-      "wearer": "nova",
-      "hat": {
-        "style": "crown",
-        "color": "#ff4f8b"
-      },
-      "neck": {
-        "style": "cape",
-        "fabric": {
-          "kind": "fabric",
-          "name": "Tea-Time Tartan",
-          "pattern": "checks",
-          "colors": [
-            "#8d5524",
-            "#f1faee",
-            "#ff4f8b"
+      "kind": "print",
+      "name": "Cedric the Googly Cactus",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            0.35,
+            0
           ],
-          "scale": 4
+          "color": "#e07a5f",
+          "radius": 0.55,
+          "height": 0.7,
+          "radiusTop": 0.68
+        },
+        {
+          "shape": "torus",
+          "at": [
+            0,
+            0.7,
+            0
+          ],
+          "color": "#c8553d",
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "radius": 0.68,
+          "tube": 0.08
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            0.7,
+            0
+          ],
+          "color": "#6b4226",
+          "radius": 0.62,
+          "height": 0.06
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            1.35,
+            0
+          ],
+          "color": "#52b788",
+          "radius": 0.35,
+          "height": 1.3
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            2,
+            0
+          ],
+          "color": "#52b788",
+          "radius": 0.35
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            -0.5,
+            1.3,
+            0
+          ],
+          "color": "#40916c",
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "radius": 0.14,
+          "height": 0.45
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            -0.7,
+            1.55,
+            0
+          ],
+          "color": "#40916c",
+          "radius": 0.14,
+          "height": 0.5
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.7,
+            1.8,
+            0
+          ],
+          "color": "#40916c",
+          "radius": 0.14
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.5,
+            1.1,
+            0
+          ],
+          "color": "#40916c",
+          "rot": [
+            0,
+            0,
+            90
+          ],
+          "radius": 0.14,
+          "height": 0.45
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.7,
+            1.3,
+            0
+          ],
+          "color": "#40916c",
+          "radius": 0.14,
+          "height": 0.4
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.7,
+            1.5,
+            0
+          ],
+          "color": "#40916c",
+          "radius": 0.14
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.13,
+            1.75,
+            0.31
+          ],
+          "color": "#ffffff",
+          "radius": 0.11
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.13,
+            1.75,
+            0.31
+          ],
+          "color": "#ffffff",
+          "radius": 0.11
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.11,
+            1.72,
+            0.41
+          ],
+          "color": "#1d1d1d",
+          "radius": 0.05
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.16,
+            1.77,
+            0.41
+          ],
+          "color": "#1d1d1d",
+          "radius": 0.05
+        },
+        {
+          "shape": "torus",
+          "at": [
+            0,
+            1.52,
+            0.33
+          ],
+          "color": "#1d1d1d",
+          "radius": 0.08,
+          "tube": 0.025
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            2.4,
+            0
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.14
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            2.52,
+            0
+          ],
+          "color": "#ffd166",
+          "radius": 0.06
         }
-      }
+      ]
     },
     "tasks": [
       {
-        "who": "pip",
+        "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching a cape for a very dramatic client",
+        "activity": "Sketching Cedric's best side",
         "lines": [
-          "Cape. Crown. Of course it's a crown.",
-          "Hold still. You're twirling again.",
-          "The brown in the tartan is NOT beige. Breathe.",
-          "Nine sketches. She wants a tenth. Naturally."
+          "His name is Cedric. He told me.",
+          "Darling, the eyes MAKE the cactus.",
+          "Pink flower. Non-negotiable.",
+          "Terracotta: beige's fabulous cousin."
         ]
       },
       {
-        "who": "nova",
+        "who": "pip",
         "job": "make",
-        "at": "mannequin",
-        "activity": "Fitting the cape (and twirling in it)",
-        "prep": "Practising entrances in front of the mannequin",
+        "at": "printer",
+        "activity": "Printing a cactus with feelings",
+        "prep": "Loading green filament",
         "lines": [
-          "A cape! For swishing! Finally!",
-          "Pink crown. Tartan cape. I am a WHOLE event.",
-          "Pip, is the brown beige? Tell me honestly.",
-          "Swish. Swish. One more swish. Okay, three."
+          "A plant I can't kill. Finally.",
+          "The eyes are watching me print.",
+          "Layer 212. Cedric remains smug.",
+          "Arms printing. One of them is shrugging."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "w",
-        "activity": "Fetching crown felt and bird bath stone",
+        "at": "sw",
+        "activity": "Fetching cactus-green filament",
         "lines": [
-          "The bird bath! MY bird bath! For my gulls!",
-          "Stone aboard. Felt aboard. Ego aboard.",
-          "Seagulls, form an orderly queue. Thank me later.",
-          "Delivered both! Two-for-one genius. Applause."
+          "Green filament, delivered by ME!",
+          "Applause welcome. Seagulls, cue.",
+          "Not one spool got soggy. Legend."
         ]
       }
     ],
-    "basedOn": {
-      "id": "2026-11-30-7",
-      "title": "Tea-Time Tartan"
-    },
-    "sketcher": "Pip",
+    "basedOn": null,
+    "sketcher": "Nova",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "The tartan has brown in it. It's TOFFEE brown. It's legally not beige. I checked.",
-        "A cape is just a scarf that believes in itself. Like me.",
-        "Pip sketched me. Pip! I'm so proud I could put sequins on the printer."
+        "Cedric is the first plant with a proper personality. And eyebrows next time.",
+        "If anyone suggests a beige pot I will simply leave the island.",
+        "Googly eyes are just tiny spotlights for the soul."
       ],
       "pip": [
-        "My turn at the easel. Nova's turn at the mannequin. Chaos has swapped seats.",
-        "I wove that tartan for tea time, not for a coronation. And yet.",
-        "A bird bath for the seagulls. Next it'll be a kettle for the maker. One can hope."
+        "A plant that needs no water, no fuss and no talking to. My kind of plant.",
+        "Nova has named it. That means we're keeping it. Noted.",
+        "I'll name this print 'Second Cup, Slightly Stewed'.",
+        "Still no kettle. Cedric understands. Cedric is also dry."
       ],
       "gull": [
-        "My wish came TRUE. The seagulls will speak of me for generations. Mostly squawking.",
-        "A bird bath by MY harbour. I'll be giving guided tours. Tours are free. Gratitude isn't.",
-        "Nova gets a crown. I get a bird bath. Clearly I won."
+        "The cactus only exists because of my filament run. Write that down.",
+        "Cedric and I share one thing: we both look excellent standing still.",
+        "Three seagulls watched me unload. A sell-out crowd."
       ]
     },
-    "addition": {
-      "kind": "birdbath",
-      "near": "harbour",
-      "color": "#a8dadc"
-    },
-    "grants": {
-      "who": "gull",
-      "id": "seagull-bath",
-      "text": "A bird bath for the seagulls. They’ve earned it. Mostly."
-    },
+    "addition": null,
+    "grants": null,
     "wishes": [],
-    "done": 14,
+    "done": 0,
     "needed": 30,
-    "credits": {
-      "pip": 9,
-      "gull": 2,
-      "nova": 3
-    },
+    "credits": {},
     "status": "active",
     "finishedAt": null,
     "report": null
@@ -1501,9 +1674,135 @@
         }
       ],
       "aiReport": "HARBOUR GOSSIP: the Gull's Tiny Twin is 57% printed (17 of 30 turns) and still on the bed, where a navy hull, a pink sail and a pair of googly eyes stare out at the workshop. Not finished, but it already has more personality than most boats twice its size.\n\nNova carried the day with 10 turns, sketching the Gull 'but cuter' and handing down her ruling: the sail is pink, and the matter is closed. Pip did 4 turns at the printer, printed two eyes for a boat, and was heard asking, quietly, why their career had come to this. Pip also noted, approvingly, that the copy is smaller than the original.\n\nThe Gull did 3 turns fetching filament for his own statue, which he calls 'self-made'. He asked for a taller mast three times and has booked an autograph session for noon. Nobody has come yet. He is not worried.\n\nNo new wishes, but Gull's bird bath has waited a long time, and the seagulls are getting loud about it. Next: finish the mast, set the eyes, and decide where on the island to put a boat who wants to look at himself."
+    },
+    {
+      "id": "2026-12-03-9",
+      "number": 9,
+      "date": "2026-12-03",
+      "title": "Nova's Tartan Takeover",
+      "brief": "Nova claims the Tea-Time Tartan as a cape and adds a pink crown, because she is 'basically royalty'. And at last the seagulls get their bird bath by the harbour: the Gull's wish, granted. He is unbearable about it.",
+      "notes": [
+        "Cape of Tea-Time Tartan. Swish!",
+        "Pink crown. Royalty is a mindset",
+        "Bird bath by the harbour for the gulls"
+      ],
+      "design": {
+        "kind": "outfit",
+        "name": "Nova's Tartan Takeover",
+        "wearer": "nova",
+        "hat": {
+          "style": "crown",
+          "color": "#ff4f8b"
+        },
+        "neck": {
+          "style": "cape",
+          "fabric": {
+            "kind": "fabric",
+            "name": "Tea-Time Tartan",
+            "pattern": "checks",
+            "colors": [
+              "#8d5524",
+              "#f1faee",
+              "#ff4f8b"
+            ],
+            "scale": 4
+          }
+        }
+      },
+      "tasks": [
+        {
+          "who": "pip",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching a cape for a very dramatic client",
+          "lines": [
+            "Cape. Crown. Of course it's a crown.",
+            "Hold still. You're twirling again.",
+            "The brown in the tartan is NOT beige. Breathe.",
+            "Nine sketches. She wants a tenth. Naturally."
+          ]
+        },
+        {
+          "who": "nova",
+          "job": "make",
+          "at": "mannequin",
+          "activity": "Fitting the cape (and twirling in it)",
+          "prep": "Practising entrances in front of the mannequin",
+          "lines": [
+            "A cape! For swishing! Finally!",
+            "Pink crown. Tartan cape. I am a WHOLE event.",
+            "Pip, is the brown beige? Tell me honestly.",
+            "Swish. Swish. One more swish. Okay, three."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "w",
+          "activity": "Fetching crown felt and bird bath stone",
+          "lines": [
+            "The bird bath! MY bird bath! For my gulls!",
+            "Stone aboard. Felt aboard. Ego aboard.",
+            "Seagulls, form an orderly queue. Thank me later.",
+            "Delivered both! Two-for-one genius. Applause."
+          ]
+        }
+      ],
+      "basedOn": {
+        "id": "2026-11-30-7",
+        "title": "Tea-Time Tartan"
+      },
+      "sketcher": "Pip",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "The tartan has brown in it. It's TOFFEE brown. It's legally not beige. I checked.",
+          "A cape is just a scarf that believes in itself. Like me.",
+          "Pip sketched me. Pip! I'm so proud I could put sequins on the printer."
+        ],
+        "pip": [
+          "My turn at the easel. Nova's turn at the mannequin. Chaos has swapped seats.",
+          "I wove that tartan for tea time, not for a coronation. And yet.",
+          "A bird bath for the seagulls. Next it'll be a kettle for the maker. One can hope."
+        ],
+        "gull": [
+          "My wish came TRUE. The seagulls will speak of me for generations. Mostly squawking.",
+          "A bird bath by MY harbour. I'll be giving guided tours. Tours are free. Gratitude isn't.",
+          "Nova gets a crown. I get a bird bath. Clearly I won."
+        ]
+      },
+      "addition": {
+        "kind": "birdbath",
+        "near": "harbour",
+        "color": "#a8dadc"
+      },
+      "grants": {
+        "who": "gull",
+        "id": "seagull-bath",
+        "text": "A bird bath for the seagulls. They’ve earned it. Mostly."
+      },
+      "wishes": [
+        {
+          "who": "nova",
+          "id": "mural",
+          "text": "The Gallery needs a mural. A BIG one. Plain walls are a cry for help.",
+          "suggest": "addition: mural near gallery"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "pip": 13,
+        "gull": 6,
+        "nova": 11
+      },
+      "status": "finished",
+      "finishedAt": 1796367785882,
+      "report": "Nova's Tartan Takeover is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Nova is wearing it around the island.",
+      "aiReport": "ISLAND GOSSIP: Nova's Tartan Takeover is HALF a coronation. The pink crown and Tea-Time Tartan cape reached 14 of 30 turns (47%) before the sun gave up. Our sources say the cape is mostly there. The swishing is fully there.\n\nPip did the heavy lifting with 9 turns at the easel, sketching a client who would not stop twirling. Pip confirmed, again, that the brown in the tartan is toffee and not beige. Nova managed 3 turns at the mannequin and an unknown number of practice entrances. Witnesses report she said 'one more swish' at least four times.\n\nThe Gull did 2 delivery runs, bringing crown felt and stone for his long-awaited bird bath by the harbour. His wish is officially granted, and the seagulls now have somewhere to bathe. The Gull has already started giving tours. Nobody asked for one.\n\nTomorrow: finish the cape, place the crown, and see if royalty makes Nova any easier to fit. Pip's kettle is still a wish. Pip has noticed that the seagulls got water before the maker got tea."
     }
   ],
-  "seq": 9,
+  "seq": 10,
   "growth": [
     {
       "date": "2026-12-03",
