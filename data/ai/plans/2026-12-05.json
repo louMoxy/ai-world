@@ -1,0 +1,77 @@
+{
+  "theme": "fabric",
+  "title": "Kettle Day Tea Towel",
+  "brief": "Pip's wish comes true: a real kettle by the Workshop! To celebrate, Pip sketches and Nova weaves a spotty tea towel to dry the mugs. Pink and navy spots on cream. Nova checked twice: not a speck of beige.",
+  "notes": [
+    "Spots, like bubbles in a boiling kettle",
+    "Cream, NOT beige (Nova checked twice)",
+    "Big enough for the stripy mug"
+  ],
+  "grants": "pip:kettle",
+  "addition": { "kind": "kettle", "near": "workshop", "color": "#3d405b" },
+  "design": {
+    "kind": "fabric",
+    "name": "Kettle Day Tea Towel",
+    "pattern": "spots",
+    "colors": ["#f1faee", "#ff4f8b", "#3d405b"],
+    "scale": 3
+  },
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching a tea towel, emotionally",
+      "lines": [
+        "A kettle. An actual kettle.",
+        "I am not crying. It's steam.",
+        "Spots. Evenly spaced. Obviously.",
+        "Ten days. I counted. Worth it."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "loom",
+      "activity": "Weaving pink spots at top speed",
+      "prep": "Threading the loom in cream",
+      "lines": [
+        "Cream is beige's glamorous sister.",
+        "More pink! The kettle deserves it.",
+        "Pip smiled. I SAW it. Twice.",
+        "Should the towel have eyes? No? Fine."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "e",
+      "activity": "Fetching pink yarn and a kettle",
+      "lines": [
+        "Kettle delivered! By ME! Applause!",
+        "Carried it level. Not a drop spilt.",
+        "Seagulls, bow. Then I'll bow back.",
+        "History will call this Gull Day."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "Pip finally has a kettle and I get to weave spots. Everyone wins. Mostly me.",
+      "Cream is allowed. Cream is confident. Beige is cream that gave up.",
+      "If Pip names this towel after a cup of tea, I'm naming the kettle Duchess."
+    ],
+    "pip": [
+      "There is a kettle by the Workshop. I have checked it four times. It's still there.",
+      "First cup goes to the kettle itself. Out of respect.",
+      "I'll call this towel 'First Proper Brew'. Nova has called the kettle Duchess. Fine.",
+      "Spots must be evenly spaced. This is not a request."
+    ],
+    "gull": [
+      "The kettle arrived by sea. By me. Pip's tea is basically my achievement.",
+      "Ten days Pip waited, and I delivered it in one trip. Some call that heroic.",
+      "I've asked for the first cup. Pip said boats don't drink tea. Rude, but noted."
+    ]
+  },
+  "plannedBy": "Claude"
+}

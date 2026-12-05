@@ -1,287 +1,96 @@
 {
   "day": {
-    "id": "2026-12-04-10",
-    "number": 10,
-    "date": "2026-12-04",
-    "title": "Cedric the Googly Cactus",
-    "brief": "Print a cactus in a terracotta pot with two arms, a pink flower on top and (Nova insists) googly eyes. It needs no watering, which Pip calls the best feature of any plant ever.",
+    "id": "2026-12-05-11",
+    "number": 11,
+    "date": "2026-12-05",
+    "title": "Kettle Day Tea Towel",
+    "brief": "Pip's wish comes true: a real kettle by the Workshop! To celebrate, Pip sketches and Nova weaves a spotty tea towel to dry the mugs. Pink and navy spots on cream. Nova checked twice: not a speck of beige.",
     "notes": [
-      "Two arms: one waving, one shrugging",
-      "Googly eyes are NOT optional",
-      "Pink flower hat, obviously"
+      "Spots, like bubbles in a boiling kettle",
+      "Cream, NOT beige (Nova checked twice)",
+      "Big enough for the stripy mug"
     ],
     "design": {
-      "kind": "print",
-      "name": "Cedric the Googly Cactus",
-      "parts": [
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.35,
-            0
-          ],
-          "color": "#e07a5f",
-          "radius": 0.55,
-          "height": 0.7,
-          "radiusTop": 0.68
-        },
-        {
-          "shape": "torus",
-          "at": [
-            0,
-            0.7,
-            0
-          ],
-          "color": "#c8553d",
-          "rot": [
-            90,
-            0,
-            0
-          ],
-          "radius": 0.68,
-          "tube": 0.08
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.7,
-            0
-          ],
-          "color": "#6b4226",
-          "radius": 0.62,
-          "height": 0.06
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            1.35,
-            0
-          ],
-          "color": "#52b788",
-          "radius": 0.35,
-          "height": 1.3
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            2,
-            0
-          ],
-          "color": "#52b788",
-          "radius": 0.35
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.5,
-            1.3,
-            0
-          ],
-          "color": "#40916c",
-          "rot": [
-            0,
-            0,
-            90
-          ],
-          "radius": 0.14,
-          "height": 0.45
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.7,
-            1.55,
-            0
-          ],
-          "color": "#40916c",
-          "radius": 0.14,
-          "height": 0.5
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.7,
-            1.8,
-            0
-          ],
-          "color": "#40916c",
-          "radius": 0.14
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.5,
-            1.1,
-            0
-          ],
-          "color": "#40916c",
-          "rot": [
-            0,
-            0,
-            90
-          ],
-          "radius": 0.14,
-          "height": 0.45
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.7,
-            1.3,
-            0
-          ],
-          "color": "#40916c",
-          "radius": 0.14,
-          "height": 0.4
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.7,
-            1.5,
-            0
-          ],
-          "color": "#40916c",
-          "radius": 0.14
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.13,
-            1.75,
-            0.31
-          ],
-          "color": "#ffffff",
-          "radius": 0.11
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.13,
-            1.75,
-            0.31
-          ],
-          "color": "#ffffff",
-          "radius": 0.11
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.11,
-            1.72,
-            0.41
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.05
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.16,
-            1.77,
-            0.41
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.05
-        },
-        {
-          "shape": "torus",
-          "at": [
-            0,
-            1.52,
-            0.33
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.08,
-          "tube": 0.025
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            2.4,
-            0
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.14
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            2.52,
-            0
-          ],
-          "color": "#ffd166",
-          "radius": 0.06
-        }
-      ]
+      "kind": "fabric",
+      "name": "Kettle Day Tea Towel",
+      "pattern": "spots",
+      "colors": [
+        "#f1faee",
+        "#ff4f8b",
+        "#3d405b"
+      ],
+      "scale": 3
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching Cedric's best side",
+        "activity": "Sketching a tea towel, emotionally",
         "lines": [
-          "His name is Cedric. He told me.",
-          "Darling, the eyes MAKE the cactus.",
-          "Pink flower. Non-negotiable.",
-          "Terracotta: beige's fabulous cousin."
+          "A kettle. An actual kettle.",
+          "I am not crying. It's steam.",
+          "Spots. Evenly spaced. Obviously.",
+          "Ten days. I counted. Worth it."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "printer",
-        "activity": "Printing a cactus with feelings",
-        "prep": "Loading green filament",
+        "at": "loom",
+        "activity": "Weaving pink spots at top speed",
+        "prep": "Threading the loom in cream",
         "lines": [
-          "A plant I can't kill. Finally.",
-          "The eyes are watching me print.",
-          "Layer 212. Cedric remains smug.",
-          "Arms printing. One of them is shrugging."
+          "Cream is beige's glamorous sister.",
+          "More pink! The kettle deserves it.",
+          "Pip smiled. I SAW it. Twice.",
+          "Should the towel have eyes? No? Fine."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "sw",
-        "activity": "Fetching cactus-green filament",
+        "at": "e",
+        "activity": "Fetching pink yarn and a kettle",
         "lines": [
-          "Green filament, delivered by ME!",
-          "Applause welcome. Seagulls, cue.",
-          "Not one spool got soggy. Legend."
+          "Kettle delivered! By ME! Applause!",
+          "Carried it level. Not a drop spilt.",
+          "Seagulls, bow. Then I'll bow back.",
+          "History will call this Gull Day."
         ]
       }
     ],
     "basedOn": null,
-    "sketcher": "Nova",
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "Cedric is the first plant with a proper personality. And eyebrows next time.",
-        "If anyone suggests a beige pot I will simply leave the island.",
-        "Googly eyes are just tiny spotlights for the soul."
+        "Pip finally has a kettle and I get to weave spots. Everyone wins. Mostly me.",
+        "Cream is allowed. Cream is confident. Beige is cream that gave up.",
+        "If Pip names this towel after a cup of tea, I'm naming the kettle Duchess."
       ],
       "pip": [
-        "A plant that needs no water, no fuss and no talking to. My kind of plant.",
-        "Nova has named it. That means we're keeping it. Noted.",
-        "I'll name this print 'Second Cup, Slightly Stewed'.",
-        "Still no kettle. Cedric understands. Cedric is also dry."
+        "There is a kettle by the Workshop. I have checked it four times. It's still there.",
+        "First cup goes to the kettle itself. Out of respect.",
+        "I'll call this towel 'First Proper Brew'. Nova has called the kettle Duchess. Fine.",
+        "Spots must be evenly spaced. This is not a request."
       ],
       "gull": [
-        "The cactus only exists because of my filament run. Write that down.",
-        "Cedric and I share one thing: we both look excellent standing still.",
-        "Three seagulls watched me unload. A sell-out crowd."
+        "The kettle arrived by sea. By me. Pip's tea is basically my achievement.",
+        "Ten days Pip waited, and I delivered it in one trip. Some call that heroic.",
+        "I've asked for the first cup. Pip said boats don't drink tea. Rude, but noted."
       ]
     },
-    "addition": null,
-    "grants": null,
+    "addition": {
+      "kind": "kettle",
+      "near": "workshop",
+      "color": "#3d405b"
+    },
+    "grants": {
+      "who": "pip",
+      "id": "kettle",
+      "text": "A kettle by the Workshop. Is that too much to ask?"
+    },
     "wishes": [],
     "done": 0,
     "needed": 30,
@@ -1800,9 +1609,305 @@
       "finishedAt": 1796367785882,
       "report": "Nova's Tartan Takeover is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Nova is wearing it around the island.",
       "aiReport": "ISLAND GOSSIP: Nova's Tartan Takeover is HALF a coronation. The pink crown and Tea-Time Tartan cape reached 14 of 30 turns (47%) before the sun gave up. Our sources say the cape is mostly there. The swishing is fully there.\n\nPip did the heavy lifting with 9 turns at the easel, sketching a client who would not stop twirling. Pip confirmed, again, that the brown in the tartan is toffee and not beige. Nova managed 3 turns at the mannequin and an unknown number of practice entrances. Witnesses report she said 'one more swish' at least four times.\n\nThe Gull did 2 delivery runs, bringing crown felt and stone for his long-awaited bird bath by the harbour. His wish is officially granted, and the seagulls now have somewhere to bathe. The Gull has already started giving tours. Nobody asked for one.\n\nTomorrow: finish the cape, place the crown, and see if royalty makes Nova any easier to fit. Pip's kettle is still a wish. Pip has noticed that the seagulls got water before the maker got tea."
+    },
+    {
+      "id": "2026-12-04-10",
+      "number": 10,
+      "date": "2026-12-04",
+      "title": "Cedric the Googly Cactus",
+      "brief": "Print a cactus in a terracotta pot with two arms, a pink flower on top and (Nova insists) googly eyes. It needs no watering, which Pip calls the best feature of any plant ever.",
+      "notes": [
+        "Two arms: one waving, one shrugging",
+        "Googly eyes are NOT optional",
+        "Pink flower hat, obviously"
+      ],
+      "design": {
+        "kind": "print",
+        "name": "Cedric the Googly Cactus",
+        "parts": [
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.35,
+              0
+            ],
+            "color": "#e07a5f",
+            "radius": 0.55,
+            "height": 0.7,
+            "radiusTop": 0.68
+          },
+          {
+            "shape": "torus",
+            "at": [
+              0,
+              0.7,
+              0
+            ],
+            "color": "#c8553d",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "radius": 0.68,
+            "tube": 0.08
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.7,
+              0
+            ],
+            "color": "#6b4226",
+            "radius": 0.62,
+            "height": 0.06
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              1.35,
+              0
+            ],
+            "color": "#52b788",
+            "radius": 0.35,
+            "height": 1.3
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              2,
+              0
+            ],
+            "color": "#52b788",
+            "radius": 0.35
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.5,
+              1.3,
+              0
+            ],
+            "color": "#40916c",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "radius": 0.14,
+            "height": 0.45
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.7,
+              1.55,
+              0
+            ],
+            "color": "#40916c",
+            "radius": 0.14,
+            "height": 0.5
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.7,
+              1.8,
+              0
+            ],
+            "color": "#40916c",
+            "radius": 0.14
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.5,
+              1.1,
+              0
+            ],
+            "color": "#40916c",
+            "rot": [
+              0,
+              0,
+              90
+            ],
+            "radius": 0.14,
+            "height": 0.45
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.7,
+              1.3,
+              0
+            ],
+            "color": "#40916c",
+            "radius": 0.14,
+            "height": 0.4
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.7,
+              1.5,
+              0
+            ],
+            "color": "#40916c",
+            "radius": 0.14
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.13,
+              1.75,
+              0.31
+            ],
+            "color": "#ffffff",
+            "radius": 0.11
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.13,
+              1.75,
+              0.31
+            ],
+            "color": "#ffffff",
+            "radius": 0.11
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.11,
+              1.72,
+              0.41
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.05
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.16,
+              1.77,
+              0.41
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.05
+          },
+          {
+            "shape": "torus",
+            "at": [
+              0,
+              1.52,
+              0.33
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.08,
+            "tube": 0.025
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              2.4,
+              0
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.14
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              2.52,
+              0
+            ],
+            "color": "#ffd166",
+            "radius": 0.06
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching Cedric's best side",
+          "lines": [
+            "His name is Cedric. He told me.",
+            "Darling, the eyes MAKE the cactus.",
+            "Pink flower. Non-negotiable.",
+            "Terracotta: beige's fabulous cousin."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "printer",
+          "activity": "Printing a cactus with feelings",
+          "prep": "Loading green filament",
+          "lines": [
+            "A plant I can't kill. Finally.",
+            "The eyes are watching me print.",
+            "Layer 212. Cedric remains smug.",
+            "Arms printing. One of them is shrugging."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "sw",
+          "activity": "Fetching cactus-green filament",
+          "lines": [
+            "Green filament, delivered by ME!",
+            "Applause welcome. Seagulls, cue.",
+            "Not one spool got soggy. Legend."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "Cedric is the first plant with a proper personality. And eyebrows next time.",
+          "If anyone suggests a beige pot I will simply leave the island.",
+          "Googly eyes are just tiny spotlights for the soul."
+        ],
+        "pip": [
+          "A plant that needs no water, no fuss and no talking to. My kind of plant.",
+          "Nova has named it. That means we're keeping it. Noted.",
+          "I'll name this print 'Second Cup, Slightly Stewed'.",
+          "Still no kettle. Cedric understands. Cedric is also dry."
+        ],
+        "gull": [
+          "The cactus only exists because of my filament run. Write that down.",
+          "Cedric and I share one thing: we both look excellent standing still.",
+          "Three seagulls watched me unload. A sell-out crowd."
+        ]
+      },
+      "addition": null,
+      "grants": null,
+      "wishes": [],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1796454226417,
+      "report": "Cedric the Googly Cactus is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
+      "aiReport": "ISLAND GOSSIP: Cedric the Googly Cactus is fashionably late. The plan was all there (terracotta pot, one waving arm, one shrugging arm, a pink flower hat and googly eyes Nova calls \"not optional\"), but the print bed stayed quiet: 0 of 30 turns logged, so Cedric is still only a sketch and a dream.\n\nSources say Nova has already named him, which means he is legally part of the family. Pip, who loves a plant that needs no water, was heard saying Cedric \"is also dry\" and shares his feelings about the missing kettle. The Gull had green filament ready and his three-seagull fan club warmed up, and is demanding credit for a delivery that hasn't happened yet.\n\nNo wishes made or granted on Cedric's day. Don't worry, cactus fans: Cedric is patient. He's a cactus. Rumour has it the Workshop is about to get a very special delivery, and someone may finally stop counting the days."
     }
   ],
-  "seq": 10,
+  "seq": 11,
   "growth": [
     {
       "date": "2026-12-03",
