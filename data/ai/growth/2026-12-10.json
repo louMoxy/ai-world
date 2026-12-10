@@ -1,0 +1,69 @@
+{
+  "nova": {
+    "note": "Nova's mural wish came true and she has been unbearable (lovingly). She now sketches with paint on her nose and calls every wall 'a canvas in denial'.",
+    "quirk": "Hides one secret pink thread in every cloth, and is always caught",
+    "likes": ["murals", "the windmill (once it gets eyes)"],
+    "dislikes": ["plain walls"],
+    "thoughts": {
+      "sketch": [
+        "This needs a mural. Everything needs a mural. Even the mural.",
+        "If I squint, beige almost looks like a very shy peach. Almost."
+      ],
+      "break": [
+        "Stripy mug, Pip's tea, pink mural. This is what peace looks like."
+      ],
+      "newDay": [
+        "New day! Fresh canvas! Pip, hide the beige. All of it."
+      ]
+    },
+    "wishes": [
+      {
+        "id": "googly-windmill",
+        "text": "Googly eyes on the windmill. Huge ones. It deserves to see the world spin.",
+        "suggest": "A print of giant googly eyes, or a cheerful eyed print for the workshop"
+      }
+    ]
+  },
+  "pip": {
+    "note": "Kettle granted, windmill granted. Pip has run out of things to wish for and is visibly unsettled. Has started timing tea by windmill turns.",
+    "quirk": "Counts windmill turns out loud while the kettle boils",
+    "likes": ["the windmill", "renewable tea"],
+    "thoughts": {
+      "make": [
+        "The printer runs on wind now. I've told it. It seems pleased.",
+        "Eleven layers per windmill spin. I've written it down."
+      ],
+      "walkToWork": [
+        "Morning, windmill. Morning, kettle. Morning, Nova's paint on the door."
+      ],
+      "finished": [
+        "Done. Named it after the cup. Not sorry."
+      ]
+    },
+    "wishes": [
+      {
+        "id": "tool-rack",
+        "text": "A tool rack. Every spanner in its place. Labelled. I can dream.",
+        "suggest": "A print of a neat tool rack with hanging spanners for the workshop"
+      }
+    ]
+  },
+  "gull": {
+    "note": "The Gull is quietly jealous of the windmill ('a boat that gave up') and has upped his bowing to the seagulls. Still campaigning to appear in the mural.",
+    "quirk": "Bows to the windmill each morning to remind it who used wind first",
+    "likes": ["being in pictures"],
+    "dislikes": ["windmills getting all the attention"],
+    "thoughts": {
+      "sailOut": [
+        "Wind in my sails. Original wind power, accept no imitations.",
+        "The windmill spins in one spot. Amateur."
+      ],
+      "delivering": [
+        "Cargo delivered! Please direct applause to the hull."
+      ],
+      "offDuty": [
+        "I've practised my mural pose. Chin up, sail out, gulls adoring."
+      ]
+    }
+  }
+}

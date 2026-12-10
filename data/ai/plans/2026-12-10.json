@@ -1,0 +1,83 @@
+{
+  "theme": "fabric",
+  "title": "Windmill Day Breeze Cloth",
+  "brief": "Pip's wish comes true: a windmill by the Workshop, spinning out free power for the printer! To celebrate, the cast weave a breezy cloth of sky blue, cloud white and Pip's favourite sensible navy. Nova calls it 'restrained'. She means it as an insult.",
+  "notes": [
+    "Waves, like wind across the sails",
+    "Navy: sensible. Pip approved.",
+    "Nova pleaded for pink. Denied. Today."
+  ],
+  "design": {
+    "kind": "fabric",
+    "name": "Windmill Day Breeze Cloth",
+    "pattern": "waves",
+    "colors": ["#a8dadc", "#f1faee", "#3d405b"],
+    "scale": 4
+  },
+  "tasks": [
+    {
+      "who": "nova",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching wind, somehow",
+      "lines": [
+        "How do you draw wind? With FEELING.",
+        "Navy is just beige that went to sea.",
+        "Fine. Pip's day. Pip's colours. Sigh.",
+        "I'm hiding one pink thread. Don't tell."
+      ]
+    },
+    {
+      "who": "pip",
+      "job": "make",
+      "at": "loom",
+      "activity": "Weaving, with a windmill in sight",
+      "prep": "Watching the windmill spin. Briefly.",
+      "lines": [
+        "Free power. My favourite price.",
+        "The windmill and I understand each other.",
+        "This cloth is called 'Third Cup, Celebratory'.",
+        "Nova. I can see the pink thread."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "nw",
+      "activity": "Fetching navy and sky-blue yarn",
+      "lines": [
+        "A windmill? Pfft. I've used wind for YEARS.",
+        "Yarn delivered by the original wind power.",
+        "Seagulls, note who brought the breeze.",
+        "Windmill, you're welcome. For the wind."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "Pip got a windmill and smiled. Actually smiled. I saw teeth. I'm framing the memory.",
+      "Three colours and not one of them is pink. I'm being very brave about it.",
+      "The windmill needs googly eyes. Pip says the blades would fling them. Worth it.",
+      "Navy is fine. Navy is FINE. At least it isn't beige."
+    ],
+    "pip": [
+      "A windmill. Free power for the printer. I've checked it four times. It spins.",
+      "Waves pattern. Steady, repeating, predictable. Like a good week.",
+      "The kettle now runs on wind. Tea is officially renewable.",
+      "Nova has smuggled one pink thread into the warp. I'm choosing peace."
+    ],
+    "gull": [
+      "Everyone's cooing over a windmill. I've been powered by wind since before it was cool.",
+      "The windmill is just a boat that gave up and stood still. I said it kindly.",
+      "Navy yarn, dry as a biscuit. Another flawless delivery by yours truly.",
+      "I bowed to the windmill. It didn't bow back. Rude, but it is busy."
+    ]
+  },
+  "addition": {
+    "kind": "windmill",
+    "near": "workshop",
+    "color": "#f1faee"
+  },
+  "grants": "pip:windmill",
+  "plannedBy": "Claude"
+}

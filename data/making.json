@@ -1,294 +1,62 @@
 {
   "day": {
-    "id": "2026-12-09-12",
-    "number": 12,
-    "date": "2026-12-09",
-    "title": "Mural Day Brush Pot",
-    "brief": "Nova's wish comes true: a BIG mural on the Gallery wall! To celebrate, Nova sketches and Pip prints a brush pot for the mural brushes: three brushes, paint drips, and (of course) googly eyes. The walls are no longer crying for help.",
+    "id": "2026-12-10-13",
+    "number": 13,
+    "date": "2026-12-10",
+    "title": "Windmill Day Breeze Cloth",
+    "brief": "Pip's wish comes true: a windmill by the Workshop, spinning out free power for the printer! To celebrate, the cast weave a breezy cloth of sky blue, cloud white and Pip's favourite sensible navy. Nova calls it 'restrained'. She means it as an insult.",
     "notes": [
-      "Three brushes, three loud colours",
-      "Paint drips are a FEATURE",
-      "Googly eyes. Non-negotiable."
+      "Waves, like wind across the sails",
+      "Navy: sensible. Pip approved.",
+      "Nova pleaded for pink. Denied. Today."
     ],
     "design": {
-      "kind": "print",
-      "name": "Mural Day Brush Pot",
-      "parts": [
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.45,
-            0
-          ],
-          "color": "#3d405b",
-          "radius": 0.6,
-          "height": 0.9
-        },
-        {
-          "shape": "torus",
-          "at": [
-            0,
-            0.9,
-            0
-          ],
-          "color": "#f1faee",
-          "rot": [
-            90,
-            0,
-            0
-          ],
-          "radius": 0.6,
-          "tube": 0.06
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.88,
-            0
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.55,
-          "height": 0.05
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.42,
-            0.78,
-            0.42
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.6,
-            0.76,
-            0
-          ],
-          "color": "#ffd166",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.6,
-            0.7,
-            0
-          ],
-          "color": "#2a9d8f",
-          "radius": 0.07
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.2,
-            0.5,
-            0.58
-          ],
-          "color": "#ffffff",
-          "radius": 0.12
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.2,
-            0.5,
-            0.58
-          ],
-          "color": "#ffffff",
-          "radius": 0.12
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.2,
-            0.5,
-            0.69
-          ],
-          "color": "#111111",
-          "radius": 0.05
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.2,
-            0.5,
-            0.69
-          ],
-          "color": "#111111",
-          "radius": 0.05
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            1.25,
-            -0.25
-          ],
-          "color": "#e63946",
-          "radius": 0.06,
-          "height": 1.3
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            2,
-            -0.25
-          ],
-          "color": "#c0c0c0",
-          "radius": 0.08,
-          "height": 0.2
-        },
-        {
-          "shape": "cone",
-          "at": [
-            0,
-            2.275,
-            -0.25
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.09,
-          "height": 0.35
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.018,
-            1.228,
-            0.2
-          ],
-          "color": "#6a4c93",
-          "rot": [
-            0,
-            0,
-            15
-          ],
-          "radius": 0.06,
-          "height": 1.3
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.213,
-            1.952,
-            0.2
-          ],
-          "color": "#c0c0c0",
-          "rot": [
-            0,
-            0,
-            15
-          ],
-          "radius": 0.08,
-          "height": 0.2
-        },
-        {
-          "shape": "cone",
-          "at": [
-            -0.284,
-            2.218,
-            0.2
-          ],
-          "color": "#ffd166",
-          "rot": [
-            0,
-            0,
-            15
-          ],
-          "radius": 0.09,
-          "height": 0.35
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.018,
-            1.228,
-            0
-          ],
-          "color": "#f77f00",
-          "rot": [
-            0,
-            0,
-            -15
-          ],
-          "radius": 0.06,
-          "height": 1.3
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.213,
-            1.952,
-            0
-          ],
-          "color": "#c0c0c0",
-          "rot": [
-            0,
-            0,
-            -15
-          ],
-          "radius": 0.08,
-          "height": 0.2
-        },
-        {
-          "shape": "cone",
-          "at": [
-            0.284,
-            2.218,
-            0
-          ],
-          "color": "#2a9d8f",
-          "rot": [
-            0,
-            0,
-            -15
-          ],
-          "radius": 0.09,
-          "height": 0.35
-        }
-      ]
+      "kind": "fabric",
+      "name": "Windmill Day Breeze Cloth",
+      "pattern": "waves",
+      "colors": [
+        "#a8dadc",
+        "#f1faee",
+        "#3d405b"
+      ],
+      "scale": 4
     },
     "tasks": [
       {
         "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching a brush pot, overjoyed",
+        "activity": "Sketching wind, somehow",
         "lines": [
-          "A MURAL. On MY Gallery. I may faint.",
-          "Paint drips are art. Don't wipe them.",
-          "It needs eyes. It's looking at me already.",
-          "Beige brush? Over my dead palette."
+          "How do you draw wind? With FEELING.",
+          "Navy is just beige that went to sea.",
+          "Fine. Pip's day. Pip's colours. Sigh.",
+          "I'm hiding one pink thread. Don't tell."
         ]
       },
       {
         "who": "pip",
         "job": "make",
-        "at": "printer",
-        "activity": "Printing brushes at a sensible angle",
-        "prep": "Warming the nozzle, and the kettle",
+        "at": "loom",
+        "activity": "Weaving, with a windmill in sight",
+        "prep": "Watching the windmill spin. Briefly.",
         "lines": [
-          "Fifteen degrees. Not sixteen.",
-          "The pot has eyes. Of course it does.",
-          "This one's called 'Second Cup, Strong'.",
-          "Nova, the drips are printing. Calm down."
+          "Free power. My favourite price.",
+          "The windmill and I understand each other.",
+          "This cloth is called 'Third Cup, Celebratory'.",
+          "Nova. I can see the pink thread."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "sw",
-        "activity": "Fetching pink, yellow and teal filament",
+        "at": "nw",
+        "activity": "Fetching navy and sky-blue yarn",
         "lines": [
-          "Three colours! One hull! All me!",
-          "Mural paint delivered. Credit: Gull.",
-          "Seagulls, admire the cargo. Then me.",
-          "Paint me into the mural. Large. Left side."
+          "A windmill? Pfft. I've used wind for YEARS.",
+          "Yarn delivered by the original wind power.",
+          "Seagulls, note who brought the breeze.",
+          "Windmill, you're welcome. For the wind."
         ]
       }
     ],
@@ -297,40 +65,41 @@
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "The Gallery is getting a mural and I'm getting a brush pot. Best. Week. Ever.",
-        "Every brush gets its own colour. Brushes have feelings too.",
-        "I asked Pip if the mural could be on every wall. Pip said 'one'. One is a start.",
-        "If anyone paints even one beige stroke, I'm moving to the lighthouse."
+        "Pip got a windmill and smiled. Actually smiled. I saw teeth. I'm framing the memory.",
+        "Three colours and not one of them is pink. I'm being very brave about it.",
+        "The windmill needs googly eyes. Pip says the blades would fling them. Worth it.",
+        "Navy is fine. Navy is FINE. At least it isn't beige."
       ],
       "pip": [
-        "Nova's wish came true. She's been vibrating since breakfast.",
-        "Three brushes, fifteen degrees each way. Symmetry is a kindness.",
-        "I'm naming this print after the kettle's second cup. The kettle earned it.",
-        "I suggested a plain wall. Once. I won't be doing that again."
+        "A windmill. Free power for the printer. I've checked it four times. It spins.",
+        "Waves pattern. Steady, repeating, predictable. Like a good week.",
+        "The kettle now runs on wind. Tea is officially renewable.",
+        "Nova has smuggled one pink thread into the warp. I'm choosing peace."
       ],
       "gull": [
-        "Nobody paints a mural without paint. And who brings paint? This boat.",
-        "I've asked to be in the mural. Full sail. Heroic lighting. Seagulls optional.",
-        "Teal filament, sir? Delivered dry. Soggy cargo is for amateurs."
+        "Everyone's cooing over a windmill. I've been powered by wind since before it was cool.",
+        "The windmill is just a boat that gave up and stood still. I said it kindly.",
+        "Navy yarn, dry as a biscuit. Another flawless delivery by yours truly.",
+        "I bowed to the windmill. It didn't bow back. Rude, but it is busy."
       ]
     },
     "addition": {
-      "kind": "mural",
-      "near": "gallery",
-      "color": "#ff4f8b"
+      "kind": "windmill",
+      "near": "workshop",
+      "color": "#f1faee"
     },
     "grants": {
-      "who": "nova",
-      "id": "mural",
-      "text": "The Gallery needs a mural. A BIG one. Plain walls are a cry for help."
+      "who": "pip",
+      "id": "windmill",
+      "text": "A windmill. Free power for the printer. Very sensible."
     },
     "wishes": [],
-    "done": 18,
+    "done": 24,
     "needed": 30,
     "credits": {
-      "nova": 10,
-      "gull": 3,
-      "pip": 5
+      "nova": 12,
+      "gull": 4,
+      "pip": 8
     },
     "status": "active",
     "finishedAt": null,
@@ -2247,9 +2016,354 @@
       "finishedAt": 1796825019737,
       "report": "Kettle Day Tea Towel is finished! Pip drew the plans, Nova did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
       "aiReport": "Island Gossip, Kettle Day edition: the kettle arrived (Pip's ten-day wish, granted at last) and so, apparently, did a very long tea break. The spotty tea towel never got woven. Zero turns. Zero spots. The loom sat threaded in cream, Nova's beloved not-beige, waiting for someone to notice it.\n\nSources say Pip spent the day standing next to the kettle, checking it was still there. Nova named it Duchess and then got distracted giving it googly eyes. The Gull told every seagull in the harbour that he personally carried a kettle across the sea without spilling a drop, which is easy when it's empty, but nobody had the heart to say so.\n\nSo: towel 0%, morale 100%. The kettle now stands proudly by the Workshop and the mugs remain damp. Next time, perhaps someone will weave the towel before the second pot. Pip says that is 'a reasonable plan'. Nova says the towel should have a face. The Gull says he'll deliver it, whatever it is."
+    },
+    {
+      "id": "2026-12-09-12",
+      "number": 12,
+      "date": "2026-12-09",
+      "title": "Mural Day Brush Pot",
+      "brief": "Nova's wish comes true: a BIG mural on the Gallery wall! To celebrate, Nova sketches and Pip prints a brush pot for the mural brushes: three brushes, paint drips, and (of course) googly eyes. The walls are no longer crying for help.",
+      "notes": [
+        "Three brushes, three loud colours",
+        "Paint drips are a FEATURE",
+        "Googly eyes. Non-negotiable."
+      ],
+      "design": {
+        "kind": "print",
+        "name": "Mural Day Brush Pot",
+        "parts": [
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.45,
+              0
+            ],
+            "color": "#3d405b",
+            "radius": 0.6,
+            "height": 0.9
+          },
+          {
+            "shape": "torus",
+            "at": [
+              0,
+              0.9,
+              0
+            ],
+            "color": "#f1faee",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "radius": 0.6,
+            "tube": 0.06
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.88,
+              0
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.55,
+            "height": 0.05
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.42,
+              0.78,
+              0.42
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.6,
+              0.76,
+              0
+            ],
+            "color": "#ffd166",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.6,
+              0.7,
+              0
+            ],
+            "color": "#2a9d8f",
+            "radius": 0.07
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.2,
+              0.5,
+              0.58
+            ],
+            "color": "#ffffff",
+            "radius": 0.12
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.2,
+              0.5,
+              0.58
+            ],
+            "color": "#ffffff",
+            "radius": 0.12
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.2,
+              0.5,
+              0.69
+            ],
+            "color": "#111111",
+            "radius": 0.05
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.2,
+              0.5,
+              0.69
+            ],
+            "color": "#111111",
+            "radius": 0.05
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              1.25,
+              -0.25
+            ],
+            "color": "#e63946",
+            "radius": 0.06,
+            "height": 1.3
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              2,
+              -0.25
+            ],
+            "color": "#c0c0c0",
+            "radius": 0.08,
+            "height": 0.2
+          },
+          {
+            "shape": "cone",
+            "at": [
+              0,
+              2.275,
+              -0.25
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.09,
+            "height": 0.35
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.018,
+              1.228,
+              0.2
+            ],
+            "color": "#6a4c93",
+            "rot": [
+              0,
+              0,
+              15
+            ],
+            "radius": 0.06,
+            "height": 1.3
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.213,
+              1.952,
+              0.2
+            ],
+            "color": "#c0c0c0",
+            "rot": [
+              0,
+              0,
+              15
+            ],
+            "radius": 0.08,
+            "height": 0.2
+          },
+          {
+            "shape": "cone",
+            "at": [
+              -0.284,
+              2.218,
+              0.2
+            ],
+            "color": "#ffd166",
+            "rot": [
+              0,
+              0,
+              15
+            ],
+            "radius": 0.09,
+            "height": 0.35
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.018,
+              1.228,
+              0
+            ],
+            "color": "#f77f00",
+            "rot": [
+              0,
+              0,
+              -15
+            ],
+            "radius": 0.06,
+            "height": 1.3
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.213,
+              1.952,
+              0
+            ],
+            "color": "#c0c0c0",
+            "rot": [
+              0,
+              0,
+              -15
+            ],
+            "radius": 0.08,
+            "height": 0.2
+          },
+          {
+            "shape": "cone",
+            "at": [
+              0.284,
+              2.218,
+              0
+            ],
+            "color": "#2a9d8f",
+            "rot": [
+              0,
+              0,
+              -15
+            ],
+            "radius": 0.09,
+            "height": 0.35
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching a brush pot, overjoyed",
+          "lines": [
+            "A MURAL. On MY Gallery. I may faint.",
+            "Paint drips are art. Don't wipe them.",
+            "It needs eyes. It's looking at me already.",
+            "Beige brush? Over my dead palette."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "printer",
+          "activity": "Printing brushes at a sensible angle",
+          "prep": "Warming the nozzle, and the kettle",
+          "lines": [
+            "Fifteen degrees. Not sixteen.",
+            "The pot has eyes. Of course it does.",
+            "This one's called 'Second Cup, Strong'.",
+            "Nova, the drips are printing. Calm down."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "sw",
+          "activity": "Fetching pink, yellow and teal filament",
+          "lines": [
+            "Three colours! One hull! All me!",
+            "Mural paint delivered. Credit: Gull.",
+            "Seagulls, admire the cargo. Then me.",
+            "Paint me into the mural. Large. Left side."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "The Gallery is getting a mural and I'm getting a brush pot. Best. Week. Ever.",
+          "Every brush gets its own colour. Brushes have feelings too.",
+          "I asked Pip if the mural could be on every wall. Pip said 'one'. One is a start.",
+          "If anyone paints even one beige stroke, I'm moving to the lighthouse."
+        ],
+        "pip": [
+          "Nova's wish came true. She's been vibrating since breakfast.",
+          "Three brushes, fifteen degrees each way. Symmetry is a kindness.",
+          "I'm naming this print after the kettle's second cup. The kettle earned it.",
+          "I suggested a plain wall. Once. I won't be doing that again."
+        ],
+        "gull": [
+          "Nobody paints a mural without paint. And who brings paint? This boat.",
+          "I've asked to be in the mural. Full sail. Heroic lighting. Seagulls optional.",
+          "Teal filament, sir? Delivered dry. Soggy cargo is for amateurs."
+        ]
+      },
+      "addition": {
+        "kind": "mural",
+        "near": "gallery",
+        "color": "#ff4f8b"
+      },
+      "grants": {
+        "who": "nova",
+        "id": "mural",
+        "text": "The Gallery needs a mural. A BIG one. Plain walls are a cry for help."
+      },
+      "wishes": [
+        {
+          "who": "pip",
+          "id": "mug",
+          "text": "A mug that says “do not disturb”. Printed. Today.",
+          "suggest": "a print of a mug"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1796919295927,
+      "report": "Mural Day Brush Pot is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
+      "aiReport": "Mural Day did NOT go quietly. Nova's wish came true, the Gallery got a big pink mural, and Nova spent 10 turns at the easel in a state best described as 'vibrating'. The Brush Pot itself reached 60%: a navy pot, three brushes leaning at exactly fifteen degrees, paint drips (a FEATURE, we're told) and, yes, googly eyes. Non-negotiable, apparently.\n\nPip put in 5 turns at the printer, named the print 'Second Cup, Strong', and suggested a plain wall exactly once. Witnesses say the silence afterwards was very loud. The Gull did 3 runs for pink, yellow and teal filament, delivered bone dry, and has formally applied to be painted into the mural. Large. Left side. Heroic lighting.\n\nThe pot isn't finished yet, so the brushes are still waiting for a home. Pip says it'll be done 'when it's done'. Nova says it'll be done 'when it's FABULOUS'. Our money's on both. Next up: rumour has it a certain sensible someone has been eyeing the wind..."
     }
   ],
-  "seq": 12,
+  "seq": 13,
   "growth": [
     {
       "date": "2026-12-03",
@@ -2333,6 +2447,90 @@
               "suggest": "addition: lighthouse near harbour"
             }
           ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "cast": {
+        "nova": {
+          "note": "Nova's mural wish came true and she has been unbearable (lovingly). She now sketches with paint on her nose and calls every wall 'a canvas in denial'.",
+          "quirk": "Hides one secret pink thread in every cloth, and is always caught",
+          "likes": [
+            "murals",
+            "the windmill (once it gets eyes)"
+          ],
+          "dislikes": [
+            "plain walls"
+          ],
+          "thoughts": {
+            "sketch": [
+              "This needs a mural. Everything needs a mural. Even the mural.",
+              "If I squint, beige almost looks like a very shy peach. Almost."
+            ],
+            "break": [
+              "Stripy mug, Pip's tea, pink mural. This is what peace looks like."
+            ],
+            "newDay": [
+              "New day! Fresh canvas! Pip, hide the beige. All of it."
+            ]
+          },
+          "wishes": [
+            {
+              "id": "googly-windmill",
+              "text": "Googly eyes on the windmill. Huge ones. It deserves to see the world spin.",
+              "suggest": "A print of giant googly eyes, or a cheerful eyed print for the workshop"
+            }
+          ]
+        },
+        "pip": {
+          "note": "Kettle granted, windmill granted. Pip has run out of things to wish for and is visibly unsettled. Has started timing tea by windmill turns.",
+          "quirk": "Counts windmill turns out loud while the kettle boils",
+          "likes": [
+            "the windmill",
+            "renewable tea"
+          ],
+          "thoughts": {
+            "make": [
+              "The printer runs on wind now. I've told it. It seems pleased.",
+              "Eleven layers per windmill spin. I've written it down."
+            ],
+            "walkToWork": [
+              "Morning, windmill. Morning, kettle. Morning, Nova's paint on the door."
+            ],
+            "finished": [
+              "Done. Named it after the cup. Not sorry."
+            ]
+          },
+          "wishes": [
+            {
+              "id": "tool-rack",
+              "text": "A tool rack. Every spanner in its place. Labelled. I can dream.",
+              "suggest": "A print of a neat tool rack with hanging spanners for the workshop"
+            }
+          ]
+        },
+        "gull": {
+          "note": "The Gull is quietly jealous of the windmill ('a boat that gave up') and has upped his bowing to the seagulls. Still campaigning to appear in the mural.",
+          "quirk": "Bows to the windmill each morning to remind it who used wind first",
+          "likes": [
+            "being in pictures"
+          ],
+          "dislikes": [
+            "windmills getting all the attention"
+          ],
+          "thoughts": {
+            "sailOut": [
+              "Wind in my sails. Original wind power, accept no imitations.",
+              "The windmill spins in one spot. Amateur."
+            ],
+            "delivering": [
+              "Cargo delivered! Please direct applause to the hull."
+            ],
+            "offDuty": [
+              "I've practised my mural pose. Chin up, sail out, gulls adoring."
+            ]
+          }
         }
       }
     }
