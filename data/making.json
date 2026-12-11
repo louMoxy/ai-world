@@ -1,105 +1,111 @@
 {
   "day": {
-    "id": "2026-12-10-13",
-    "number": 13,
-    "date": "2026-12-10",
-    "title": "Windmill Day Breeze Cloth",
-    "brief": "Pip's wish comes true: a windmill by the Workshop, spinning out free power for the printer! To celebrate, the cast weave a breezy cloth of sky blue, cloud white and Pip's favourite sensible navy. Nova calls it 'restrained'. She means it as an insult.",
+    "id": "2026-12-11-14",
+    "number": 14,
+    "date": "2026-12-11",
+    "title": "Captain Tea Towel",
+    "brief": "Pip is down to one wish (a mug), so Nova decides Pip needs a NEW IDENTITY: a cape made from the Kettle Day Tea Towel and a tall navy top hat. Pip sketches it under protest. Nova sews it with glee. The Gull insists he is the sidekick. He is not.",
     "notes": [
-      "Waves, like wind across the sails",
-      "Navy: sensible. Pip approved.",
-      "Nova pleaded for pink. Denied. Today."
+      "Cape of Tea Towel. Absorbent AND heroic",
+      "Top hat: navy. Pip's terms.",
+      "Secret pink lining? No comment."
     ],
     "design": {
-      "kind": "fabric",
-      "name": "Windmill Day Breeze Cloth",
-      "pattern": "waves",
-      "colors": [
-        "#a8dadc",
-        "#f1faee",
-        "#3d405b"
-      ],
-      "scale": 4
+      "kind": "outfit",
+      "name": "Captain Tea Towel",
+      "wearer": "pip",
+      "hat": {
+        "style": "top",
+        "color": "#3d405b"
+      },
+      "neck": {
+        "style": "cape",
+        "fabric": {
+          "kind": "fabric",
+          "name": "Windmill Day Breeze Cloth",
+          "pattern": "waves",
+          "colors": [
+            "#a8dadc",
+            "#f1faee",
+            "#3d405b"
+          ],
+          "scale": 4
+        }
+      }
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching wind, somehow",
+        "activity": "Sketching own superhero costume, reluctantly",
         "lines": [
-          "How do you draw wind? With FEELING.",
-          "Navy is just beige that went to sea.",
-          "Fine. Pip's day. Pip's colours. Sigh.",
-          "I'm hiding one pink thread. Don't tell."
+          "I am sketching my own cape. Under duress.",
+          "Superpower: drying mugs. Very niche.",
+          "Top hat. Taller. No, that's too tall.",
+          "Fine. It's a bit good. Don't tell her."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "loom",
-        "activity": "Weaving, with a windmill in sight",
-        "prep": "Watching the windmill spin. Briefly.",
+        "at": "mannequin",
+        "activity": "Sewing Pip a heroic tea towel cape",
+        "prep": "Draping the mannequin with dramatic flair",
         "lines": [
-          "Free power. My favourite price.",
-          "The windmill and I understand each other.",
-          "This cloth is called 'Third Cup, Celebratory'.",
-          "Nova. I can see the pink thread."
+          "Every hero needs a cape. Even quiet ones.",
+          "Pip, stand heroically. That's a slouch.",
+          "The lining is navy. Mostly. Shush.",
+          "CAPTAIN TEA TOWEL! Okay, I'll stop yelling."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "nw",
-        "activity": "Fetching navy and sky-blue yarn",
+        "at": "sw",
+        "activity": "Fetching hat felt and cape thread",
         "lines": [
-          "A windmill? Pfft. I've used wind for YEARS.",
-          "Yarn delivered by the original wind power.",
-          "Seagulls, note who brought the breeze.",
-          "Windmill, you're welcome. For the wind."
+          "Every hero needs a trusty sidekick. Hello.",
+          "Felt delivered at super speed. Note it.",
+          "Not a sidekick. A CO-STAR. Seagulls, agree.",
+          "Captain Tea Towel and The Mighty Gull!"
         ]
       }
     ],
-    "basedOn": null,
-    "sketcher": "Nova",
+    "basedOn": {
+      "id": "2026-12-10-13",
+      "title": "Windmill Day Breeze Cloth"
+    },
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "Pip got a windmill and smiled. Actually smiled. I saw teeth. I'm framing the memory.",
-        "Three colours and not one of them is pink. I'm being very brave about it.",
-        "The windmill needs googly eyes. Pip says the blades would fling them. Worth it.",
-        "Navy is fine. Navy is FINE. At least it isn't beige."
+        "Pip has one wish left and keeps staring at the kettle. A hero costume is the cure.",
+        "The tea towel has pink spots. So technically Pip is wearing pink. Technically I've won.",
+        "Pip wanted the hat 'reasonable'. I made it reasonably tall. Very reasonably.",
+        "One tiny pink thread in the lining. Every hero needs a secret identity."
       ],
       "pip": [
-        "A windmill. Free power for the printer. I've checked it four times. It spins.",
-        "Waves pattern. Steady, repeating, predictable. Like a good week.",
-        "The kettle now runs on wind. Tea is officially renewable.",
-        "Nova has smuggled one pink thread into the warp. I'm choosing peace."
+        "I am being dressed as a tea towel. I've had worse Fridays. Not many.",
+        "Superpowers: dries mugs, counts windmill turns, says no to googly eyes. Fear me.",
+        "A cape is a scarf with ambition. Nova told me. Twice.",
+        "I'll wear it once. To the kettle. Then I'll wear it again. Shush."
       ],
       "gull": [
-        "Everyone's cooing over a windmill. I've been powered by wind since before it was cool.",
-        "The windmill is just a boat that gave up and stood still. I said it kindly.",
-        "Navy yarn, dry as a biscuit. Another flawless delivery by yours truly.",
-        "I bowed to the windmill. It didn't bow back. Rude, but it is busy."
+        "A superhero needs a vehicle. I am the vehicle. I am also the star. Clear?",
+        "Hat felt, cape thread, all bone dry. The Mighty Gull never drips.",
+        "Pip gets a cape. I get to stay fabulous without one. Natural talent.",
+        "If Pip's a hero, I'm the hero's hero. The seagulls have agreed. Mostly squawked."
       ]
     },
-    "addition": {
-      "kind": "windmill",
-      "near": "workshop",
-      "color": "#f1faee"
-    },
-    "grants": {
-      "who": "pip",
-      "id": "windmill",
-      "text": "A windmill. Free power for the printer. Very sensible."
-    },
+    "addition": null,
+    "grants": null,
     "wishes": [],
-    "done": 24,
+    "done": 7,
     "needed": 30,
     "credits": {
-      "nova": 12,
-      "gull": 4,
-      "pip": 8
+      "pip": 6,
+      "gull": 1
     },
     "status": "active",
     "finishedAt": null,
@@ -2361,9 +2367,116 @@
       "finishedAt": 1796919295927,
       "report": "Mural Day Brush Pot is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
       "aiReport": "Mural Day did NOT go quietly. Nova's wish came true, the Gallery got a big pink mural, and Nova spent 10 turns at the easel in a state best described as 'vibrating'. The Brush Pot itself reached 60%: a navy pot, three brushes leaning at exactly fifteen degrees, paint drips (a FEATURE, we're told) and, yes, googly eyes. Non-negotiable, apparently.\n\nPip put in 5 turns at the printer, named the print 'Second Cup, Strong', and suggested a plain wall exactly once. Witnesses say the silence afterwards was very loud. The Gull did 3 runs for pink, yellow and teal filament, delivered bone dry, and has formally applied to be painted into the mural. Large. Left side. Heroic lighting.\n\nThe pot isn't finished yet, so the brushes are still waiting for a home. Pip says it'll be done 'when it's done'. Nova says it'll be done 'when it's FABULOUS'. Our money's on both. Next up: rumour has it a certain sensible someone has been eyeing the wind..."
+    },
+    {
+      "id": "2026-12-10-13",
+      "number": 13,
+      "date": "2026-12-10",
+      "title": "Windmill Day Breeze Cloth",
+      "brief": "Pip's wish comes true: a windmill by the Workshop, spinning out free power for the printer! To celebrate, the cast weave a breezy cloth of sky blue, cloud white and Pip's favourite sensible navy. Nova calls it 'restrained'. She means it as an insult.",
+      "notes": [
+        "Waves, like wind across the sails",
+        "Navy: sensible. Pip approved.",
+        "Nova pleaded for pink. Denied. Today."
+      ],
+      "design": {
+        "kind": "fabric",
+        "name": "Windmill Day Breeze Cloth",
+        "pattern": "waves",
+        "colors": [
+          "#a8dadc",
+          "#f1faee",
+          "#3d405b"
+        ],
+        "scale": 4
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching wind, somehow",
+          "lines": [
+            "How do you draw wind? With FEELING.",
+            "Navy is just beige that went to sea.",
+            "Fine. Pip's day. Pip's colours. Sigh.",
+            "I'm hiding one pink thread. Don't tell."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "loom",
+          "activity": "Weaving, with a windmill in sight",
+          "prep": "Watching the windmill spin. Briefly.",
+          "lines": [
+            "Free power. My favourite price.",
+            "The windmill and I understand each other.",
+            "This cloth is called 'Third Cup, Celebratory'.",
+            "Nova. I can see the pink thread."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "nw",
+          "activity": "Fetching navy and sky-blue yarn",
+          "lines": [
+            "A windmill? Pfft. I've used wind for YEARS.",
+            "Yarn delivered by the original wind power.",
+            "Seagulls, note who brought the breeze.",
+            "Windmill, you're welcome. For the wind."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "Pip got a windmill and smiled. Actually smiled. I saw teeth. I'm framing the memory.",
+          "Three colours and not one of them is pink. I'm being very brave about it.",
+          "The windmill needs googly eyes. Pip says the blades would fling them. Worth it.",
+          "Navy is fine. Navy is FINE. At least it isn't beige."
+        ],
+        "pip": [
+          "A windmill. Free power for the printer. I've checked it four times. It spins.",
+          "Waves pattern. Steady, repeating, predictable. Like a good week.",
+          "The kettle now runs on wind. Tea is officially renewable.",
+          "Nova has smuggled one pink thread into the warp. I'm choosing peace."
+        ],
+        "gull": [
+          "Everyone's cooing over a windmill. I've been powered by wind since before it was cool.",
+          "The windmill is just a boat that gave up and stood still. I said it kindly.",
+          "Navy yarn, dry as a biscuit. Another flawless delivery by yours truly.",
+          "I bowed to the windmill. It didn't bow back. Rude, but it is busy."
+        ]
+      },
+      "addition": {
+        "kind": "windmill",
+        "near": "workshop",
+        "color": "#f1faee"
+      },
+      "grants": {
+        "who": "pip",
+        "id": "windmill",
+        "text": "A windmill. Free power for the printer. Very sensible."
+      },
+      "wishes": [],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1796985270057,
+      "report": "Windmill Day Breeze Cloth is finished! Nova drew the plans, Pip did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
+      "aiReport": "Hold the front page: Pip SMILED. Windmill Day saw Pip's wish come true, a white windmill now spins by the Workshop, and the printer (and kettle) run on free wind. Pip checked it four times. It spins. Tea is now officially renewable.\n\nThe Breeze Cloth got to 80%: sky blue, cloud white and Pip's beloved sensible navy in a gentle wave. Nova did 12 turns at the easel, sketching wind 'with FEELING', and called the palette 'restrained' in a tone usually saved for beige. She also smuggled one pink thread into the warp. Pip, 8 turns at the loom, saw it immediately and chose peace. The cloth is named 'Third Cup, Celebratory'.\n\nThe Gull made 4 yarn runs and spent the rest of the day explaining that a windmill is 'just a boat that gave up'. He bowed to it. It did not bow back. Sources say he is taking it well. He is not.\n\nThe cloth isn't finished yet, but six more turns should do it. Meanwhile, Pip is down to one wish (a mug, still waiting) and looks a bit lost. Nova has noticed. Nova has a measuring tape. Be afraid."
     }
   ],
-  "seq": 13,
+  "seq": 14,
   "growth": [
     {
       "date": "2026-12-03",

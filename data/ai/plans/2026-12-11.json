@@ -1,0 +1,77 @@
+{
+  "theme": "outfit",
+  "title": "Captain Tea Towel",
+  "brief": "Pip is down to one wish (a mug), so Nova decides Pip needs a NEW IDENTITY: a cape made from the Kettle Day Tea Towel and a tall navy top hat. Pip sketches it under protest. Nova sews it with glee. The Gull insists he is the sidekick. He is not.",
+  "notes": [
+    "Cape of Tea Towel. Absorbent AND heroic",
+    "Top hat: navy. Pip's terms.",
+    "Secret pink lining? No comment."
+  ],
+  "design": {
+    "kind": "outfit",
+    "name": "Captain Tea Towel",
+    "wearer": "pip",
+    "hat": { "style": "top", "color": "#3d405b" },
+    "neck": { "style": "cape", "fabric": "latest-fabric" }
+  },
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching own superhero costume, reluctantly",
+      "lines": [
+        "I am sketching my own cape. Under duress.",
+        "Superpower: drying mugs. Very niche.",
+        "Top hat. Taller. No, that's too tall.",
+        "Fine. It's a bit good. Don't tell her."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "mannequin",
+      "activity": "Sewing Pip a heroic tea towel cape",
+      "prep": "Draping the mannequin with dramatic flair",
+      "lines": [
+        "Every hero needs a cape. Even quiet ones.",
+        "Pip, stand heroically. That's a slouch.",
+        "The lining is navy. Mostly. Shush.",
+        "CAPTAIN TEA TOWEL! Okay, I'll stop yelling."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "sw",
+      "activity": "Fetching hat felt and cape thread",
+      "lines": [
+        "Every hero needs a trusty sidekick. Hello.",
+        "Felt delivered at super speed. Note it.",
+        "Not a sidekick. A CO-STAR. Seagulls, agree.",
+        "Captain Tea Towel and The Mighty Gull!"
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "Pip has one wish left and keeps staring at the kettle. A hero costume is the cure.",
+      "The tea towel has pink spots. So technically Pip is wearing pink. Technically I've won.",
+      "Pip wanted the hat 'reasonable'. I made it reasonably tall. Very reasonably.",
+      "One tiny pink thread in the lining. Every hero needs a secret identity."
+    ],
+    "pip": [
+      "I am being dressed as a tea towel. I've had worse Fridays. Not many.",
+      "Superpowers: dries mugs, counts windmill turns, says no to googly eyes. Fear me.",
+      "A cape is a scarf with ambition. Nova told me. Twice.",
+      "I'll wear it once. To the kettle. Then I'll wear it again. Shush."
+    ],
+    "gull": [
+      "A superhero needs a vehicle. I am the vehicle. I am also the star. Clear?",
+      "Hat felt, cape thread, all bone dry. The Mighty Gull never drips.",
+      "Pip gets a cape. I get to stay fabulous without one. Natural talent.",
+      "If Pip's a hero, I'm the hero's hero. The seagulls have agreed. Mostly squawked."
+    ]
+  },
+  "plannedBy": "Claude"
+}
