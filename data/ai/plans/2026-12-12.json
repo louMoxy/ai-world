@@ -1,0 +1,59 @@
+{
+  "plannedBy": "Claude",
+  "theme": "fabric",
+  "title": "Every. Single. Colour.",
+  "brief": "Nova's longest-waiting wish comes true: a cloth with every colour in it! The loom holds four, so Pip has ruled that four is 'every' if you squint. Hot pink, sunshine yellow, sea green and violet, in loud zigzags. Beige has been asked to leave the island.",
+  "notes": ["EVERY colour. (Pip: four. The loom holds four.)", "Zigzags, because straight lines are shy", "Beige: not invited. Beige knows why."],
+  "grants": "nova:rainbow-cloth",
+  "design": {
+    "kind": "fabric",
+    "name": "Every Single Colour Cloth",
+    "pattern": "zigzag",
+    "colors": ["#ff4f8b", "#ffd166", "#06d6a0", "#7b2cbf"],
+    "scale": 4
+  },
+  "tasks": [
+    {
+      "who": "nova",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching every colour at once, loudly",
+      "lines": ["Eleven days I waited. ELEVEN. I aged.", "Pink next to green? Yes. Be brave.", "I'm not crying. It's liquid glitter.", "Somewhere, a beige curtain just fainted."]
+    },
+    {
+      "who": "pip",
+      "job": "make",
+      "at": "loom",
+      "activity": "Weaving a cloth you can hear",
+      "prep": "Threading four colours, wearing sunglasses",
+      "lines": ["Four threads. That's every colour. Next.", "I can see this with my eyes shut.", "Zig. Zag. Zig. Tea. Zag.", "Found a secret pink thread. In the pink."]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "ne",
+      "activity": "Fetching four dyes and one round of applause",
+      "lines": ["I have delivered a RAINBOW. You're welcome.", "Four dyes, no spills. One tiny spill.", "That seagull was always purple. Move along.", "Rainbows usually need rain. I need a bow."]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "I wished for every colour and I'm getting it. I must remain calm. I will not remain calm.",
+      "Pip says the loom only holds four. The loom lacks ambition. We'll talk.",
+      "My secret pink thread is hiding in the pink bit. Genius. Nobody will look.",
+      "If beige turns up today, I'm not in."
+    ],
+    "pip": [
+      "Nova has thanked me nine times. I've threaded one thread.",
+      "Four colours. I counted. Then I had a lie down.",
+      "This cloth could guide ships home. The Gull may be out of a job.",
+      "Her wish is done soon. Mine's a mug. I'm not hinting. I'm stating."
+    ],
+    "gull": [
+      "A rainbow with no boat is just weather. I make it an event.",
+      "Pink, yellow, green, purple. I'd look superb in all of them. As a sail. Hint.",
+      "The windmill has never delivered a single dye. I bowed and mentioned it.",
+      "One seagull landed in the violet. He says it's his colour now. He's right."
+    ]
+  }
+}

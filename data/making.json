@@ -1,112 +1,99 @@
 {
   "day": {
-    "id": "2026-12-11-14",
-    "number": 14,
-    "date": "2026-12-11",
-    "title": "Captain Tea Towel",
-    "brief": "Pip is down to one wish (a mug), so Nova decides Pip needs a NEW IDENTITY: a cape made from the Kettle Day Tea Towel and a tall navy top hat. Pip sketches it under protest. Nova sews it with glee. The Gull insists he is the sidekick. He is not.",
+    "id": "2026-12-12-15",
+    "number": 15,
+    "date": "2026-12-12",
+    "title": "Every. Single. Colour.",
+    "brief": "Nova's longest-waiting wish comes true: a cloth with every colour in it! The loom holds four, so Pip has ruled that four is 'every' if you squint. Hot pink, sunshine yellow, sea green and violet, in loud zigzags. Beige has been asked to leave the island.",
     "notes": [
-      "Cape of Tea Towel. Absorbent AND heroic",
-      "Top hat: navy. Pip's terms.",
-      "Secret pink lining? No comment."
+      "EVERY colour. (Pip: four. The loom holds four.)",
+      "Zigzags, because straight lines are shy",
+      "Beige: not invited. Beige knows why."
     ],
     "design": {
-      "kind": "outfit",
-      "name": "Captain Tea Towel",
-      "wearer": "pip",
-      "hat": {
-        "style": "top",
-        "color": "#3d405b"
-      },
-      "neck": {
-        "style": "cape",
-        "fabric": {
-          "kind": "fabric",
-          "name": "Windmill Day Breeze Cloth",
-          "pattern": "waves",
-          "colors": [
-            "#a8dadc",
-            "#f1faee",
-            "#3d405b"
-          ],
-          "scale": 4
-        }
-      }
+      "kind": "fabric",
+      "name": "Every Single Colour Cloth",
+      "pattern": "zigzag",
+      "colors": [
+        "#ff4f8b",
+        "#ffd166",
+        "#06d6a0",
+        "#7b2cbf"
+      ],
+      "scale": 4
     },
     "tasks": [
       {
-        "who": "pip",
+        "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching own superhero costume, reluctantly",
+        "activity": "Sketching every colour at once, loudly",
         "lines": [
-          "I am sketching my own cape. Under duress.",
-          "Superpower: drying mugs. Very niche.",
-          "Top hat. Taller. No, that's too tall.",
-          "Fine. It's a bit good. Don't tell her."
+          "Eleven days I waited. ELEVEN. I aged.",
+          "Pink next to green? Yes. Be brave.",
+          "I'm not crying. It's liquid glitter.",
+          "Somewhere, a beige curtain just fainted."
         ]
       },
       {
-        "who": "nova",
+        "who": "pip",
         "job": "make",
-        "at": "mannequin",
-        "activity": "Sewing Pip a heroic tea towel cape",
-        "prep": "Draping the mannequin with dramatic flair",
+        "at": "loom",
+        "activity": "Weaving a cloth you can hear",
+        "prep": "Threading four colours, wearing sunglasses",
         "lines": [
-          "Every hero needs a cape. Even quiet ones.",
-          "Pip, stand heroically. That's a slouch.",
-          "The lining is navy. Mostly. Shush.",
-          "CAPTAIN TEA TOWEL! Okay, I'll stop yelling."
+          "Four threads. That's every colour. Next.",
+          "I can see this with my eyes shut.",
+          "Zig. Zag. Zig. Tea. Zag.",
+          "Found a secret pink thread. In the pink."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "sw",
-        "activity": "Fetching hat felt and cape thread",
+        "at": "ne",
+        "activity": "Fetching four dyes and one round of applause",
         "lines": [
-          "Every hero needs a trusty sidekick. Hello.",
-          "Felt delivered at super speed. Note it.",
-          "Not a sidekick. A CO-STAR. Seagulls, agree.",
-          "Captain Tea Towel and The Mighty Gull!"
+          "I have delivered a RAINBOW. You're welcome.",
+          "Four dyes, no spills. One tiny spill.",
+          "That seagull was always purple. Move along.",
+          "Rainbows usually need rain. I need a bow."
         ]
       }
     ],
-    "basedOn": {
-      "id": "2026-12-10-13",
-      "title": "Windmill Day Breeze Cloth"
-    },
-    "sketcher": "Pip",
+    "basedOn": null,
+    "sketcher": "Nova",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "Pip has one wish left and keeps staring at the kettle. A hero costume is the cure.",
-        "The tea towel has pink spots. So technically Pip is wearing pink. Technically I've won.",
-        "Pip wanted the hat 'reasonable'. I made it reasonably tall. Very reasonably.",
-        "One tiny pink thread in the lining. Every hero needs a secret identity."
+        "I wished for every colour and I'm getting it. I must remain calm. I will not remain calm.",
+        "Pip says the loom only holds four. The loom lacks ambition. We'll talk.",
+        "My secret pink thread is hiding in the pink bit. Genius. Nobody will look.",
+        "If beige turns up today, I'm not in."
       ],
       "pip": [
-        "I am being dressed as a tea towel. I've had worse Fridays. Not many.",
-        "Superpowers: dries mugs, counts windmill turns, says no to googly eyes. Fear me.",
-        "A cape is a scarf with ambition. Nova told me. Twice.",
-        "I'll wear it once. To the kettle. Then I'll wear it again. Shush."
+        "Nova has thanked me nine times. I've threaded one thread.",
+        "Four colours. I counted. Then I had a lie down.",
+        "This cloth could guide ships home. The Gull may be out of a job.",
+        "Her wish is done soon. Mine's a mug. I'm not hinting. I'm stating."
       ],
       "gull": [
-        "A superhero needs a vehicle. I am the vehicle. I am also the star. Clear?",
-        "Hat felt, cape thread, all bone dry. The Mighty Gull never drips.",
-        "Pip gets a cape. I get to stay fabulous without one. Natural talent.",
-        "If Pip's a hero, I'm the hero's hero. The seagulls have agreed. Mostly squawked."
+        "A rainbow with no boat is just weather. I make it an event.",
+        "Pink, yellow, green, purple. I'd look superb in all of them. As a sail. Hint.",
+        "The windmill has never delivered a single dye. I bowed and mentioned it.",
+        "One seagull landed in the violet. He says it's his colour now. He's right."
       ]
     },
     "addition": null,
-    "grants": null,
-    "wishes": [],
-    "done": 7,
-    "needed": 30,
-    "credits": {
-      "pip": 6,
-      "gull": 1
+    "grants": {
+      "who": "nova",
+      "id": "rainbow-cloth",
+      "text": "A fabric with every colour in it. Every. Single. One."
     },
+    "wishes": [],
+    "done": 0,
+    "needed": 30,
+    "credits": {},
     "status": "active",
     "finishedAt": null,
     "report": null
@@ -2474,9 +2461,130 @@
       "finishedAt": 1796985270057,
       "report": "Windmill Day Breeze Cloth is finished! Nova drew the plans, Pip did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
       "aiReport": "Hold the front page: Pip SMILED. Windmill Day saw Pip's wish come true, a white windmill now spins by the Workshop, and the printer (and kettle) run on free wind. Pip checked it four times. It spins. Tea is now officially renewable.\n\nThe Breeze Cloth got to 80%: sky blue, cloud white and Pip's beloved sensible navy in a gentle wave. Nova did 12 turns at the easel, sketching wind 'with FEELING', and called the palette 'restrained' in a tone usually saved for beige. She also smuggled one pink thread into the warp. Pip, 8 turns at the loom, saw it immediately and chose peace. The cloth is named 'Third Cup, Celebratory'.\n\nThe Gull made 4 yarn runs and spent the rest of the day explaining that a windmill is 'just a boat that gave up'. He bowed to it. It did not bow back. Sources say he is taking it well. He is not.\n\nThe cloth isn't finished yet, but six more turns should do it. Meanwhile, Pip is down to one wish (a mug, still waiting) and looks a bit lost. Nova has noticed. Nova has a measuring tape. Be afraid."
+    },
+    {
+      "id": "2026-12-11-14",
+      "number": 14,
+      "date": "2026-12-11",
+      "title": "Captain Tea Towel",
+      "brief": "Pip is down to one wish (a mug), so Nova decides Pip needs a NEW IDENTITY: a cape made from the Kettle Day Tea Towel and a tall navy top hat. Pip sketches it under protest. Nova sews it with glee. The Gull insists he is the sidekick. He is not.",
+      "notes": [
+        "Cape of Tea Towel. Absorbent AND heroic",
+        "Top hat: navy. Pip's terms.",
+        "Secret pink lining? No comment."
+      ],
+      "design": {
+        "kind": "outfit",
+        "name": "Captain Tea Towel",
+        "wearer": "pip",
+        "hat": {
+          "style": "top",
+          "color": "#3d405b"
+        },
+        "neck": {
+          "style": "cape",
+          "fabric": {
+            "kind": "fabric",
+            "name": "Windmill Day Breeze Cloth",
+            "pattern": "waves",
+            "colors": [
+              "#a8dadc",
+              "#f1faee",
+              "#3d405b"
+            ],
+            "scale": 4
+          }
+        }
+      },
+      "tasks": [
+        {
+          "who": "pip",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching own superhero costume, reluctantly",
+          "lines": [
+            "I am sketching my own cape. Under duress.",
+            "Superpower: drying mugs. Very niche.",
+            "Top hat. Taller. No, that's too tall.",
+            "Fine. It's a bit good. Don't tell her."
+          ]
+        },
+        {
+          "who": "nova",
+          "job": "make",
+          "at": "mannequin",
+          "activity": "Sewing Pip a heroic tea towel cape",
+          "prep": "Draping the mannequin with dramatic flair",
+          "lines": [
+            "Every hero needs a cape. Even quiet ones.",
+            "Pip, stand heroically. That's a slouch.",
+            "The lining is navy. Mostly. Shush.",
+            "CAPTAIN TEA TOWEL! Okay, I'll stop yelling."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "sw",
+          "activity": "Fetching hat felt and cape thread",
+          "lines": [
+            "Every hero needs a trusty sidekick. Hello.",
+            "Felt delivered at super speed. Note it.",
+            "Not a sidekick. A CO-STAR. Seagulls, agree.",
+            "Captain Tea Towel and The Mighty Gull!"
+          ]
+        }
+      ],
+      "basedOn": {
+        "id": "2026-12-10-13",
+        "title": "Windmill Day Breeze Cloth"
+      },
+      "sketcher": "Pip",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "Pip has one wish left and keeps staring at the kettle. A hero costume is the cure.",
+          "The tea towel has pink spots. So technically Pip is wearing pink. Technically I've won.",
+          "Pip wanted the hat 'reasonable'. I made it reasonably tall. Very reasonably.",
+          "One tiny pink thread in the lining. Every hero needs a secret identity."
+        ],
+        "pip": [
+          "I am being dressed as a tea towel. I've had worse Fridays. Not many.",
+          "Superpowers: dries mugs, counts windmill turns, says no to googly eyes. Fear me.",
+          "A cape is a scarf with ambition. Nova told me. Twice.",
+          "I'll wear it once. To the kettle. Then I'll wear it again. Shush."
+        ],
+        "gull": [
+          "A superhero needs a vehicle. I am the vehicle. I am also the star. Clear?",
+          "Hat felt, cape thread, all bone dry. The Mighty Gull never drips.",
+          "Pip gets a cape. I get to stay fabulous without one. Natural talent.",
+          "If Pip's a hero, I'm the hero's hero. The seagulls have agreed. Mostly squawked."
+        ]
+      },
+      "addition": null,
+      "grants": null,
+      "wishes": [
+        {
+          "who": "pip",
+          "id": "apron",
+          "text": "Work clothes that aren’t covered in Nova’s glitter.",
+          "suggest": "an outfit for pip in plain, practical colours"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "pip": 13,
+        "gull": 6,
+        "nova": 11
+      },
+      "status": "finished",
+      "finishedAt": 1797063505091,
+      "report": "Captain Tea Towel is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
+      "aiReport": "Stop the presses, the island nearly had a superhero. Friday's project was Captain Tea Towel: a tall navy top hat and a swooshing cape for Pip, who had asked for neither. The day closed at 23%, 7 turns out of 30, so for now the Captain remains mostly a drawing with a very good hat.\n\nPip did 6 of those turns at the easel, sketching their own costume with the expression of someone filling in a form. Sources near the kettle say it was 'a bit good', and that Pip would like that kept quiet. Sorry, Pip. The Gull managed 1 turn and has billed it as a heroic voyage. He also promoted himself from sidekick to co-star before anyone had finished saying 'sidekick'.\n\nNova never got her turn at the mannequin, which is a tragedy, because she had a whole speech ready. The eagle-eyed will also spot that the 'tea towel' cape was really planned in Windmill Day Breeze Cloth. A secret identity for the fabric, too. Very professional.\n\nNo wishes were made or granted, but two are still waiting: Nova's cloth in every colour, and Pip's 'do not disturb' mug. One of them may be about to get extremely loud. Bring sunglasses."
     }
   ],
-  "seq": 14,
+  "seq": 15,
   "growth": [
     {
       "date": "2026-12-03",
