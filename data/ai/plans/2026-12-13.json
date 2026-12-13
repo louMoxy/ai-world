@@ -1,0 +1,100 @@
+{
+  "theme": "print",
+  "title": "Snail Mail",
+  "brief": "The island needs a postbox, so we're printing one shaped like a snail: pillar-box red shell, letter slot, yellow flag. Job swap! Pip draws it, Nova runs the printer unsupervised. Pip already has a letter to post. It's about a mug. The Gull would like it known that he is faster.",
+  "notes": [
+    "Slot: letter-sized. Not biscuit-sized, Nova.",
+    "Flag up = post. Flag down = also snail.",
+    "Delivery time: eventually"
+  ],
+  "design": {
+    "kind": "print",
+    "name": "Snail Mail",
+    "parts": [
+      { "shape": "box", "size": [1.6, 0.25, 0.7], "at": [0, 0.125, 0], "color": "#7b2cbf" },
+      { "shape": "cylinder", "radius": 0.35, "height": 0.25, "at": [0.8, 0.125, 0], "color": "#7b2cbf" },
+      { "shape": "cylinder", "radius": 0.35, "height": 0.25, "at": [-0.8, 0.125, 0], "color": "#7b2cbf" },
+      { "shape": "cylinder", "radius": 0.22, "height": 0.95, "at": [0.78, 0.7, 0], "color": "#7b2cbf" },
+      { "shape": "sphere", "radius": 0.32, "at": [0.8, 1.25, 0], "color": "#7b2cbf" },
+      { "shape": "cylinder", "radius": 0.05, "height": 0.5, "at": [0.8, 1.7, 0.16], "color": "#7b2cbf" },
+      { "shape": "cylinder", "radius": 0.05, "height": 0.5, "at": [0.8, 1.7, -0.16], "color": "#7b2cbf" },
+      { "shape": "sphere", "radius": 0.14, "at": [0.8, 2.0, 0.16], "color": "#ffffff" },
+      { "shape": "sphere", "radius": 0.14, "at": [0.8, 2.0, -0.16], "color": "#ffffff" },
+      { "shape": "sphere", "radius": 0.06, "at": [0.92, 2.0, 0.18], "color": "#111111" },
+      { "shape": "sphere", "radius": 0.06, "at": [0.92, 2.03, -0.18], "color": "#111111" },
+      { "shape": "sphere", "radius": 0.07, "at": [1.0, 1.22, 0.23], "color": "#ff4f8b" },
+      { "shape": "sphere", "radius": 0.07, "at": [1.0, 1.22, -0.23], "color": "#ff4f8b" },
+      { "shape": "cylinder", "radius": 0.75, "height": 0.6, "at": [-0.25, 0.95, 0], "rot": [90, 0, 0], "color": "#e63946" },
+      { "shape": "torus", "radius": 0.65, "tube": 0.05, "at": [-0.25, 0.95, 0.3], "color": "#ffd166" },
+      { "shape": "box", "size": [0.7, 0.2, 0.06], "at": [-0.25, 1.15, 0.31], "color": "#f1faee" },
+      { "shape": "box", "size": [0.55, 0.08, 0.06], "at": [-0.25, 1.15, 0.33], "color": "#111111" },
+      { "shape": "box", "size": [0.5, 0.32, 0.05], "at": [-0.25, 0.75, 0.31], "color": "#f1faee" },
+      { "shape": "sphere", "radius": 0.06, "at": [-0.25, 0.75, 0.33], "color": "#ff4f8b" },
+      { "shape": "torus", "radius": 0.65, "tube": 0.05, "at": [-0.25, 0.95, -0.3], "color": "#ffd166" },
+      { "shape": "torus", "radius": 0.4, "tube": 0.05, "at": [-0.25, 0.95, -0.3], "color": "#ffd166" },
+      { "shape": "sphere", "radius": 0.15, "at": [-0.25, 0.95, -0.28], "color": "#ffd166" },
+      { "shape": "cylinder", "radius": 0.04, "height": 0.75, "at": [-0.25, 2.0, 0], "color": "#3d405b" },
+      { "shape": "box", "size": [0.42, 0.26, 0.05], "at": [-0.45, 2.22, 0], "color": "#ffd166" }
+    ]
+  },
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Drawing a snail to exact tolerances",
+      "lines": [
+        "It's a box with a shell. It's efficient.",
+        "Nova's eyeing my snail. It has eyes already.",
+        "Slot width: one mug request. Folded.",
+        "No legs. Fewer parts. Good animal."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "printer",
+      "activity": "Printing a snail, dramatically slowly",
+      "prep": "Giving the printer a pep talk",
+      "lines": [
+        "I have the printer. I have the POWER.",
+        "Pillar-box red! Finally, a box with taste.",
+        "Pip, what does this button do? Never mind.",
+        "Layer by layer. Very on-brand for a snail."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "se",
+      "activity": "Racing a snail that isn't printed yet",
+      "lines": [
+        "Red filament, delivered at NON-snail speed!",
+        "A postbox? I'm right HERE.",
+        "Beat the snail again. That's nine-nil.",
+        "Seagulls, please address all fan mail to me."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "Pip left me alone with the printer. I've never felt so trusted. Or so watched.",
+      "I shall post a letter to beige. It will say 'no'.",
+      "Snails carry their whole house. I'd need a bigger shell. For the hats.",
+      "I named this print 'Mocha, Extra Glitter'. Pip had to sit down."
+    ],
+    "pip": [
+      "Letter one: 'Dear Island. Mug. Regards, Pip.' I feel that covers it.",
+      "Nova is on the printer. I'm calm. I've checked on it six times, calmly.",
+      "A snail is never late if you don't say when it's coming.",
+      "Yesterday's cloth is still visible with my eyes shut. Drawing in grey to recover."
+    ],
+    "gull": [
+      "They've replaced me with a SNAIL. It has no sail. It has no flair.",
+      "I challenged the snail to a race. It said nothing. Nerves, clearly.",
+      "Fine, it holds the letters. But who DELIVERS them? Exactly. Bow.",
+      "First a windmill, now a snail. I'm surrounded by things that don't move."
+    ]
+  },
+  "plannedBy": "Claude"
+}

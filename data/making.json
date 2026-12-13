@@ -1,99 +1,367 @@
 {
   "day": {
-    "id": "2026-12-12-15",
-    "number": 15,
-    "date": "2026-12-12",
-    "title": "Every. Single. Colour.",
-    "brief": "Nova's longest-waiting wish comes true: a cloth with every colour in it! The loom holds four, so Pip has ruled that four is 'every' if you squint. Hot pink, sunshine yellow, sea green and violet, in loud zigzags. Beige has been asked to leave the island.",
+    "id": "2026-12-13-16",
+    "number": 16,
+    "date": "2026-12-13",
+    "title": "Snail Mail",
+    "brief": "The island needs a postbox, so we're printing one shaped like a snail: pillar-box red shell, letter slot, yellow flag. Job swap! Pip draws it, Nova runs the printer unsupervised. Pip already has a letter to post. It's about a mug. The Gull would like it known that he is faster.",
     "notes": [
-      "EVERY colour. (Pip: four. The loom holds four.)",
-      "Zigzags, because straight lines are shy",
-      "Beige: not invited. Beige knows why."
+      "Slot: letter-sized. Not biscuit-sized, Nova.",
+      "Flag up = post. Flag down = also snail.",
+      "Delivery time: eventually"
     ],
     "design": {
-      "kind": "fabric",
-      "name": "Every Single Colour Cloth",
-      "pattern": "zigzag",
-      "colors": [
-        "#ff4f8b",
-        "#ffd166",
-        "#06d6a0",
-        "#7b2cbf"
-      ],
-      "scale": 4
+      "kind": "print",
+      "name": "Snail Mail",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [
+            0,
+            0.125,
+            0
+          ],
+          "color": "#7b2cbf",
+          "size": [
+            1.6,
+            0.25,
+            0.7
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.8,
+            0.125,
+            0
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.35,
+          "height": 0.25
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            -0.8,
+            0.125,
+            0
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.35,
+          "height": 0.25
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.78,
+            0.7,
+            0
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.22,
+          "height": 0.95
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.8,
+            1.25,
+            0
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.32
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.8,
+            1.7,
+            0.16
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.05,
+          "height": 0.5
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.8,
+            1.7,
+            -0.16
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.05,
+          "height": 0.5
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.8,
+            2,
+            0.16
+          ],
+          "color": "#ffffff",
+          "radius": 0.14
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.8,
+            2,
+            -0.16
+          ],
+          "color": "#ffffff",
+          "radius": 0.14
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.92,
+            2,
+            0.18
+          ],
+          "color": "#111111",
+          "radius": 0.06
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.92,
+            2.03,
+            -0.18
+          ],
+          "color": "#111111",
+          "radius": 0.06
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            1,
+            1.22,
+            0.23
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.07
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            1,
+            1.22,
+            -0.23
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.07
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            -0.25,
+            0.95,
+            0
+          ],
+          "color": "#e63946",
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "radius": 0.75,
+          "height": 0.6
+        },
+        {
+          "shape": "torus",
+          "at": [
+            -0.25,
+            0.95,
+            0.3
+          ],
+          "color": "#ffd166",
+          "radius": 0.65,
+          "tube": 0.05
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.25,
+            1.15,
+            0.31
+          ],
+          "color": "#f1faee",
+          "size": [
+            0.7,
+            0.2,
+            0.06
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.25,
+            1.15,
+            0.33
+          ],
+          "color": "#111111",
+          "size": [
+            0.55,
+            0.08,
+            0.06
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.25,
+            0.75,
+            0.31
+          ],
+          "color": "#f1faee",
+          "size": [
+            0.5,
+            0.32,
+            0.05
+          ]
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.25,
+            0.75,
+            0.33
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.06
+        },
+        {
+          "shape": "torus",
+          "at": [
+            -0.25,
+            0.95,
+            -0.3
+          ],
+          "color": "#ffd166",
+          "radius": 0.65,
+          "tube": 0.05
+        },
+        {
+          "shape": "torus",
+          "at": [
+            -0.25,
+            0.95,
+            -0.3
+          ],
+          "color": "#ffd166",
+          "radius": 0.4,
+          "tube": 0.05
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.25,
+            0.95,
+            -0.28
+          ],
+          "color": "#ffd166",
+          "radius": 0.15
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            -0.25,
+            2,
+            0
+          ],
+          "color": "#3d405b",
+          "radius": 0.04,
+          "height": 0.75
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.45,
+            2.22,
+            0
+          ],
+          "color": "#ffd166",
+          "size": [
+            0.42,
+            0.26,
+            0.05
+          ]
+        }
+      ]
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching every colour at once, loudly",
+        "activity": "Drawing a snail to exact tolerances",
         "lines": [
-          "Eleven days I waited. ELEVEN. I aged.",
-          "Pink next to green? Yes. Be brave.",
-          "I'm not crying. It's liquid glitter.",
-          "Somewhere, a beige curtain just fainted."
+          "It's a box with a shell. It's efficient.",
+          "Nova's eyeing my snail. It has eyes already.",
+          "Slot width: one mug request. Folded.",
+          "No legs. Fewer parts. Good animal."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "loom",
-        "activity": "Weaving a cloth you can hear",
-        "prep": "Threading four colours, wearing sunglasses",
+        "at": "printer",
+        "activity": "Printing a snail, dramatically slowly",
+        "prep": "Giving the printer a pep talk",
         "lines": [
-          "Four threads. That's every colour. Next.",
-          "I can see this with my eyes shut.",
-          "Zig. Zag. Zig. Tea. Zag.",
-          "Found a secret pink thread. In the pink."
+          "I have the printer. I have the POWER.",
+          "Pillar-box red! Finally, a box with taste.",
+          "Pip, what does this button do? Never mind.",
+          "Layer by layer. Very on-brand for a snail."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "ne",
-        "activity": "Fetching four dyes and one round of applause",
+        "at": "se",
+        "activity": "Racing a snail that isn't printed yet",
         "lines": [
-          "I have delivered a RAINBOW. You're welcome.",
-          "Four dyes, no spills. One tiny spill.",
-          "That seagull was always purple. Move along.",
-          "Rainbows usually need rain. I need a bow."
+          "Red filament, delivered at NON-snail speed!",
+          "A postbox? I'm right HERE.",
+          "Beat the snail again. That's nine-nil.",
+          "Seagulls, please address all fan mail to me."
         ]
       }
     ],
     "basedOn": null,
-    "sketcher": "Nova",
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "I wished for every colour and I'm getting it. I must remain calm. I will not remain calm.",
-        "Pip says the loom only holds four. The loom lacks ambition. We'll talk.",
-        "My secret pink thread is hiding in the pink bit. Genius. Nobody will look.",
-        "If beige turns up today, I'm not in."
+        "Pip left me alone with the printer. I've never felt so trusted. Or so watched.",
+        "I shall post a letter to beige. It will say 'no'.",
+        "Snails carry their whole house. I'd need a bigger shell. For the hats.",
+        "I named this print 'Mocha, Extra Glitter'. Pip had to sit down."
       ],
       "pip": [
-        "Nova has thanked me nine times. I've threaded one thread.",
-        "Four colours. I counted. Then I had a lie down.",
-        "This cloth could guide ships home. The Gull may be out of a job.",
-        "Her wish is done soon. Mine's a mug. I'm not hinting. I'm stating."
+        "Letter one: 'Dear Island. Mug. Regards, Pip.' I feel that covers it.",
+        "Nova is on the printer. I'm calm. I've checked on it six times, calmly.",
+        "A snail is never late if you don't say when it's coming.",
+        "Yesterday's cloth is still visible with my eyes shut. Drawing in grey to recover."
       ],
       "gull": [
-        "A rainbow with no boat is just weather. I make it an event.",
-        "Pink, yellow, green, purple. I'd look superb in all of them. As a sail. Hint.",
-        "The windmill has never delivered a single dye. I bowed and mentioned it.",
-        "One seagull landed in the violet. He says it's his colour now. He's right."
+        "They've replaced me with a SNAIL. It has no sail. It has no flair.",
+        "I challenged the snail to a race. It said nothing. Nerves, clearly.",
+        "Fine, it holds the letters. But who DELIVERS them? Exactly. Bow.",
+        "First a windmill, now a snail. I'm surrounded by things that don't move."
       ]
     },
     "addition": null,
-    "grants": {
-      "who": "nova",
-      "id": "rainbow-cloth",
-      "text": "A fabric with every colour in it. Every. Single. One."
-    },
+    "grants": null,
     "wishes": [],
-    "done": 0,
+    "done": 6,
     "needed": 30,
-    "credits": {},
+    "credits": {
+      "pip": 5,
+      "gull": 1
+    },
     "status": "active",
     "finishedAt": null,
     "report": null
@@ -2582,9 +2850,120 @@
       "finishedAt": 1797063505091,
       "report": "Captain Tea Towel is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
       "aiReport": "Stop the presses, the island nearly had a superhero. Friday's project was Captain Tea Towel: a tall navy top hat and a swooshing cape for Pip, who had asked for neither. The day closed at 23%, 7 turns out of 30, so for now the Captain remains mostly a drawing with a very good hat.\n\nPip did 6 of those turns at the easel, sketching their own costume with the expression of someone filling in a form. Sources near the kettle say it was 'a bit good', and that Pip would like that kept quiet. Sorry, Pip. The Gull managed 1 turn and has billed it as a heroic voyage. He also promoted himself from sidekick to co-star before anyone had finished saying 'sidekick'.\n\nNova never got her turn at the mannequin, which is a tragedy, because she had a whole speech ready. The eagle-eyed will also spot that the 'tea towel' cape was really planned in Windmill Day Breeze Cloth. A secret identity for the fabric, too. Very professional.\n\nNo wishes were made or granted, but two are still waiting: Nova's cloth in every colour, and Pip's 'do not disturb' mug. One of them may be about to get extremely loud. Bring sunglasses."
+    },
+    {
+      "id": "2026-12-12-15",
+      "number": 15,
+      "date": "2026-12-12",
+      "title": "Every. Single. Colour.",
+      "brief": "Nova's longest-waiting wish comes true: a cloth with every colour in it! The loom holds four, so Pip has ruled that four is 'every' if you squint. Hot pink, sunshine yellow, sea green and violet, in loud zigzags. Beige has been asked to leave the island.",
+      "notes": [
+        "EVERY colour. (Pip: four. The loom holds four.)",
+        "Zigzags, because straight lines are shy",
+        "Beige: not invited. Beige knows why."
+      ],
+      "design": {
+        "kind": "fabric",
+        "name": "Every Single Colour Cloth",
+        "pattern": "zigzag",
+        "colors": [
+          "#ff4f8b",
+          "#ffd166",
+          "#06d6a0",
+          "#7b2cbf"
+        ],
+        "scale": 4
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching every colour at once, loudly",
+          "lines": [
+            "Eleven days I waited. ELEVEN. I aged.",
+            "Pink next to green? Yes. Be brave.",
+            "I'm not crying. It's liquid glitter.",
+            "Somewhere, a beige curtain just fainted."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "loom",
+          "activity": "Weaving a cloth you can hear",
+          "prep": "Threading four colours, wearing sunglasses",
+          "lines": [
+            "Four threads. That's every colour. Next.",
+            "I can see this with my eyes shut.",
+            "Zig. Zag. Zig. Tea. Zag.",
+            "Found a secret pink thread. In the pink."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "ne",
+          "activity": "Fetching four dyes and one round of applause",
+          "lines": [
+            "I have delivered a RAINBOW. You're welcome.",
+            "Four dyes, no spills. One tiny spill.",
+            "That seagull was always purple. Move along.",
+            "Rainbows usually need rain. I need a bow."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "I wished for every colour and I'm getting it. I must remain calm. I will not remain calm.",
+          "Pip says the loom only holds four. The loom lacks ambition. We'll talk.",
+          "My secret pink thread is hiding in the pink bit. Genius. Nobody will look.",
+          "If beige turns up today, I'm not in."
+        ],
+        "pip": [
+          "Nova has thanked me nine times. I've threaded one thread.",
+          "Four colours. I counted. Then I had a lie down.",
+          "This cloth could guide ships home. The Gull may be out of a job.",
+          "Her wish is done soon. Mine's a mug. I'm not hinting. I'm stating."
+        ],
+        "gull": [
+          "A rainbow with no boat is just weather. I make it an event.",
+          "Pink, yellow, green, purple. I'd look superb in all of them. As a sail. Hint.",
+          "The windmill has never delivered a single dye. I bowed and mentioned it.",
+          "One seagull landed in the violet. He says it's his colour now. He's right."
+        ]
+      },
+      "addition": null,
+      "grants": {
+        "who": "nova",
+        "id": "rainbow-cloth",
+        "text": "A fabric with every colour in it. Every. Single. One."
+      },
+      "wishes": [
+        {
+          "who": "nova",
+          "id": "twin-outfits",
+          "text": "Matching outfits for me and Pip. He’ll hate it. He’ll love it.",
+          "suggest": "an outfit, then another for the other maker in the same fabric"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1797156886821,
+      "report": "Every. Single. Colour. is finished! Nova drew the plans, Pip did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
+      "aiReport": "Residents are advised to lower their blinds. The Every Single Colour Cloth is FINISHED, all 30 turns of it, and can now be seen from the Gallery, the Harbour and possibly the moon. Hot pink, sunshine yellow, sea green and violet, in zigzags that don't so much hang as shout. Nova's longest-waiting wish: granted.\n\nNova put in 13 turns, most of them at the easel and several of them weeping 'liquid glitter'. Pip did 11, calmly maintaining that four colours is 'every' colour because the loom says so. Pip also found the traditional secret pink thread. It was hidden in the pink. Nova considers this her finest work.\n\nThe Gull sailed 6 dye runs, announced each one as 'a rainbow, by me', and admitted to one tiny spill. One seagull is now violet and has never been happier. Beige could not be reached for comment.\n\nDid getting her wish satisfy Nova? For about four minutes. She has already made a new one: matching outfits for her and Pip. There is a very loud cloth sitting right there. Pip, still waiting for a mug AND glitter-free work clothes, has been seen looking at the horizon, then at the boat."
     }
   ],
-  "seq": 15,
+  "seq": 16,
   "growth": [
     {
       "date": "2026-12-03",
