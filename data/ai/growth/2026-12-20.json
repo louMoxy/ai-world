@@ -1,0 +1,61 @@
+{
+  "nova": {
+    "note": "Her Every. Single. Colour. wish came true and she's been glowing. Now plotting twin outfits with Pip, and found out printing unsupervised is mostly pep talks.",
+    "quirk": "Gives machines motivational speeches before switching them on",
+    "likes": ["matching outfits", "printers that listen"],
+    "dislikes": ["grey that thinks it's a personality"],
+    "thoughts": {
+      "make": [
+        "You can do this, printer. I believe in you. Pip believes in you. Mostly Pip.",
+        "I pressed one button. Just one. Why is Pip running?"
+      ],
+      "help": [
+        "Pip's work clothes have no glitter. I've helped. Now they do. Oops."
+      ],
+      "newDay": [
+        "Today we match. Pip doesn't know yet. That's the fun bit."
+      ]
+    }
+  },
+  "pip": {
+    "note": "Wore a tea towel as a cape and refused to admit he liked it. Sent his first letter by snail. Now writes everything down 'for the post', just in case.",
+    "quirk": "Writes tiny polite letters to the printer and leaves them in the snail",
+    "likes": ["the post", "boundaries"],
+    "dislikes": ["glitter in pockets"],
+    "thoughts": {
+      "sketch": [
+        "Snails have no legs. I respect an animal that cuts its parts list."
+      ],
+      "break": [
+        "Tea. Quiet. No glitter. Two out of three is a good day."
+      ],
+      "walkToWork": [
+        "Morning, snail. Still half-printed. Same, mate."
+      ]
+    }
+  },
+  "gull": {
+    "note": "Has a new rival: a half-printed snail. Claims nine wins. Now calls himself Island Express. Nobody corrected him, so it is official.",
+    "quirk": "Keeps a scoreboard of races against the snail. The snail has not been told.",
+    "likes": ["being called 'express'"],
+    "dislikes": ["snails", "anything slower than him getting credit"],
+    "thoughts": {
+      "delivering": [
+        "Express delivery! That's ME, by the way. Not the snail. Never the snail."
+      ],
+      "loading": [
+        "Load me up. The snail could never carry this. The snail can't carry a tune."
+      ],
+      "sailOut": [
+        "Nine-nil to the boat. The snail remains silent. Cowardice."
+      ]
+    },
+    "wishes": [
+      {
+        "id": "lighthouse",
+        "text": "A lighthouse, so the whole sea can see me coming. From miles away. In my best light.",
+        "suggest": "An addition: a lighthouse near the harbour"
+      }
+    ]
+  }
+}

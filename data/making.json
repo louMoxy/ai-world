@@ -1,209 +1,114 @@
 {
   "day": {
-    "id": "2026-12-13-16",
-    "number": 16,
-    "date": "2026-12-13",
-    "title": "Snail Mail",
-    "brief": "The island needs a postbox, so we're printing one shaped like a snail: pillar-box red shell, letter slot, yellow flag. Job swap! Pip draws it, Nova runs the printer unsupervised. Pip already has a letter to post. It's about a mug. The Gull would like it known that he is faster.",
+    "id": "2026-12-20-17",
+    "number": 17,
+    "date": "2026-12-20",
+    "title": "Do Not Disturb (A Mug)",
+    "brief": "Pip's letter finally arrived (by snail, eventually), so today we grant it: a sensible grey mug with a DO NOT DISTURB plate, a sturdy handle and steam on top. Pip prints, Nova sketches and swears it's plain. Plus a tea bench by the workshop.",
     "notes": [
-      "Slot: letter-sized. Not biscuit-sized, Nova.",
-      "Flag up = post. Flag down = also snail.",
-      "Delivery time: eventually"
+      "Grey. Plain. Nova, I can see the pink.",
+      "Handle fits one Pip-sized grip",
+      "Steam is decorative. Tea is not."
     ],
     "design": {
       "kind": "print",
-      "name": "Snail Mail",
+      "name": "Do Not Disturb Mug",
       "parts": [
         {
-          "shape": "box",
+          "shape": "cylinder",
           "at": [
             0,
-            0.125,
+            0.05,
             0
           ],
-          "color": "#7b2cbf",
-          "size": [
-            1.6,
-            0.25,
-            0.7
-          ]
+          "color": "#3d405b",
+          "radius": 0.72,
+          "height": 0.1
         },
         {
           "shape": "cylinder",
           "at": [
-            0.8,
-            0.125,
+            0,
+            0.75,
             0
           ],
-          "color": "#7b2cbf",
-          "radius": 0.35,
-          "height": 0.25
+          "color": "#8d99ae",
+          "radius": 0.7,
+          "height": 1.3
         },
         {
           "shape": "cylinder",
           "at": [
-            -0.8,
-            0.125,
+            0,
+            0.3,
             0
-          ],
-          "color": "#7b2cbf",
-          "radius": 0.35,
-          "height": 0.25
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.78,
-            0.7,
-            0
-          ],
-          "color": "#7b2cbf",
-          "radius": 0.22,
-          "height": 0.95
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.8,
-            1.25,
-            0
-          ],
-          "color": "#7b2cbf",
-          "radius": 0.32
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.8,
-            1.7,
-            0.16
-          ],
-          "color": "#7b2cbf",
-          "radius": 0.05,
-          "height": 0.5
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.8,
-            1.7,
-            -0.16
-          ],
-          "color": "#7b2cbf",
-          "radius": 0.05,
-          "height": 0.5
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.8,
-            2,
-            0.16
-          ],
-          "color": "#ffffff",
-          "radius": 0.14
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.8,
-            2,
-            -0.16
-          ],
-          "color": "#ffffff",
-          "radius": 0.14
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.92,
-            2,
-            0.18
-          ],
-          "color": "#111111",
-          "radius": 0.06
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.92,
-            2.03,
-            -0.18
-          ],
-          "color": "#111111",
-          "radius": 0.06
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            1,
-            1.22,
-            0.23
           ],
           "color": "#ff4f8b",
-          "radius": 0.07
+          "radius": 0.71,
+          "height": 0.06
         },
         {
-          "shape": "sphere",
+          "shape": "torus",
           "at": [
-            1,
-            1.22,
-            -0.23
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.07
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.25,
-            0.95,
+            0,
+            1.4,
             0
           ],
-          "color": "#e63946",
+          "color": "#3d405b",
           "rot": [
             90,
             0,
             0
           ],
-          "radius": 0.75,
-          "height": 0.6
+          "radius": 0.68,
+          "tube": 0.05
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            1.32,
+            0
+          ],
+          "color": "#7f5539",
+          "radius": 0.63,
+          "height": 0.05
         },
         {
           "shape": "torus",
           "at": [
-            -0.25,
-            0.95,
-            0.3
+            0.75,
+            0.8,
+            0
           ],
-          "color": "#ffd166",
-          "radius": 0.65,
-          "tube": 0.05
+          "color": "#3d405b",
+          "radius": 0.35,
+          "tube": 0.09
         },
         {
           "shape": "box",
           "at": [
-            -0.25,
-            1.15,
-            0.31
+            0,
+            0.85,
+            0.7
           ],
           "color": "#f1faee",
           "size": [
-            0.7,
-            0.2,
+            0.9,
+            0.4,
             0.06
           ]
         },
         {
           "shape": "box",
           "at": [
-            -0.25,
-            1.15,
-            0.33
+            0,
+            0.93,
+            0.72
           ],
           "color": "#111111",
           "size": [
-            0.55,
+            0.7,
             0.08,
             0.06
           ]
@@ -211,156 +116,125 @@
         {
           "shape": "box",
           "at": [
-            -0.25,
-            0.75,
-            0.31
+            0,
+            0.77,
+            0.72
           ],
-          "color": "#f1faee",
+          "color": "#111111",
           "size": [
             0.5,
-            0.32,
-            0.05
+            0.08,
+            0.06
           ]
         },
         {
           "shape": "sphere",
           "at": [
-            -0.25,
-            0.75,
-            0.33
+            0,
+            1.42,
+            0
           ],
-          "color": "#ff4f8b",
-          "radius": 0.06
-        },
-        {
-          "shape": "torus",
-          "at": [
-            -0.25,
-            0.95,
-            -0.3
-          ],
-          "color": "#ffd166",
-          "radius": 0.65,
-          "tube": 0.05
-        },
-        {
-          "shape": "torus",
-          "at": [
-            -0.25,
-            0.95,
-            -0.3
-          ],
-          "color": "#ffd166",
-          "radius": 0.4,
-          "tube": 0.05
+          "color": "#f1faee",
+          "radius": 0.12
         },
         {
           "shape": "sphere",
           "at": [
-            -0.25,
-            0.95,
-            -0.28
-          ],
-          "color": "#ffd166",
-          "radius": 0.15
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.25,
-            2,
+            0.05,
+            1.62,
             0
           ],
-          "color": "#3d405b",
-          "radius": 0.04,
-          "height": 0.75
+          "color": "#f1faee",
+          "radius": 0.11
         },
         {
-          "shape": "box",
+          "shape": "sphere",
           "at": [
-            -0.45,
-            2.22,
+            -0.02,
+            1.82,
             0
           ],
-          "color": "#ffd166",
-          "size": [
-            0.42,
-            0.26,
-            0.05
-          ]
+          "color": "#f1faee",
+          "radius": 0.1
         }
       ]
     },
     "tasks": [
       {
-        "who": "pip",
+        "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Drawing a snail to exact tolerances",
+        "activity": "Sketching a plain mug (under protest)",
         "lines": [
-          "It's a box with a shell. It's efficient.",
-          "Nova's eyeing my snail. It has eyes already.",
-          "Slot width: one mug request. Folded.",
-          "No legs. Fewer parts. Good animal."
+          "Grey. GREY. I'm being so brave right now.",
+          "The pink stripe is structural. Don't ask.",
+          "It needs a face. Pip says no. The mug says yes.",
+          "Steam is just clouds that love tea. Adorable."
         ]
       },
       {
-        "who": "nova",
+        "who": "pip",
         "job": "make",
         "at": "printer",
-        "activity": "Printing a snail, dramatically slowly",
-        "prep": "Giving the printer a pep talk",
+        "activity": "Printing the mug he asked for. Eleven days ago.",
+        "prep": "Re-levelling the bed Nova 'improved'",
         "lines": [
-          "I have the printer. I have the POWER.",
-          "Pillar-box red! Finally, a box with taste.",
-          "Pip, what does this button do? Never mind.",
-          "Layer by layer. Very on-brand for a snail."
+          "Eleven days. Not that I counted. Eleven.",
+          "The handle is load-bearing. So is my patience.",
+          "Do not disturb. That includes you, printer.",
+          "Layer forty. Tea break pending."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "se",
-        "activity": "Racing a snail that isn't printed yet",
+        "at": "n",
+        "activity": "Fetching grey filament, very fast",
         "lines": [
-          "Red filament, delivered at NON-snail speed!",
-          "A postbox? I'm right HERE.",
-          "Beat the snail again. That's nine-nil.",
-          "Seagulls, please address all fan mail to me."
+          "Grey filament! Delivered faster than ANY snail.",
+          "The snail took a week. I took four minutes. Bow.",
+          "I'd like a mug too. With my face. Just saying.",
+          "Seagulls, you may disturb ME. Always."
         ]
       }
     ],
     "basedOn": null,
-    "sketcher": "Pip",
+    "sketcher": "Nova",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "Pip left me alone with the printer. I've never felt so trusted. Or so watched.",
-        "I shall post a letter to beige. It will say 'no'.",
-        "Snails carry their whole house. I'd need a bigger shell. For the hats.",
-        "I named this print 'Mocha, Extra Glitter'. Pip had to sit down."
+        "I sketched a grey mug and didn't faint. Someone write that in the Island Log.",
+        "There's one pink stripe at the bottom. It's a thread. It's tradition. It's staying.",
+        "If Pip's mug says do not disturb, mine should say PLEASE disturb, with sparkles."
       ],
       "pip": [
-        "Letter one: 'Dear Island. Mug. Regards, Pip.' I feel that covers it.",
-        "Nova is on the printer. I'm calm. I've checked on it six times, calmly.",
-        "A snail is never late if you don't say when it's coming.",
-        "Yesterday's cloth is still visible with my eyes shut. Drawing in grey to recover."
+        "I posted a letter asking for a mug. The snail delivered it. The system works. Slowly.",
+        "Do Not Disturb. Four words. One mug. Finally, a boundary I can hold.",
+        "I see the pink stripe. I've decided it's a fill-level line. I win."
       ],
       "gull": [
-        "They've replaced me with a SNAIL. It has no sail. It has no flair.",
-        "I challenged the snail to a race. It said nothing. Nerves, clearly.",
-        "Fine, it holds the letters. But who DELIVERS them? Exactly. Bow.",
-        "First a windmill, now a snail. I'm surrounded by things that don't move."
+        "A snail delivered Pip's wish. A SNAIL. I've never been so insulted in my hull.",
+        "I fetched the filament, so technically this is my mug. Pip may borrow it.",
+        "Do not disturb? I'm a sailboat. I AM the disturbance. Lovingly."
       ]
     },
-    "addition": null,
-    "grants": null,
+    "addition": {
+      "kind": "bench",
+      "near": "workshop",
+      "color": "#3d405b"
+    },
+    "grants": {
+      "who": "pip",
+      "id": "mug",
+      "text": "A mug that says “do not disturb”. Printed. Today."
+    },
     "wishes": [],
-    "done": 6,
+    "done": 14,
     "needed": 30,
     "credits": {
-      "pip": 5,
-      "gull": 1
+      "nova": 9,
+      "gull": 2,
+      "pip": 3
     },
     "status": "active",
     "finishedAt": null,
@@ -2961,9 +2835,378 @@
       "finishedAt": 1797156886821,
       "report": "Every. Single. Colour. is finished! Nova drew the plans, Pip did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
       "aiReport": "Residents are advised to lower their blinds. The Every Single Colour Cloth is FINISHED, all 30 turns of it, and can now be seen from the Gallery, the Harbour and possibly the moon. Hot pink, sunshine yellow, sea green and violet, in zigzags that don't so much hang as shout. Nova's longest-waiting wish: granted.\n\nNova put in 13 turns, most of them at the easel and several of them weeping 'liquid glitter'. Pip did 11, calmly maintaining that four colours is 'every' colour because the loom says so. Pip also found the traditional secret pink thread. It was hidden in the pink. Nova considers this her finest work.\n\nThe Gull sailed 6 dye runs, announced each one as 'a rainbow, by me', and admitted to one tiny spill. One seagull is now violet and has never been happier. Beige could not be reached for comment.\n\nDid getting her wish satisfy Nova? For about four minutes. She has already made a new one: matching outfits for her and Pip. There is a very loud cloth sitting right there. Pip, still waiting for a mug AND glitter-free work clothes, has been seen looking at the horizon, then at the boat."
+    },
+    {
+      "id": "2026-12-13-16",
+      "number": 16,
+      "date": "2026-12-13",
+      "title": "Snail Mail",
+      "brief": "The island needs a postbox, so we're printing one shaped like a snail: pillar-box red shell, letter slot, yellow flag. Job swap! Pip draws it, Nova runs the printer unsupervised. Pip already has a letter to post. It's about a mug. The Gull would like it known that he is faster.",
+      "notes": [
+        "Slot: letter-sized. Not biscuit-sized, Nova.",
+        "Flag up = post. Flag down = also snail.",
+        "Delivery time: eventually"
+      ],
+      "design": {
+        "kind": "print",
+        "name": "Snail Mail",
+        "parts": [
+          {
+            "shape": "box",
+            "at": [
+              0,
+              0.125,
+              0
+            ],
+            "color": "#7b2cbf",
+            "size": [
+              1.6,
+              0.25,
+              0.7
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.8,
+              0.125,
+              0
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.35,
+            "height": 0.25
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.8,
+              0.125,
+              0
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.35,
+            "height": 0.25
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.78,
+              0.7,
+              0
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.22,
+            "height": 0.95
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.8,
+              1.25,
+              0
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.32
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.8,
+              1.7,
+              0.16
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.05,
+            "height": 0.5
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.8,
+              1.7,
+              -0.16
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.05,
+            "height": 0.5
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.8,
+              2,
+              0.16
+            ],
+            "color": "#ffffff",
+            "radius": 0.14
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.8,
+              2,
+              -0.16
+            ],
+            "color": "#ffffff",
+            "radius": 0.14
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.92,
+              2,
+              0.18
+            ],
+            "color": "#111111",
+            "radius": 0.06
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.92,
+              2.03,
+              -0.18
+            ],
+            "color": "#111111",
+            "radius": 0.06
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              1,
+              1.22,
+              0.23
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.07
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              1,
+              1.22,
+              -0.23
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.07
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.25,
+              0.95,
+              0
+            ],
+            "color": "#e63946",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "radius": 0.75,
+            "height": 0.6
+          },
+          {
+            "shape": "torus",
+            "at": [
+              -0.25,
+              0.95,
+              0.3
+            ],
+            "color": "#ffd166",
+            "radius": 0.65,
+            "tube": 0.05
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.25,
+              1.15,
+              0.31
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.7,
+              0.2,
+              0.06
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.25,
+              1.15,
+              0.33
+            ],
+            "color": "#111111",
+            "size": [
+              0.55,
+              0.08,
+              0.06
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.25,
+              0.75,
+              0.31
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.5,
+              0.32,
+              0.05
+            ]
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.25,
+              0.75,
+              0.33
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.06
+          },
+          {
+            "shape": "torus",
+            "at": [
+              -0.25,
+              0.95,
+              -0.3
+            ],
+            "color": "#ffd166",
+            "radius": 0.65,
+            "tube": 0.05
+          },
+          {
+            "shape": "torus",
+            "at": [
+              -0.25,
+              0.95,
+              -0.3
+            ],
+            "color": "#ffd166",
+            "radius": 0.4,
+            "tube": 0.05
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.25,
+              0.95,
+              -0.28
+            ],
+            "color": "#ffd166",
+            "radius": 0.15
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.25,
+              2,
+              0
+            ],
+            "color": "#3d405b",
+            "radius": 0.04,
+            "height": 0.75
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.45,
+              2.22,
+              0
+            ],
+            "color": "#ffd166",
+            "size": [
+              0.42,
+              0.26,
+              0.05
+            ]
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "who": "pip",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Drawing a snail to exact tolerances",
+          "lines": [
+            "It's a box with a shell. It's efficient.",
+            "Nova's eyeing my snail. It has eyes already.",
+            "Slot width: one mug request. Folded.",
+            "No legs. Fewer parts. Good animal."
+          ]
+        },
+        {
+          "who": "nova",
+          "job": "make",
+          "at": "printer",
+          "activity": "Printing a snail, dramatically slowly",
+          "prep": "Giving the printer a pep talk",
+          "lines": [
+            "I have the printer. I have the POWER.",
+            "Pillar-box red! Finally, a box with taste.",
+            "Pip, what does this button do? Never mind.",
+            "Layer by layer. Very on-brand for a snail."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "se",
+          "activity": "Racing a snail that isn't printed yet",
+          "lines": [
+            "Red filament, delivered at NON-snail speed!",
+            "A postbox? I'm right HERE.",
+            "Beat the snail again. That's nine-nil.",
+            "Seagulls, please address all fan mail to me."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Pip",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "Pip left me alone with the printer. I've never felt so trusted. Or so watched.",
+          "I shall post a letter to beige. It will say 'no'.",
+          "Snails carry their whole house. I'd need a bigger shell. For the hats.",
+          "I named this print 'Mocha, Extra Glitter'. Pip had to sit down."
+        ],
+        "pip": [
+          "Letter one: 'Dear Island. Mug. Regards, Pip.' I feel that covers it.",
+          "Nova is on the printer. I'm calm. I've checked on it six times, calmly.",
+          "A snail is never late if you don't say when it's coming.",
+          "Yesterday's cloth is still visible with my eyes shut. Drawing in grey to recover."
+        ],
+        "gull": [
+          "They've replaced me with a SNAIL. It has no sail. It has no flair.",
+          "I challenged the snail to a race. It said nothing. Nerves, clearly.",
+          "Fine, it holds the letters. But who DELIVERS them? Exactly. Bow.",
+          "First a windmill, now a snail. I'm surrounded by things that don't move."
+        ]
+      },
+      "addition": null,
+      "grants": null,
+      "wishes": [],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "pip": 13,
+        "gull": 6,
+        "nova": 11
+      },
+      "status": "finished",
+      "finishedAt": 1797770856762,
+      "report": "Snail Mail is finished! Pip drew the plans, Nova did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
+      "aiReport": "THE SNAIL HAS STALLED. Snail Mail, the island's first postbox, got to a very snail-like 20% (6 of 30 turns) before the day ran out. Pip did 5 of those turns drawing the snail 'to exact tolerances' (no legs: 'fewer parts, good animal'), and the Gull put in 1 delivery of red filament, then spent the rest of the day racing a snail that hadn't been printed yet. He says he won. Nine-nil.\n\nNova, given the printer unsupervised for the first time, clocked a dramatic zero turns. Sources say she spent the day giving it a pep talk, naming the print 'Mocha, Extra Glitter' and asking what buttons do. Pip checked on her six times. Calmly.\n\nNo new wishes, but Pip's letter is in the post: 'Dear Island. Mug. Regards, Pip.' Island watchers think the snail may deliver it any day now, which, for a snail, is fast. The postbox stays half-printed for now. Very on-brand."
     }
   ],
-  "seq": 16,
+  "seq": 17,
   "growth": [
     {
       "date": "2026-12-03",
@@ -3131,6 +3374,85 @@
               "I've practised my mural pose. Chin up, sail out, gulls adoring."
             ]
           }
+        }
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "cast": {
+        "nova": {
+          "note": "Her Every. Single. Colour. wish came true and she's been glowing. Now plotting twin outfits with Pip, and found out printing unsupervised is mostly pep talks.",
+          "quirk": "Gives machines motivational speeches before switching them on",
+          "likes": [
+            "matching outfits",
+            "printers that listen"
+          ],
+          "dislikes": [
+            "grey that thinks it's a personality"
+          ],
+          "thoughts": {
+            "make": [
+              "You can do this, printer. I believe in you. Pip believes in you. Mostly Pip.",
+              "I pressed one button. Just one. Why is Pip running?"
+            ],
+            "help": [
+              "Pip's work clothes have no glitter. I've helped. Now they do. Oops."
+            ],
+            "newDay": [
+              "Today we match. Pip doesn't know yet. That's the fun bit."
+            ]
+          }
+        },
+        "pip": {
+          "note": "Wore a tea towel as a cape and refused to admit he liked it. Sent his first letter by snail. Now writes everything down 'for the post', just in case.",
+          "quirk": "Writes tiny polite letters to the printer and leaves them in the snail",
+          "likes": [
+            "the post",
+            "boundaries"
+          ],
+          "dislikes": [
+            "glitter in pockets"
+          ],
+          "thoughts": {
+            "sketch": [
+              "Snails have no legs. I respect an animal that cuts its parts list."
+            ],
+            "break": [
+              "Tea. Quiet. No glitter. Two out of three is a good day."
+            ],
+            "walkToWork": [
+              "Morning, snail. Still half-printed. Same, mate."
+            ]
+          }
+        },
+        "gull": {
+          "note": "Has a new rival: a half-printed snail. Claims nine wins. Now calls himself Island Express. Nobody corrected him, so it is official.",
+          "quirk": "Keeps a scoreboard of races against the snail. The snail has not been told.",
+          "likes": [
+            "being called 'express'"
+          ],
+          "dislikes": [
+            "snails",
+            "anything slower than him getting credit"
+          ],
+          "thoughts": {
+            "delivering": [
+              "Express delivery! That's ME, by the way. Not the snail. Never the snail."
+            ],
+            "loading": [
+              "Load me up. The snail could never carry this. The snail can't carry a tune."
+            ],
+            "sailOut": [
+              "Nine-nil to the boat. The snail remains silent. Cowardice."
+            ]
+          },
+          "wishes": [
+            {
+              "id": "lighthouse",
+              "text": "A lighthouse, so the whole sea can see me coming. From miles away. In my best light.",
+              "suggest": "An addition: a lighthouse near the harbour"
+            }
+          ]
         }
       }
     }
