@@ -1,0 +1,74 @@
+{
+  "theme": "fabric",
+  "title": "Shortest Day Checks",
+  "brief": "It's the shortest day of the year, so the loom races the sunset: a cosy midnight-blue check with gold for the lamps and one pink line Nova swears is 'starlight'. Pip sketches (neatly), Nova weaves (loudly). Enough cloth for two of something...",
+  "notes": [
+    "Blue for the long night, gold for the lamps",
+    "Squares. Equal squares. I measured. - Pip",
+    "Make enough for TWO. No reason. - N"
+  ],
+  "design": {
+    "kind": "fabric",
+    "name": "Shortest Day Checks",
+    "pattern": "checks",
+    "colors": ["#1d3557", "#ffd166", "#ff4f8b"],
+    "scale": 4
+  },
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching very square squares",
+      "lines": [
+        "Square. Square. Square. Art.",
+        "I've used a ruler. Nova called it 'brave'.",
+        "The pink line is not on my sketch. Noted.",
+        "Daylight left: not much. Tea left: less."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "loom",
+      "activity": "Weaving before the sun clocks off",
+      "prep": "Giving the loom a pep talk about deadlines",
+      "lines": [
+        "Loom, darling, we have until FOUR O'CLOCK.",
+        "Midnight blue! It's beige's evil opposite!",
+        "The pink is starlight. Starlight is allowed.",
+        "Double the cloth. For... reasons. Shh."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "w",
+      "activity": "Racing the sunset for gold yarn",
+      "lines": [
+        "Gold yarn, delivered before dark. Applause!",
+        "The sun is setting. I am NOT. Still sailing.",
+        "Snail, you'd still be at the dock. Tragic.",
+        "Island Express, signing off with a bow."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "Shortest day means the longest night means the most STARS. Pink stars. Woven ones.",
+      "Pip drew perfect squares. I'm so proud and also slightly terrified.",
+      "This much cloth is exactly enough for two matching outfits. A coincidence. A pure one."
+    ],
+    "pip": [
+      "Shortest day of the year. Excellent. Less time for things to go wrong.",
+      "I sketched checks because checks have rules. Nova is weaving them, so they won't.",
+      "She keeps measuring me 'for no reason'. I am choosing not to ask."
+    ],
+    "gull": [
+      "The sun leaves early today. I don't. That's the difference between us.",
+      "I fetched the gold. Every lamp-coloured square is, legally, mine.",
+      "Fewer daylight hours, same number of bows. I'll just bow faster."
+    ]
+  },
+  "plannedBy": "Claude"
+}
