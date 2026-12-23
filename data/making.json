@@ -1,22 +1,22 @@
 {
   "day": {
-    "id": "2026-12-22-19",
-    "number": 19,
-    "date": "2026-12-22",
-    "title": "Twin Set, Part One",
-    "brief": "Remember all that spare Shortest Day Checks cloth? Nova is finally confessing: it's for MATCHING OUTFITS. Today, part one: a lamp-gold beanie and a midnight check scarf for Nova. Pip sews it, sees there's exactly enough cloth left for one more, and begins to worry.",
+    "id": "2026-12-23-20",
+    "number": 20,
+    "date": "2026-12-23",
+    "title": "Twin Set, Part Two: The Pip Half",
+    "brief": "Nova's matching-outfits wish comes true! Pip gets a scarf from the same Shortest Day Checks as hers, plus a midnight-blue beanie. He insisted on sketching it himself, for damage limitation. Nova is sewing. The Gull is telling everyone.",
     "notes": [
-      "Scarf: midnight checks. Beanie: lamp gold",
-      "Outfit 1 of 2. ONE OF TWO, PIP. - N",
-      "I only agreed to sew it. - Pip"
+      "Same scarf. Quieter hat. Non-negotiable. - Pip",
+      "Outfit 2 of 2!!! TWINS!!! - N",
+      "Pom-poms: 0. I have checked twice. - Pip"
     ],
     "design": {
       "kind": "outfit",
-      "name": "Twin Set, Part One",
-      "wearer": "nova",
+      "name": "Twin Set, Part Two",
+      "wearer": "pip",
       "hat": {
         "style": "beanie",
-        "color": "#ffd166"
+        "color": "#1d3557"
       },
       "neck": {
         "style": "scarf",
@@ -35,40 +35,40 @@
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching one outfit. Twice. Suspiciously.",
+        "activity": "Sketching his own fate, to scale",
         "lines": [
-          "Why are there two people in it? Artistic echo.",
-          "Gold beanie! Like wearing a tiny sunrise!",
-          "The second one has a mug. Pure coincidence.",
-          "Beige was considered. Beige was escorted out."
+          "If I must be a twin, I'll be the accurate one.",
+          "Hat: blue. Mood: also blue. It's a set.",
+          "Someone has drawn a heart on my measurements.",
+          "I've allowed one scarf. This is me going wild."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
         "at": "mannequin",
-        "activity": "Sewing half of a trap",
-        "prep": "Counting pins. Then counting the cloth.",
+        "activity": "Sewing the other half of the twins",
+        "prep": "Giving the mannequin a pep talk",
         "lines": [
-          "One scarf. Enough cloth left for one more. Hm.",
-          "The pattern says 'left twin'. Who's the right?",
-          "Straight seams. No glitter. Small mercies.",
-          "I've been measured four times. I'm not the client."
+          "Eleven days I've wished for this. ELEVEN.",
+          "He asked for beige. I had to sit down.",
+          "Hold still, mannequin! You're being Pip!",
+          "Pink thread? What pink thread? Look, a gull!"
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "ne",
-        "activity": "Fetching gold wool, with fanfare",
+        "at": "sw",
+        "activity": "Fetching blue wool, and spreading gossip",
         "lines": [
-          "Gold wool! For a gold medallist! Oh. For Nova.",
-          "Twins? I'd be triplets. I have the figure for it.",
-          "Snail, this is what 'express' looks like.",
-          "One hat delivered. One bow. Fine, three bows."
+          "Blue wool! Dry as Pip's sense of humour!",
+          "I knew about the twins first. Put that in writing.",
+          "Two hats, two deliveries, one legend. Me.",
+          "The snail's still on yesterday's wool. Bless."
         ]
       }
     ],
@@ -76,34 +76,38 @@
       "id": "2026-12-21-18",
       "title": "Shortest Day Checks"
     },
-    "sketcher": "Nova",
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "Step one: my outfit. Step two: Pip's outfit. Step three: Pip pretends to hate it.",
-        "Twins don't have to look alike. That's what the matching scarves are for.",
-        "Pip's seams are so straight they're practically a personality."
+        "Pip said 'fine'. In Pip, that's a standing ovation with fireworks.",
+        "My wish is coming true and it has a matching scarf. I may need to lie down. Fabulously.",
+        "He'll hate it. He'll love it. He'll wear it till it's mostly holes."
       ],
       "pip": [
-        "She said the spare cloth was 'for emergencies'. I believe I am the emergency.",
-        "It's a good scarf. Warm. Sensible. I'm saying that about hers. Only hers.",
-        "Found the secret pink thread. Four seconds. A personal best."
+        "It's warm, it's well made, and it matches hers. Two out of three is acceptable.",
+        "For the record, I'm not smiling. The scarf is pushing my face up.",
+        "I wished for an apron. I'm getting a twin. The post must have been misread."
       ],
       "gull": [
-        "Nobody has measured ME for a scarf. My mast is right here. Being elegant.",
-        "Without my wool that beanie is just an idea. You're welcome, Nova's head.",
-        "Pip hasn't worked out the twin plan. I have. I told the seagulls. All of them."
+        "Matching outfits for two. TWO. I have counted the crew and I get three.",
+        "Every great fashion moment needs a boat. Historians will back me up on this.",
+        "I'd look superb in checks. I'd look superb in a sack. It's a burden, really."
       ]
     },
     "addition": null,
-    "grants": null,
+    "grants": {
+      "who": "nova",
+      "id": "twin-outfits",
+      "text": "Matching outfits for me and Pip. He’ll hate it. He’ll love it."
+    },
     "wishes": [],
-    "done": 19,
+    "done": 13,
     "needed": 30,
     "credits": {
-      "nova": 11,
-      "gull": 3,
-      "pip": 5
+      "pip": 9,
+      "gull": 2,
+      "nova": 2
     },
     "status": "active",
     "finishedAt": null,
@@ -3418,9 +3422,127 @@
       "finishedAt": 1797949306563,
       "report": "Shortest Day Checks is finished! Pip drew the plans, Nova did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
       "aiReport": "The shortest day of the year met the island's most ambitious tablecloth-sized secret. At our last count Shortest Day Checks stood at 3 of 30 turns, and all 3 belonged to Pip, who spent the daylight drawing squares with a ruler. Nova called this 'brave'. Pip called it 'squares'. The sun, unimpressed, went home early.\n\nNova had yet to log a turn at the loom by then, though witnesses report a stirring pep talk about deadlines. She was also seen measuring Pip's shoulders 'for no reason'. Pip chose not to ask, and wrote it down.\n\nThe Gull's official delivery tally at the same count: nil. His unofficial tally: 'the sunset, beaten, by a clear length'. The snail did not enter the race and is still thought to have come second.\n\nNo wish was granted, but one is looking very smug. That is a lot of midnight-blue cloth for one person, the pink 'starlight' line wasn't on Pip's sketch, and Nova has been wishing for matching outfits since the 12th. Pip, if you're reading this: check the mannequin. Then check behind it."
+    },
+    {
+      "id": "2026-12-22-19",
+      "number": 19,
+      "date": "2026-12-22",
+      "title": "Twin Set, Part One",
+      "brief": "Remember all that spare Shortest Day Checks cloth? Nova is finally confessing: it's for MATCHING OUTFITS. Today, part one: a lamp-gold beanie and a midnight check scarf for Nova. Pip sews it, sees there's exactly enough cloth left for one more, and begins to worry.",
+      "notes": [
+        "Scarf: midnight checks. Beanie: lamp gold",
+        "Outfit 1 of 2. ONE OF TWO, PIP. - N",
+        "I only agreed to sew it. - Pip"
+      ],
+      "design": {
+        "kind": "outfit",
+        "name": "Twin Set, Part One",
+        "wearer": "nova",
+        "hat": {
+          "style": "beanie",
+          "color": "#ffd166"
+        },
+        "neck": {
+          "style": "scarf",
+          "fabric": {
+            "kind": "fabric",
+            "name": "Shortest Day Checks",
+            "pattern": "checks",
+            "colors": [
+              "#1d3557",
+              "#ffd166",
+              "#ff4f8b"
+            ],
+            "scale": 4
+          }
+        }
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching one outfit. Twice. Suspiciously.",
+          "lines": [
+            "Why are there two people in it? Artistic echo.",
+            "Gold beanie! Like wearing a tiny sunrise!",
+            "The second one has a mug. Pure coincidence.",
+            "Beige was considered. Beige was escorted out."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "mannequin",
+          "activity": "Sewing half of a trap",
+          "prep": "Counting pins. Then counting the cloth.",
+          "lines": [
+            "One scarf. Enough cloth left for one more. Hm.",
+            "The pattern says 'left twin'. Who's the right?",
+            "Straight seams. No glitter. Small mercies.",
+            "I've been measured four times. I'm not the client."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "ne",
+          "activity": "Fetching gold wool, with fanfare",
+          "lines": [
+            "Gold wool! For a gold medallist! Oh. For Nova.",
+            "Twins? I'd be triplets. I have the figure for it.",
+            "Snail, this is what 'express' looks like.",
+            "One hat delivered. One bow. Fine, three bows."
+          ]
+        }
+      ],
+      "basedOn": {
+        "id": "2026-12-21-18",
+        "title": "Shortest Day Checks"
+      },
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "Step one: my outfit. Step two: Pip's outfit. Step three: Pip pretends to hate it.",
+          "Twins don't have to look alike. That's what the matching scarves are for.",
+          "Pip's seams are so straight they're practically a personality."
+        ],
+        "pip": [
+          "She said the spare cloth was 'for emergencies'. I believe I am the emergency.",
+          "It's a good scarf. Warm. Sensible. I'm saying that about hers. Only hers.",
+          "Found the secret pink thread. Four seconds. A personal best."
+        ],
+        "gull": [
+          "Nobody has measured ME for a scarf. My mast is right here. Being elegant.",
+          "Without my wool that beanie is just an idea. You're welcome, Nova's head.",
+          "Pip hasn't worked out the twin plan. I have. I told the seagulls. All of them."
+        ]
+      },
+      "addition": null,
+      "grants": null,
+      "wishes": [
+        {
+          "who": "pip",
+          "id": "quiet-bench",
+          "text": "A bench by the Library where nobody talks to me. For thinking.",
+          "suggest": "addition: bench near library"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798029414638,
+      "report": "Twin Set, Part One is finished! Nova drew the plans, Pip did the sewing. The ships made 6 deliveries. Nova is wearing it around the island.",
+      "aiReport": "It's official: the spare cloth was never 'for emergencies'. Nova has confessed to a two-part matching-outfit plot, and Twin Set, Part One is her half: a lamp-gold beanie and a scarf in Shortest Day Checks. At our last count it stood at 19 of 30 turns: more than half a twin, last stitches to go.\n\nNova led with 11 turns, many spent insisting that the second person in her sketch was an 'artistic echo'. The echo was holding a mug. Beige was escorted off the premises.\n\nPip put in 5 turns of extremely straight sewing, found the secret pink thread in four seconds and called it a personal best. He then measured the leftover cloth, found exactly one more scarf in it, and went very quiet. The kettle went on.\n\nThe Gull logged 3 turns and claimed the entire hat. 'Without my wool it's just an idea,' he told a crowd of seagulls, before bowing three times and asking who was measuring HIM.\n\nNo wish was granted, but Nova's matching-outfits wish is now one Pip away from coming true. Pip has been seen near the easel with a sharp pencil and a firm look. If he must be a twin, we hear, he'll be drawing it himself."
     }
   ],
-  "seq": 19,
+  "seq": 20,
   "growth": [
     {
       "date": "2026-12-03",

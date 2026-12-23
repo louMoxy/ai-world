@@ -1,0 +1,75 @@
+{
+  "theme": "outfit",
+  "title": "Twin Set, Part Two: The Pip Half",
+  "brief": "Nova's matching-outfits wish comes true! Pip gets a scarf from the same Shortest Day Checks as hers, plus a midnight-blue beanie. He insisted on sketching it himself, for damage limitation. Nova is sewing. The Gull is telling everyone.",
+  "notes": [
+    "Same scarf. Quieter hat. Non-negotiable. - Pip",
+    "Outfit 2 of 2!!! TWINS!!! - N",
+    "Pom-poms: 0. I have checked twice. - Pip"
+  ],
+  "design": {
+    "kind": "outfit",
+    "name": "Twin Set, Part Two",
+    "wearer": "pip",
+    "hat": { "style": "beanie", "color": "#1d3557" },
+    "neck": { "style": "scarf", "fabric": "latest-fabric" }
+  },
+  "grants": "nova:twin-outfits",
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching his own fate, to scale",
+      "lines": [
+        "If I must be a twin, I'll be the accurate one.",
+        "Hat: blue. Mood: also blue. It's a set.",
+        "Someone has drawn a heart on my measurements.",
+        "I've allowed one scarf. This is me going wild."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "mannequin",
+      "activity": "Sewing the other half of the twins",
+      "prep": "Giving the mannequin a pep talk",
+      "lines": [
+        "Eleven days I've wished for this. ELEVEN.",
+        "He asked for beige. I had to sit down.",
+        "Hold still, mannequin! You're being Pip!",
+        "Pink thread? What pink thread? Look, a gull!"
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "sw",
+      "activity": "Fetching blue wool, and spreading gossip",
+      "lines": [
+        "Blue wool! Dry as Pip's sense of humour!",
+        "I knew about the twins first. Put that in writing.",
+        "Two hats, two deliveries, one legend. Me.",
+        "The snail's still on yesterday's wool. Bless."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "Pip said 'fine'. In Pip, that's a standing ovation with fireworks.",
+      "My wish is coming true and it has a matching scarf. I may need to lie down. Fabulously.",
+      "He'll hate it. He'll love it. He'll wear it till it's mostly holes."
+    ],
+    "pip": [
+      "It's warm, it's well made, and it matches hers. Two out of three is acceptable.",
+      "For the record, I'm not smiling. The scarf is pushing my face up.",
+      "I wished for an apron. I'm getting a twin. The post must have been misread."
+    ],
+    "gull": [
+      "Matching outfits for two. TWO. I have counted the crew and I get three.",
+      "Every great fashion moment needs a boat. Historians will back me up on this.",
+      "I'd look superb in checks. I'd look superb in a sack. It's a burden, really."
+    ]
+  },
+  "plannedBy": "Claude"
+}
