@@ -1,0 +1,51 @@
+{
+ "theme": "print",
+ "title": "O Christmas Gull",
+ "brief": "It's Christmas Eve, and the island needs a tree! Pip prints a tabletop one with baubles, a wrapped present and, instead of a star, a tiny Gull on top. The Gull suggested it. Repeatedly. Nova has approved every bauble. She has not checked the back.",
+ "notes": ["The pot has eyes. It wants to see its presents. - N", "13 bright baubles. 1 at the back. Say nothing. - Pip", "BIGGER BOAT ON TOP - a well-wisher (G)"],
+ "design": {
+  "kind": "print",
+  "name": "O Christmas Gull",
+  "parts": [
+   {"shape":"cylinder","radius":0.35,"height":0.4,"at":[0,0.2,0],"color":"#e63946"},
+   {"shape":"cylinder","radius":0.12,"height":0.3,"at":[0,0.5,0],"color":"#7f5539"},
+   {"shape":"cone","radius":0.95,"height":0.9,"at":[0,1.05,0],"color":"#1b7f5c"},
+   {"shape":"cone","radius":0.75,"height":0.8,"at":[0,1.5,0],"color":"#22996e"},
+   {"shape":"cone","radius":0.52,"height":0.7,"at":[0,1.95,0],"color":"#2bb381"},
+   {"shape":"sphere","radius":0.09,"at":[0,0.75,0.8],"color":"#ff4f8b"},
+   {"shape":"sphere","radius":0.09,"at":[0.69,0.75,0.4],"color":"#ffd166"},
+   {"shape":"sphere","radius":0.09,"at":[-0.69,0.75,0.4],"color":"#4cc9f0"},
+   {"shape":"sphere","radius":0.09,"at":[0.69,0.75,-0.4],"color":"#7b2cbf"},
+   {"shape":"sphere","radius":0.09,"at":[-0.69,0.75,-0.4],"color":"#ff4f8b"},
+   {"shape":"sphere","radius":0.09,"at":[0,0.75,-0.8],"color":"#d9c7a3"},
+   {"shape":"sphere","radius":0.09,"at":[0.31,1.25,0.53],"color":"#4cc9f0"},
+   {"shape":"sphere","radius":0.09,"at":[-0.31,1.25,0.53],"color":"#ffd166"},
+   {"shape":"sphere","radius":0.09,"at":[0.61,1.25,0],"color":"#ff4f8b"},
+   {"shape":"sphere","radius":0.09,"at":[-0.61,1.25,0],"color":"#7b2cbf"},
+   {"shape":"sphere","radius":0.09,"at":[0,1.25,-0.61],"color":"#ffd166"},
+   {"shape":"sphere","radius":0.08,"at":[0,1.75,0.41],"color":"#ff4f8b"},
+   {"shape":"sphere","radius":0.08,"at":[0.36,1.75,-0.2],"color":"#ffd166"},
+   {"shape":"sphere","radius":0.08,"at":[-0.36,1.75,-0.2],"color":"#4cc9f0"},
+   {"shape":"box","size":[0.44,0.14,0.18],"at":[0,2.34,0],"color":"#e63946"},
+   {"shape":"cylinder","radius":0.025,"height":0.5,"at":[0,2.62,0],"color":"#7f5539"},
+   {"shape":"box","size":[0.22,0.32,0.04],"at":[0.12,2.66,0],"color":"#f1faee"},
+   {"shape":"sphere","radius":0.08,"at":[-0.12,0.26,0.33],"color":"#ffffff"},
+   {"shape":"sphere","radius":0.08,"at":[0.12,0.26,0.33],"color":"#ffffff"},
+   {"shape":"sphere","radius":0.04,"at":[-0.12,0.26,0.4],"color":"#1d1d1d"},
+   {"shape":"sphere","radius":0.04,"at":[0.12,0.26,0.4],"color":"#1d1d1d"},
+   {"shape":"box","size":[0.4,0.4,0.4],"at":[0.5,0.2,0.3],"color":"#4cc9f0"},
+   {"shape":"box","size":[0.42,0.42,0.08],"at":[0.5,0.21,0.3],"color":"#ffd166"}
+  ]
+ },
+ "tasks": [
+  {"who":"nova","job":"sketch","at":"easel","activity":"Decorating a tree that doesn't exist yet","lines":["More baubles. No, more. I'll say when. I won't say when.","Green is just a background for baubles, darling.","The pot has eyes now. Merry Christmas, pot.","It's giving forest. It's giving disco. It's giving."]},
+  {"who":"pip","job":"make","at":"printer","activity":"Printing a tree, one needle-free layer at a time","prep":"Wishing the printer a merry Christmas","lines":["No needles to sweep up. Finally, a sensible tree.","Fourteen baubles. Thirteen approved. Moving on.","The printer got a card. It's not crying, it's oozing.","Don't look round the back. No reason."]},
+  {"who":"gull","job":"fetch","at":"n","activity":"Fetching green filament from the far north","lines":["One boat. One night. Take notes, Santa.","Reindeer? In this wind? Amateurs.","Green filament, delivered by the tree topper himself!","Stars are fine. But can a star do deliveries?"]}
+ ],
+ "thoughts": {
+  "nova": ["A tree is just a hat for a pot. And I am VERY good at hats.", "I sense beige. Somewhere. Close. It's Christmas, so I'm choosing peace. For now.", "Pip hummed a carol. One note, but he committed to it."],
+  "pip": ["One beige bauble, round the back. It's my gift to me.", "I asked for an apron, a tool rack and a quiet bench. The present is suspiciously small.", "Boat on top adds 60 centimetres. The ego isn't to scale. It wouldn't fit the printer."],
+  "gull": ["Top of the tree. Not to brag, but I have told every seagull twice.", "Santa does one night a year. I did two deliveries yesterday and nobody left me a pie.", "The snail has asked for Christmas off. Granted. I'm generous in victory."]
+ },
+ "plannedBy": "Claude"
+}

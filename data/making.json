@@ -1,113 +1,391 @@
 {
   "day": {
-    "id": "2026-12-23-20",
-    "number": 20,
-    "date": "2026-12-23",
-    "title": "Twin Set, Part Two: The Pip Half",
-    "brief": "Nova's matching-outfits wish comes true! Pip gets a scarf from the same Shortest Day Checks as hers, plus a midnight-blue beanie. He insisted on sketching it himself, for damage limitation. Nova is sewing. The Gull is telling everyone.",
+    "id": "2026-12-24-21",
+    "number": 21,
+    "date": "2026-12-24",
+    "title": "O Christmas Gull",
+    "brief": "It's Christmas Eve, and the island needs a tree! Pip prints a tabletop one with baubles, a wrapped present and, instead of a star, a tiny Gull on top. The Gull suggested it. Repeatedly. Nova has approved every bauble. She has not checked the back.",
     "notes": [
-      "Same scarf. Quieter hat. Non-negotiable. - Pip",
-      "Outfit 2 of 2!!! TWINS!!! - N",
-      "Pom-poms: 0. I have checked twice. - Pip"
+      "The pot has eyes. It wants to see its presents. - N",
+      "13 bright baubles. 1 at the back. Say nothing. - Pip",
+      "BIGGER BOAT ON TOP - a well-wisher (G)"
     ],
     "design": {
-      "kind": "outfit",
-      "name": "Twin Set, Part Two",
-      "wearer": "pip",
-      "hat": {
-        "style": "beanie",
-        "color": "#1d3557"
-      },
-      "neck": {
-        "style": "scarf",
-        "fabric": {
-          "kind": "fabric",
-          "name": "Shortest Day Checks",
-          "pattern": "checks",
-          "colors": [
-            "#1d3557",
-            "#ffd166",
-            "#ff4f8b"
+      "kind": "print",
+      "name": "O Christmas Gull",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            0.2,
+            0
           ],
-          "scale": 4
+          "color": "#e63946",
+          "radius": 0.35,
+          "height": 0.4
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            0.5,
+            0
+          ],
+          "color": "#7f5539",
+          "radius": 0.12,
+          "height": 0.3
+        },
+        {
+          "shape": "cone",
+          "at": [
+            0,
+            1.05,
+            0
+          ],
+          "color": "#1b7f5c",
+          "radius": 0.95,
+          "height": 0.9
+        },
+        {
+          "shape": "cone",
+          "at": [
+            0,
+            1.5,
+            0
+          ],
+          "color": "#22996e",
+          "radius": 0.75,
+          "height": 0.8
+        },
+        {
+          "shape": "cone",
+          "at": [
+            0,
+            1.95,
+            0
+          ],
+          "color": "#2bb381",
+          "radius": 0.52,
+          "height": 0.7
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            0.75,
+            0.8
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.69,
+            0.75,
+            0.4
+          ],
+          "color": "#ffd166",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.69,
+            0.75,
+            0.4
+          ],
+          "color": "#4cc9f0",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.69,
+            0.75,
+            -0.4
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.69,
+            0.75,
+            -0.4
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            0.75,
+            -0.8
+          ],
+          "color": "#d9c7a3",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.31,
+            1.25,
+            0.53
+          ],
+          "color": "#4cc9f0",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.31,
+            1.25,
+            0.53
+          ],
+          "color": "#ffd166",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.61,
+            1.25,
+            0
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.61,
+            1.25,
+            0
+          ],
+          "color": "#7b2cbf",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            1.25,
+            -0.61
+          ],
+          "color": "#ffd166",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            1.75,
+            0.41
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.08
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.36,
+            1.75,
+            -0.2
+          ],
+          "color": "#ffd166",
+          "radius": 0.08
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.36,
+            1.75,
+            -0.2
+          ],
+          "color": "#4cc9f0",
+          "radius": 0.08
+        },
+        {
+          "shape": "box",
+          "at": [
+            0,
+            2.34,
+            0
+          ],
+          "color": "#e63946",
+          "size": [
+            0.44,
+            0.14,
+            0.18
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            2.62,
+            0
+          ],
+          "color": "#7f5539",
+          "radius": 0.025,
+          "height": 0.5
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.12,
+            2.66,
+            0
+          ],
+          "color": "#f1faee",
+          "size": [
+            0.22,
+            0.32,
+            0.04
+          ]
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.12,
+            0.26,
+            0.33
+          ],
+          "color": "#ffffff",
+          "radius": 0.08
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.12,
+            0.26,
+            0.33
+          ],
+          "color": "#ffffff",
+          "radius": 0.08
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.12,
+            0.26,
+            0.4
+          ],
+          "color": "#1d1d1d",
+          "radius": 0.04
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.12,
+            0.26,
+            0.4
+          ],
+          "color": "#1d1d1d",
+          "radius": 0.04
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.5,
+            0.2,
+            0.3
+          ],
+          "color": "#4cc9f0",
+          "size": [
+            0.4,
+            0.4,
+            0.4
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.5,
+            0.21,
+            0.3
+          ],
+          "color": "#ffd166",
+          "size": [
+            0.42,
+            0.42,
+            0.08
+          ]
         }
-      }
+      ]
     },
     "tasks": [
       {
-        "who": "pip",
+        "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching his own fate, to scale",
+        "activity": "Decorating a tree that doesn't exist yet",
         "lines": [
-          "If I must be a twin, I'll be the accurate one.",
-          "Hat: blue. Mood: also blue. It's a set.",
-          "Someone has drawn a heart on my measurements.",
-          "I've allowed one scarf. This is me going wild."
+          "More baubles. No, more. I'll say when. I won't say when.",
+          "Green is just a background for baubles, darling.",
+          "The pot has eyes now. Merry Christmas, pot.",
+          "It's giving forest. It's giving disco. It's giving."
         ]
       },
       {
-        "who": "nova",
+        "who": "pip",
         "job": "make",
-        "at": "mannequin",
-        "activity": "Sewing the other half of the twins",
-        "prep": "Giving the mannequin a pep talk",
+        "at": "printer",
+        "activity": "Printing a tree, one needle-free layer at a time",
+        "prep": "Wishing the printer a merry Christmas",
         "lines": [
-          "Eleven days I've wished for this. ELEVEN.",
-          "He asked for beige. I had to sit down.",
-          "Hold still, mannequin! You're being Pip!",
-          "Pink thread? What pink thread? Look, a gull!"
+          "No needles to sweep up. Finally, a sensible tree.",
+          "Fourteen baubles. Thirteen approved. Moving on.",
+          "The printer got a card. It's not crying, it's oozing.",
+          "Don't look round the back. No reason."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "sw",
-        "activity": "Fetching blue wool, and spreading gossip",
+        "at": "n",
+        "activity": "Fetching green filament from the far north",
         "lines": [
-          "Blue wool! Dry as Pip's sense of humour!",
-          "I knew about the twins first. Put that in writing.",
-          "Two hats, two deliveries, one legend. Me.",
-          "The snail's still on yesterday's wool. Bless."
+          "One boat. One night. Take notes, Santa.",
+          "Reindeer? In this wind? Amateurs.",
+          "Green filament, delivered by the tree topper himself!",
+          "Stars are fine. But can a star do deliveries?"
         ]
       }
     ],
-    "basedOn": {
-      "id": "2026-12-21-18",
-      "title": "Shortest Day Checks"
-    },
-    "sketcher": "Pip",
+    "basedOn": null,
+    "sketcher": "Nova",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "Pip said 'fine'. In Pip, that's a standing ovation with fireworks.",
-        "My wish is coming true and it has a matching scarf. I may need to lie down. Fabulously.",
-        "He'll hate it. He'll love it. He'll wear it till it's mostly holes."
+        "A tree is just a hat for a pot. And I am VERY good at hats.",
+        "I sense beige. Somewhere. Close. It's Christmas, so I'm choosing peace. For now.",
+        "Pip hummed a carol. One note, but he committed to it."
       ],
       "pip": [
-        "It's warm, it's well made, and it matches hers. Two out of three is acceptable.",
-        "For the record, I'm not smiling. The scarf is pushing my face up.",
-        "I wished for an apron. I'm getting a twin. The post must have been misread."
+        "One beige bauble, round the back. It's my gift to me.",
+        "I asked for an apron, a tool rack and a quiet bench. The present is suspiciously small.",
+        "Boat on top adds 60 centimetres. The ego isn't to scale. It wouldn't fit the printer."
       ],
       "gull": [
-        "Matching outfits for two. TWO. I have counted the crew and I get three.",
-        "Every great fashion moment needs a boat. Historians will back me up on this.",
-        "I'd look superb in checks. I'd look superb in a sack. It's a burden, really."
+        "Top of the tree. Not to brag, but I have told every seagull twice.",
+        "Santa does one night a year. I did two deliveries yesterday and nobody left me a pie.",
+        "The snail has asked for Christmas off. Granted. I'm generous in victory."
       ]
     },
     "addition": null,
-    "grants": {
-      "who": "nova",
-      "id": "twin-outfits",
-      "text": "Matching outfits for me and Pip. He’ll hate it. He’ll love it."
-    },
+    "grants": null,
     "wishes": [],
-    "done": 13,
+    "done": 12,
     "needed": 30,
     "credits": {
-      "pip": 9,
+      "nova": 8,
       "gull": 2,
-      "nova": 2
+      "pip": 2
     },
     "status": "active",
     "finishedAt": null,
@@ -3540,9 +3818,131 @@
       "finishedAt": 1798029414638,
       "report": "Twin Set, Part One is finished! Nova drew the plans, Pip did the sewing. The ships made 6 deliveries. Nova is wearing it around the island.",
       "aiReport": "It's official: the spare cloth was never 'for emergencies'. Nova has confessed to a two-part matching-outfit plot, and Twin Set, Part One is her half: a lamp-gold beanie and a scarf in Shortest Day Checks. At our last count it stood at 19 of 30 turns: more than half a twin, last stitches to go.\n\nNova led with 11 turns, many spent insisting that the second person in her sketch was an 'artistic echo'. The echo was holding a mug. Beige was escorted off the premises.\n\nPip put in 5 turns of extremely straight sewing, found the secret pink thread in four seconds and called it a personal best. He then measured the leftover cloth, found exactly one more scarf in it, and went very quiet. The kettle went on.\n\nThe Gull logged 3 turns and claimed the entire hat. 'Without my wool it's just an idea,' he told a crowd of seagulls, before bowing three times and asking who was measuring HIM.\n\nNo wish was granted, but Nova's matching-outfits wish is now one Pip away from coming true. Pip has been seen near the easel with a sharp pencil and a firm look. If he must be a twin, we hear, he'll be drawing it himself."
+    },
+    {
+      "id": "2026-12-23-20",
+      "number": 20,
+      "date": "2026-12-23",
+      "title": "Twin Set, Part Two: The Pip Half",
+      "brief": "Nova's matching-outfits wish comes true! Pip gets a scarf from the same Shortest Day Checks as hers, plus a midnight-blue beanie. He insisted on sketching it himself, for damage limitation. Nova is sewing. The Gull is telling everyone.",
+      "notes": [
+        "Same scarf. Quieter hat. Non-negotiable. - Pip",
+        "Outfit 2 of 2!!! TWINS!!! - N",
+        "Pom-poms: 0. I have checked twice. - Pip"
+      ],
+      "design": {
+        "kind": "outfit",
+        "name": "Twin Set, Part Two",
+        "wearer": "pip",
+        "hat": {
+          "style": "beanie",
+          "color": "#1d3557"
+        },
+        "neck": {
+          "style": "scarf",
+          "fabric": {
+            "kind": "fabric",
+            "name": "Shortest Day Checks",
+            "pattern": "checks",
+            "colors": [
+              "#1d3557",
+              "#ffd166",
+              "#ff4f8b"
+            ],
+            "scale": 4
+          }
+        }
+      },
+      "tasks": [
+        {
+          "who": "pip",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching his own fate, to scale",
+          "lines": [
+            "If I must be a twin, I'll be the accurate one.",
+            "Hat: blue. Mood: also blue. It's a set.",
+            "Someone has drawn a heart on my measurements.",
+            "I've allowed one scarf. This is me going wild."
+          ]
+        },
+        {
+          "who": "nova",
+          "job": "make",
+          "at": "mannequin",
+          "activity": "Sewing the other half of the twins",
+          "prep": "Giving the mannequin a pep talk",
+          "lines": [
+            "Eleven days I've wished for this. ELEVEN.",
+            "He asked for beige. I had to sit down.",
+            "Hold still, mannequin! You're being Pip!",
+            "Pink thread? What pink thread? Look, a gull!"
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "sw",
+          "activity": "Fetching blue wool, and spreading gossip",
+          "lines": [
+            "Blue wool! Dry as Pip's sense of humour!",
+            "I knew about the twins first. Put that in writing.",
+            "Two hats, two deliveries, one legend. Me.",
+            "The snail's still on yesterday's wool. Bless."
+          ]
+        }
+      ],
+      "basedOn": {
+        "id": "2026-12-21-18",
+        "title": "Shortest Day Checks"
+      },
+      "sketcher": "Pip",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "Pip said 'fine'. In Pip, that's a standing ovation with fireworks.",
+          "My wish is coming true and it has a matching scarf. I may need to lie down. Fabulously.",
+          "He'll hate it. He'll love it. He'll wear it till it's mostly holes."
+        ],
+        "pip": [
+          "It's warm, it's well made, and it matches hers. Two out of three is acceptable.",
+          "For the record, I'm not smiling. The scarf is pushing my face up.",
+          "I wished for an apron. I'm getting a twin. The post must have been misread."
+        ],
+        "gull": [
+          "Matching outfits for two. TWO. I have counted the crew and I get three.",
+          "Every great fashion moment needs a boat. Historians will back me up on this.",
+          "I'd look superb in checks. I'd look superb in a sack. It's a burden, really."
+        ]
+      },
+      "addition": null,
+      "grants": {
+        "who": "nova",
+        "id": "twin-outfits",
+        "text": "Matching outfits for me and Pip. He’ll hate it. He’ll love it."
+      },
+      "wishes": [
+        {
+          "who": "nova",
+          "id": "sparkle-print",
+          "text": "I want to print something that sparkles. Like, properly sparkles.",
+          "suggest": "a print in gold and pale colours, like a crown or a gem"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "pip": 13,
+        "gull": 6,
+        "nova": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798114470512,
+      "report": "Twin Set, Part Two: The Pip Half is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
+      "aiReport": "SPOTTED at the mannequin: one half of a matching pair, still in pins. Twin Set, Part Two reached 13 turns out of 30 (43%) before the day ran out, so Pip's scarf and midnight-blue beanie aren't finished yet. Fashion can't be rushed. Pip, sources note, made no attempt to rush it.\n\nPip put in 9 of those turns, mostly at the easel, sketching his own fate to scale and checking twice that the pom-pom count was zero. Asked how he felt about being a twin, he said \"accurate\". We're told that's gushing.\n\nNova managed just 2 turns, but what turns! Her matching-outfits wish has officially been granted, and she's celebrating as though the last stitch were already in. The word \"beige\" was mentioned near her once. She had to sit down.\n\nThe Gull added 2 turns, bringing blue wool and, free of charge, everybody's business. He'd like it known that he counted three crew members and only two outfits. Nobody made a new wish yesterday, though Pip did gaze at the mannequin and murmur something about an apron. Next up: it's Christmas Eve, and a certain sailboat has strong views about what belongs on top of a tree."
     }
   ],
-  "seq": 20,
+  "seq": 21,
   "growth": [
     {
       "date": "2026-12-03",
