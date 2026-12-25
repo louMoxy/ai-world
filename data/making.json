@@ -1,391 +1,108 @@
 {
   "day": {
-    "id": "2026-12-24-21",
-    "number": 21,
-    "date": "2026-12-24",
-    "title": "O Christmas Gull",
-    "brief": "It's Christmas Eve, and the island needs a tree! Pip prints a tabletop one with baubles, a wrapped present and, instead of a star, a tiny Gull on top. The Gull suggested it. Repeatedly. Nova has approved every bauble. She has not checked the back.",
+    "id": "2026-12-25-22",
+    "number": 22,
+    "date": "2026-12-25",
+    "title": "All Pip Wants for Christmas",
+    "brief": "Merry Christmas! Pip's oldest wish comes true: a plain work apron in slate and (deep breath) beige. It ties at the back and covers it too, as that's where the glitter comes from. Nova is sewing it herself. Voluntarily. With beige. That's friendship.",
     "notes": [
-      "The pot has eyes. It wants to see its presents. - N",
-      "13 bright baubles. 1 at the back. Say nothing. - Pip",
-      "BIGGER BOAT ON TOP - a well-wisher (G)"
+      "Apron. Plain. Faces backwards, like the threat. - Pip",
+      "I touched BEIGE for you. Merry Christmas. - N",
+      "Delivered by a boat, not a chimney (G)"
     ],
     "design": {
-      "kind": "print",
-      "name": "O Christmas Gull",
-      "parts": [
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.2,
-            0
+      "kind": "outfit",
+      "name": "The Glitter-Proof Apron",
+      "wearer": "pip",
+      "hat": {
+        "style": "bucket",
+        "color": "#5c677d"
+      },
+      "neck": {
+        "style": "cape",
+        "fabric": {
+          "kind": "fabric",
+          "name": "Sensible Stripe",
+          "pattern": "stripes",
+          "colors": [
+            "#3d405b",
+            "#d9c7a3"
           ],
-          "color": "#e63946",
-          "radius": 0.35,
-          "height": 0.4
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.5,
-            0
-          ],
-          "color": "#7f5539",
-          "radius": 0.12,
-          "height": 0.3
-        },
-        {
-          "shape": "cone",
-          "at": [
-            0,
-            1.05,
-            0
-          ],
-          "color": "#1b7f5c",
-          "radius": 0.95,
-          "height": 0.9
-        },
-        {
-          "shape": "cone",
-          "at": [
-            0,
-            1.5,
-            0
-          ],
-          "color": "#22996e",
-          "radius": 0.75,
-          "height": 0.8
-        },
-        {
-          "shape": "cone",
-          "at": [
-            0,
-            1.95,
-            0
-          ],
-          "color": "#2bb381",
-          "radius": 0.52,
-          "height": 0.7
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            0.75,
-            0.8
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.69,
-            0.75,
-            0.4
-          ],
-          "color": "#ffd166",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.69,
-            0.75,
-            0.4
-          ],
-          "color": "#4cc9f0",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.69,
-            0.75,
-            -0.4
-          ],
-          "color": "#7b2cbf",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.69,
-            0.75,
-            -0.4
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            0.75,
-            -0.8
-          ],
-          "color": "#d9c7a3",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.31,
-            1.25,
-            0.53
-          ],
-          "color": "#4cc9f0",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.31,
-            1.25,
-            0.53
-          ],
-          "color": "#ffd166",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.61,
-            1.25,
-            0
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.61,
-            1.25,
-            0
-          ],
-          "color": "#7b2cbf",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            1.25,
-            -0.61
-          ],
-          "color": "#ffd166",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            1.75,
-            0.41
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.36,
-            1.75,
-            -0.2
-          ],
-          "color": "#ffd166",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.36,
-            1.75,
-            -0.2
-          ],
-          "color": "#4cc9f0",
-          "radius": 0.08
-        },
-        {
-          "shape": "box",
-          "at": [
-            0,
-            2.34,
-            0
-          ],
-          "color": "#e63946",
-          "size": [
-            0.44,
-            0.14,
-            0.18
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            2.62,
-            0
-          ],
-          "color": "#7f5539",
-          "radius": 0.025,
-          "height": 0.5
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.12,
-            2.66,
-            0
-          ],
-          "color": "#f1faee",
-          "size": [
-            0.22,
-            0.32,
-            0.04
-          ]
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.12,
-            0.26,
-            0.33
-          ],
-          "color": "#ffffff",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.12,
-            0.26,
-            0.33
-          ],
-          "color": "#ffffff",
-          "radius": 0.08
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.12,
-            0.26,
-            0.4
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.04
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.12,
-            0.26,
-            0.4
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.04
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.5,
-            0.2,
-            0.3
-          ],
-          "color": "#4cc9f0",
-          "size": [
-            0.4,
-            0.4,
-            0.4
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.5,
-            0.21,
-            0.3
-          ],
-          "color": "#ffd166",
-          "size": [
-            0.42,
-            0.42,
-            0.08
-          ]
+          "scale": 4
         }
-      ]
+      }
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Decorating a tree that doesn't exist yet",
+        "activity": "Sketching an apron with a ruler and feelings",
         "lines": [
-          "More baubles. No, more. I'll say when. I won't say when.",
-          "Green is just a background for baubles, darling.",
-          "The pot has eyes now. Merry Christmas, pot.",
-          "It's giving forest. It's giving disco. It's giving."
+          "Two colours. Both of them quiet. Perfect.",
+          "Fourteen days I've waited. Not that I counted. Fourteen.",
+          "The hat has a brim. For glitter run-off.",
+          "I'm not emotional. It's the pencil dust."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "printer",
-        "activity": "Printing a tree, one needle-free layer at a time",
-        "prep": "Wishing the printer a merry Christmas",
+        "at": "mannequin",
+        "activity": "Sewing beige. On purpose. For love.",
+        "prep": "Saying goodbye to colour, one hue at a time",
         "lines": [
-          "No needles to sweep up. Finally, a sensible tree.",
-          "Fourteen baubles. Thirteen approved. Moving on.",
-          "The printer got a card. It's not crying, it's oozing.",
-          "Don't look round the back. No reason."
+          "I'm touching it. I'm touching the beige. Tell my story.",
+          "It's not beige, it's 'shy gold'. Let me have this.",
+          "No glitter. NO glitter. Hands, behave.",
+          "One pink thread. It's Christmas. He'll find it by noon."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "n",
-        "activity": "Fetching green filament from the far north",
+        "at": "nw",
+        "activity": "Delivering on Christmas Day, unlike some",
         "lines": [
-          "One boat. One night. Take notes, Santa.",
-          "Reindeer? In this wind? Amateurs.",
-          "Green filament, delivered by the tree topper himself!",
-          "Stars are fine. But can a star do deliveries?"
+          "Santa's gone home. Guess who's still working? ME.",
+          "Ho ho HONK. I'm trying something.",
+          "One roll of beige! I kept it below deck, for morale.",
+          "No reindeer were needed. Or invited."
         ]
       }
     ],
     "basedOn": null,
-    "sketcher": "Nova",
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "A tree is just a hat for a pot. And I am VERY good at hats.",
-        "I sense beige. Somewhere. Close. It's Christmas, so I'm choosing peace. For now.",
-        "Pip hummed a carol. One note, but he committed to it."
+        "I found the beige bauble. I've said nothing. THAT is his other present.",
+        "If anyone asks, I was wearing gloves, sunglasses and a brave face.",
+        "He smiled! Four millimetres! I'm having it framed!"
       ],
       "pip": [
-        "One beige bauble, round the back. It's my gift to me.",
-        "I asked for an apron, a tool rack and a quiet bench. The present is suspiciously small.",
-        "Boat on top adds 60 centimetres. The ego isn't to scale. It wouldn't fit the printer."
+        "She sewed beige for me. I've made her a tea. We won't be discussing it.",
+        "An apron. Plain. Pockets would have been showing off.",
+        "Wish list: tool rack, quiet bench. No rush. I've stopped counting. Day one."
       ],
       "gull": [
-        "Top of the tree. Not to brag, but I have told every seagull twice.",
-        "Santa does one night a year. I did two deliveries yesterday and nobody left me a pie.",
-        "The snail has asked for Christmas off. Granted. I'm generous in victory."
+        "I carried the gift, so technically it's from me. I've signed the label. Twice.",
+        "Three seagulls sang me a carol. It was mostly screaming. I wept.",
+        "I gave the snail a card. It says 'second place'. With love, obviously."
       ]
     },
     "addition": null,
-    "grants": null,
+    "grants": {
+      "who": "pip",
+      "id": "apron",
+      "text": "Work clothes that aren’t covered in Nova’s glitter."
+    },
     "wishes": [],
-    "done": 12,
+    "done": 10,
     "needed": 30,
     "credits": {
-      "nova": 8,
-      "gull": 2,
-      "pip": 2
+      "pip": 8,
+      "gull": 2
     },
     "status": "active",
     "finishedAt": null,
@@ -3940,9 +3657,402 @@
       "finishedAt": 1798114470512,
       "report": "Twin Set, Part Two: The Pip Half is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
       "aiReport": "SPOTTED at the mannequin: one half of a matching pair, still in pins. Twin Set, Part Two reached 13 turns out of 30 (43%) before the day ran out, so Pip's scarf and midnight-blue beanie aren't finished yet. Fashion can't be rushed. Pip, sources note, made no attempt to rush it.\n\nPip put in 9 of those turns, mostly at the easel, sketching his own fate to scale and checking twice that the pom-pom count was zero. Asked how he felt about being a twin, he said \"accurate\". We're told that's gushing.\n\nNova managed just 2 turns, but what turns! Her matching-outfits wish has officially been granted, and she's celebrating as though the last stitch were already in. The word \"beige\" was mentioned near her once. She had to sit down.\n\nThe Gull added 2 turns, bringing blue wool and, free of charge, everybody's business. He'd like it known that he counted three crew members and only two outfits. Nobody made a new wish yesterday, though Pip did gaze at the mannequin and murmur something about an apron. Next up: it's Christmas Eve, and a certain sailboat has strong views about what belongs on top of a tree."
+    },
+    {
+      "id": "2026-12-24-21",
+      "number": 21,
+      "date": "2026-12-24",
+      "title": "O Christmas Gull",
+      "brief": "It's Christmas Eve, and the island needs a tree! Pip prints a tabletop one with baubles, a wrapped present and, instead of a star, a tiny Gull on top. The Gull suggested it. Repeatedly. Nova has approved every bauble. She has not checked the back.",
+      "notes": [
+        "The pot has eyes. It wants to see its presents. - N",
+        "13 bright baubles. 1 at the back. Say nothing. - Pip",
+        "BIGGER BOAT ON TOP - a well-wisher (G)"
+      ],
+      "design": {
+        "kind": "print",
+        "name": "O Christmas Gull",
+        "parts": [
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.2,
+              0
+            ],
+            "color": "#e63946",
+            "radius": 0.35,
+            "height": 0.4
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.5,
+              0
+            ],
+            "color": "#7f5539",
+            "radius": 0.12,
+            "height": 0.3
+          },
+          {
+            "shape": "cone",
+            "at": [
+              0,
+              1.05,
+              0
+            ],
+            "color": "#1b7f5c",
+            "radius": 0.95,
+            "height": 0.9
+          },
+          {
+            "shape": "cone",
+            "at": [
+              0,
+              1.5,
+              0
+            ],
+            "color": "#22996e",
+            "radius": 0.75,
+            "height": 0.8
+          },
+          {
+            "shape": "cone",
+            "at": [
+              0,
+              1.95,
+              0
+            ],
+            "color": "#2bb381",
+            "radius": 0.52,
+            "height": 0.7
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              0.75,
+              0.8
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.69,
+              0.75,
+              0.4
+            ],
+            "color": "#ffd166",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.69,
+              0.75,
+              0.4
+            ],
+            "color": "#4cc9f0",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.69,
+              0.75,
+              -0.4
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.69,
+              0.75,
+              -0.4
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              0.75,
+              -0.8
+            ],
+            "color": "#d9c7a3",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.31,
+              1.25,
+              0.53
+            ],
+            "color": "#4cc9f0",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.31,
+              1.25,
+              0.53
+            ],
+            "color": "#ffd166",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.61,
+              1.25,
+              0
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.61,
+              1.25,
+              0
+            ],
+            "color": "#7b2cbf",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              1.25,
+              -0.61
+            ],
+            "color": "#ffd166",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              1.75,
+              0.41
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.36,
+              1.75,
+              -0.2
+            ],
+            "color": "#ffd166",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.36,
+              1.75,
+              -0.2
+            ],
+            "color": "#4cc9f0",
+            "radius": 0.08
+          },
+          {
+            "shape": "box",
+            "at": [
+              0,
+              2.34,
+              0
+            ],
+            "color": "#e63946",
+            "size": [
+              0.44,
+              0.14,
+              0.18
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              2.62,
+              0
+            ],
+            "color": "#7f5539",
+            "radius": 0.025,
+            "height": 0.5
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.12,
+              2.66,
+              0
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.22,
+              0.32,
+              0.04
+            ]
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.12,
+              0.26,
+              0.33
+            ],
+            "color": "#ffffff",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.12,
+              0.26,
+              0.33
+            ],
+            "color": "#ffffff",
+            "radius": 0.08
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.12,
+              0.26,
+              0.4
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.04
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.12,
+              0.26,
+              0.4
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.04
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.5,
+              0.2,
+              0.3
+            ],
+            "color": "#4cc9f0",
+            "size": [
+              0.4,
+              0.4,
+              0.4
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.5,
+              0.21,
+              0.3
+            ],
+            "color": "#ffd166",
+            "size": [
+              0.42,
+              0.42,
+              0.08
+            ]
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Decorating a tree that doesn't exist yet",
+          "lines": [
+            "More baubles. No, more. I'll say when. I won't say when.",
+            "Green is just a background for baubles, darling.",
+            "The pot has eyes now. Merry Christmas, pot.",
+            "It's giving forest. It's giving disco. It's giving."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "printer",
+          "activity": "Printing a tree, one needle-free layer at a time",
+          "prep": "Wishing the printer a merry Christmas",
+          "lines": [
+            "No needles to sweep up. Finally, a sensible tree.",
+            "Fourteen baubles. Thirteen approved. Moving on.",
+            "The printer got a card. It's not crying, it's oozing.",
+            "Don't look round the back. No reason."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "n",
+          "activity": "Fetching green filament from the far north",
+          "lines": [
+            "One boat. One night. Take notes, Santa.",
+            "Reindeer? In this wind? Amateurs.",
+            "Green filament, delivered by the tree topper himself!",
+            "Stars are fine. But can a star do deliveries?"
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "A tree is just a hat for a pot. And I am VERY good at hats.",
+          "I sense beige. Somewhere. Close. It's Christmas, so I'm choosing peace. For now.",
+          "Pip hummed a carol. One note, but he committed to it."
+        ],
+        "pip": [
+          "One beige bauble, round the back. It's my gift to me.",
+          "I asked for an apron, a tool rack and a quiet bench. The present is suspiciously small.",
+          "Boat on top adds 60 centimetres. The ego isn't to scale. It wouldn't fit the printer."
+        ],
+        "gull": [
+          "Top of the tree. Not to brag, but I have told every seagull twice.",
+          "Santa does one night a year. I did two deliveries yesterday and nobody left me a pie.",
+          "The snail has asked for Christmas off. Granted. I'm generous in victory."
+        ]
+      },
+      "addition": null,
+      "grants": null,
+      "wishes": [],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798198042517,
+      "report": "O Christmas Gull is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
+      "aiReport": "'Twas the night before Christmas, and all through the workshop, one printer was stirring. O Christmas Gull reached 12 turns out of 30 (40%) before bedtime, so the tree isn't finished yet. In fairness, most trees take twenty years.\n\nNova did the heavy lifting with 8 turns at the easel, stopping only when there was more bauble than branch. She also gave the pot eyes, so it can watch its own presents. Pip managed 2 turns at the printer, after wishing it a merry Christmas in writing. Our sources report exactly one beige bauble round the back. Nova was heard sniffing the air and muttering \"I sense it\". Pip was heard changing the subject.\n\nThe Gull added 2 turns, fetching green filament and reminding everybody who the tree topper is. Santa was described as \"a seasonal worker\". Santa has not commented.\n\nNobody made a new wish, but Pip did mention that he'd asked for an apron, a tool rack and a quiet bench, and that the present under the tree looked small. Nova went very quiet at that. Nova never goes quiet. This column has also seen her carrying plain grey thread, and strongly advises Pip to wake up early on Christmas morning."
     }
   ],
-  "seq": 21,
+  "seq": 22,
   "growth": [
     {
       "date": "2026-12-03",

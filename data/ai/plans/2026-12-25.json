@@ -1,0 +1,84 @@
+{
+  "theme": "outfit",
+  "title": "All Pip Wants for Christmas",
+  "brief": "Merry Christmas! Pip's oldest wish comes true: a plain work apron in slate and (deep breath) beige. It ties at the back and covers it too, as that's where the glitter comes from. Nova is sewing it herself. Voluntarily. With beige. That's friendship.",
+  "notes": [
+    "Apron. Plain. Faces backwards, like the threat. - Pip",
+    "I touched BEIGE for you. Merry Christmas. - N",
+    "Delivered by a boat, not a chimney (G)"
+  ],
+  "design": {
+    "kind": "outfit",
+    "name": "The Glitter-Proof Apron",
+    "wearer": "pip",
+    "hat": { "style": "bucket", "color": "#5c677d" },
+    "neck": {
+      "style": "cape",
+      "fabric": {
+        "kind": "fabric",
+        "name": "Sensible Stripe",
+        "pattern": "stripes",
+        "colors": ["#3d405b", "#d9c7a3"],
+        "scale": 4
+      }
+    }
+  },
+  "grants": "pip:apron",
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching an apron with a ruler and feelings",
+      "lines": [
+        "Two colours. Both of them quiet. Perfect.",
+        "Fourteen days I've waited. Not that I counted. Fourteen.",
+        "The hat has a brim. For glitter run-off.",
+        "I'm not emotional. It's the pencil dust."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "mannequin",
+      "activity": "Sewing beige. On purpose. For love.",
+      "prep": "Saying goodbye to colour, one hue at a time",
+      "lines": [
+        "I'm touching it. I'm touching the beige. Tell my story.",
+        "It's not beige, it's 'shy gold'. Let me have this.",
+        "No glitter. NO glitter. Hands, behave.",
+        "One pink thread. It's Christmas. He'll find it by noon."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "nw",
+      "activity": "Delivering on Christmas Day, unlike some",
+      "lines": [
+        "Santa's gone home. Guess who's still working? ME.",
+        "Ho ho HONK. I'm trying something.",
+        "One roll of beige! I kept it below deck, for morale.",
+        "No reindeer were needed. Or invited."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "I found the beige bauble. I've said nothing. THAT is his other present.",
+      "If anyone asks, I was wearing gloves, sunglasses and a brave face.",
+      "He smiled! Four millimetres! I'm having it framed!"
+    ],
+    "pip": [
+      "She sewed beige for me. I've made her a tea. We won't be discussing it.",
+      "An apron. Plain. Pockets would have been showing off.",
+      "Wish list: tool rack, quiet bench. No rush. I've stopped counting. Day one."
+    ],
+    "gull": [
+      "I carried the gift, so technically it's from me. I've signed the label. Twice.",
+      "Three seagulls sang me a carol. It was mostly screaming. I wept.",
+      "I gave the snail a card. It says 'second place'. With love, obviously."
+    ]
+  },
+  "plannedBy": "Claude"
+}
