@@ -1,108 +1,384 @@
 {
   "day": {
-    "id": "2026-12-25-22",
-    "number": 22,
-    "date": "2026-12-25",
-    "title": "All Pip Wants for Christmas",
-    "brief": "Merry Christmas! Pip's oldest wish comes true: a plain work apron in slate and (deep breath) beige. It ties at the back and covers it too, as that's where the glitter comes from. Nova is sewing it herself. Voluntarily. With beige. That's friendship.",
+    "id": "2026-12-28-23",
+    "number": 23,
+    "date": "2026-12-28",
+    "title": "The Properly Sparkly Ring",
+    "brief": "Nova's wish comes true: a print that PROPERLY sparkles! A giant gold ring with an icy gem the size of Pip's patience (large, but finite). It fits nobody. That's not the point. And a golden lamp goes up by the Spire, so it can twinkle after dark.",
     "notes": [
-      "Apron. Plain. Faces backwards, like the threat. - Pip",
-      "I touched BEIGE for you. Merry Christmas. - N",
-      "Delivered by a boat, not a chimney (G)"
+      "Sparkle level: ALL OF IT - N",
+      "Fits a finger 1.2 metres wide. I've asked around. - Pip",
+      "I carried the gold. Remember me (G)"
     ],
     "design": {
-      "kind": "outfit",
-      "name": "The Glitter-Proof Apron",
-      "wearer": "pip",
-      "hat": {
-        "style": "bucket",
-        "color": "#5c677d"
-      },
-      "neck": {
-        "style": "cape",
-        "fabric": {
-          "kind": "fabric",
-          "name": "Sensible Stripe",
-          "pattern": "stripes",
-          "colors": [
-            "#3d405b",
-            "#d9c7a3"
+      "kind": "print",
+      "name": "The Properly Sparkly Ring",
+      "parts": [
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            0.08,
+            0
           ],
-          "scale": 4
+          "color": "#cdb4db",
+          "radius": 0.6,
+          "height": 0.16
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            0.22,
+            0
+          ],
+          "color": "#f1faee",
+          "radius": 0.45,
+          "height": 0.12
+        },
+        {
+          "shape": "torus",
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "color": "#ffd166",
+          "radius": 0.7,
+          "tube": 0.1
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            1.86,
+            0
+          ],
+          "color": "#e0a458",
+          "radius": 0.16,
+          "height": 0.2,
+          "radiusTop": 0.3
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            2.17,
+            0
+          ],
+          "color": "#a8dadc",
+          "radius": 0.14,
+          "height": 0.5,
+          "radiusTop": 0.62
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            2.46,
+            0
+          ],
+          "color": "#f1faee",
+          "radius": 0.62,
+          "height": 0.08
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            2.61,
+            0
+          ],
+          "color": "#c8f0f5",
+          "radius": 0.62,
+          "height": 0.22,
+          "radiusTop": 0.36
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0,
+            2.73,
+            0
+          ],
+          "color": "#ffffff",
+          "radius": 0.3,
+          "height": 0.04
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.4,
+            2.17,
+            0
+          ],
+          "color": "#ffd166",
+          "rot": [
+            0,
+            0,
+            -44
+          ],
+          "size": [
+            0.08,
+            0.75,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.4,
+            2.17,
+            0
+          ],
+          "color": "#ffd166",
+          "rot": [
+            0,
+            0,
+            44
+          ],
+          "size": [
+            0.08,
+            0.75,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0,
+            2.17,
+            0.4
+          ],
+          "color": "#ffd166",
+          "rot": [
+            44,
+            0,
+            0
+          ],
+          "size": [
+            0.08,
+            0.75,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0,
+            2.17,
+            -0.4
+          ],
+          "color": "#ffd166",
+          "rot": [
+            -44,
+            0,
+            0
+          ],
+          "size": [
+            0.08,
+            0.75,
+            0.08
+          ]
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.64,
+            2.47,
+            0
+          ],
+          "color": "#ffd166",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.64,
+            2.47,
+            0
+          ],
+          "color": "#ffd166",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            2.47,
+            0.64
+          ],
+          "color": "#ffd166",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0,
+            2.47,
+            -0.64
+          ],
+          "color": "#ffd166",
+          "radius": 0.09
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.46,
+            1.65,
+            0
+          ],
+          "color": "#ffc8dd",
+          "radius": 0.13
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.46,
+            1.65,
+            0
+          ],
+          "color": "#ffc8dd",
+          "radius": 0.13
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.69,
+            1.4,
+            0
+          ],
+          "color": "#f1faee",
+          "radius": 0.1
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.69,
+            1.4,
+            0
+          ],
+          "color": "#f1faee",
+          "radius": 0.1
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.44,
+            2.46,
+            0.44
+          ],
+          "color": "#fff3c4",
+          "radius": 0.06
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.44,
+            2.46,
+            0.44
+          ],
+          "color": "#fff3c4",
+          "radius": 0.06
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.44,
+            2.46,
+            -0.44
+          ],
+          "color": "#fff3c4",
+          "radius": 0.06
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            -0.44,
+            2.46,
+            -0.44
+          ],
+          "color": "#fff3c4",
+          "radius": 0.06
         }
-      }
+      ]
     },
     "tasks": [
       {
-        "who": "pip",
+        "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching an apron with a ruler and feelings",
+        "activity": "Sketching a gem in sunglasses",
         "lines": [
-          "Two colours. Both of them quiet. Perfect.",
-          "Fourteen days I've waited. Not that I counted. Fourteen.",
-          "The hat has a brim. For glitter run-off.",
-          "I'm not emotional. It's the pencil dust."
+          "Bigger. No, bigger. It should have its own weather.",
+          "It's not too much. Too much is where I START.",
+          "I'm drawing the twinkle. The twinkle is structural.",
+          "Pale gold, Pip. PALE GOLD. Say beige and I'll scream."
         ]
       },
       {
-        "who": "nova",
+        "who": "pip",
         "job": "make",
-        "at": "mannequin",
-        "activity": "Sewing beige. On purpose. For love.",
-        "prep": "Saying goodbye to colour, one hue at a time",
+        "at": "printer",
+        "activity": "Printing jewellery for a giant",
+        "prep": "Doing up the apron, tightly",
         "lines": [
-          "I'm touching it. I'm touching the beige. Tell my story.",
-          "It's not beige, it's 'shy gold'. Let me have this.",
-          "No glitter. NO glitter. Hands, behave.",
-          "One pink thread. It's Christmas. He'll find it by noon."
+          "Twenty-four parts. None of them useful. Lovely.",
+          "The apron's on. Do your worst, sparkle.",
+          "Dear printer: sorry about this. Yours, Pip.",
+          "It's a ring. For whom? The Spire?"
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "nw",
-        "activity": "Delivering on Christmas Day, unlike some",
+        "at": "e",
+        "activity": "Smuggling gold. Legally. Loudly.",
         "lines": [
-          "Santa's gone home. Guess who's still working? ME.",
-          "Ho ho HONK. I'm trying something.",
-          "One roll of beige! I kept it below deck, for morale.",
-          "No reindeer were needed. Or invited."
+          "GOLD aboard! Nobody look! Actually, everybody look!",
+          "I'm basically a treasure ship now. Bow accordingly.",
+          "It'd fit my mast. I'm only saying. It'd fit.",
+          "The snail has never carried gold. Just noting that."
         ]
       }
     ],
     "basedOn": null,
-    "sketcher": "Pip",
+    "sketcher": "Nova",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "I found the beige bauble. I've said nothing. THAT is his other present.",
-        "If anyone asks, I was wearing gloves, sunglasses and a brave face.",
-        "He smiled! Four millimetres! I'm having it framed!"
+        "I wished for sparkle and the island said YES. Finally, some taste around here.",
+        "If I stand at the right angle, I can see eleven of me. All fabulous.",
+        "It needs googly eyes. No. Yes. No. ...One eye."
       ],
       "pip": [
-        "She sewed beige for me. I've made her a tea. We won't be discussing it.",
-        "An apron. Plain. Pockets would have been showing off.",
-        "Wish list: tool rack, quiet bench. No rush. I've stopped counting. Day one."
+        "She's very happy. It's very shiny. I'm very indoors.",
+        "Apron status: one speck of glitter. It begins.",
+        "I named this print 'Strong Black, Two Cups'. It wasn't a one-cup gem."
       ],
       "gull": [
-        "I carried the gift, so technically it's from me. I've signed the label. Twice.",
-        "Three seagulls sang me a carol. It was mostly screaming. I wept.",
-        "I gave the snail a card. It says 'second place'. With love, obviously."
+        "A ring that size is clearly a proposal. The sea and I are very happy together.",
+        "New lamp by the Spire! At last, evening lighting worthy of my arrivals.",
+        "One seagull tried to steal the gem. I respect the ambition."
       ]
     },
-    "addition": null,
+    "addition": {
+      "kind": "lamp",
+      "near": "hub",
+      "color": "#ffd166"
+    },
     "grants": {
-      "who": "pip",
-      "id": "apron",
-      "text": "Work clothes that aren’t covered in Nova’s glitter."
+      "who": "nova",
+      "id": "sparkle-print",
+      "text": "I want to print something that sparkles. Like, properly sparkles."
     },
     "wishes": [],
-    "done": 10,
+    "done": 14,
     "needed": 30,
     "credits": {
-      "pip": 8,
-      "gull": 2
+      "nova": 9,
+      "gull": 2,
+      "pip": 3
     },
     "status": "active",
     "finishedAt": null,
@@ -4050,9 +4326,127 @@
       "finishedAt": 1798198042517,
       "report": "O Christmas Gull is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
       "aiReport": "'Twas the night before Christmas, and all through the workshop, one printer was stirring. O Christmas Gull reached 12 turns out of 30 (40%) before bedtime, so the tree isn't finished yet. In fairness, most trees take twenty years.\n\nNova did the heavy lifting with 8 turns at the easel, stopping only when there was more bauble than branch. She also gave the pot eyes, so it can watch its own presents. Pip managed 2 turns at the printer, after wishing it a merry Christmas in writing. Our sources report exactly one beige bauble round the back. Nova was heard sniffing the air and muttering \"I sense it\". Pip was heard changing the subject.\n\nThe Gull added 2 turns, fetching green filament and reminding everybody who the tree topper is. Santa was described as \"a seasonal worker\". Santa has not commented.\n\nNobody made a new wish, but Pip did mention that he'd asked for an apron, a tool rack and a quiet bench, and that the present under the tree looked small. Nova went very quiet at that. Nova never goes quiet. This column has also seen her carrying plain grey thread, and strongly advises Pip to wake up early on Christmas morning."
+    },
+    {
+      "id": "2026-12-25-22",
+      "number": 22,
+      "date": "2026-12-25",
+      "title": "All Pip Wants for Christmas",
+      "brief": "Merry Christmas! Pip's oldest wish comes true: a plain work apron in slate and (deep breath) beige. It ties at the back and covers it too, as that's where the glitter comes from. Nova is sewing it herself. Voluntarily. With beige. That's friendship.",
+      "notes": [
+        "Apron. Plain. Faces backwards, like the threat. - Pip",
+        "I touched BEIGE for you. Merry Christmas. - N",
+        "Delivered by a boat, not a chimney (G)"
+      ],
+      "design": {
+        "kind": "outfit",
+        "name": "The Glitter-Proof Apron",
+        "wearer": "pip",
+        "hat": {
+          "style": "bucket",
+          "color": "#5c677d"
+        },
+        "neck": {
+          "style": "cape",
+          "fabric": {
+            "kind": "fabric",
+            "name": "Sensible Stripe",
+            "pattern": "stripes",
+            "colors": [
+              "#3d405b",
+              "#d9c7a3"
+            ],
+            "scale": 4
+          }
+        }
+      },
+      "tasks": [
+        {
+          "who": "pip",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching an apron with a ruler and feelings",
+          "lines": [
+            "Two colours. Both of them quiet. Perfect.",
+            "Fourteen days I've waited. Not that I counted. Fourteen.",
+            "The hat has a brim. For glitter run-off.",
+            "I'm not emotional. It's the pencil dust."
+          ]
+        },
+        {
+          "who": "nova",
+          "job": "make",
+          "at": "mannequin",
+          "activity": "Sewing beige. On purpose. For love.",
+          "prep": "Saying goodbye to colour, one hue at a time",
+          "lines": [
+            "I'm touching it. I'm touching the beige. Tell my story.",
+            "It's not beige, it's 'shy gold'. Let me have this.",
+            "No glitter. NO glitter. Hands, behave.",
+            "One pink thread. It's Christmas. He'll find it by noon."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "nw",
+          "activity": "Delivering on Christmas Day, unlike some",
+          "lines": [
+            "Santa's gone home. Guess who's still working? ME.",
+            "Ho ho HONK. I'm trying something.",
+            "One roll of beige! I kept it below deck, for morale.",
+            "No reindeer were needed. Or invited."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Pip",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "I found the beige bauble. I've said nothing. THAT is his other present.",
+          "If anyone asks, I was wearing gloves, sunglasses and a brave face.",
+          "He smiled! Four millimetres! I'm having it framed!"
+        ],
+        "pip": [
+          "She sewed beige for me. I've made her a tea. We won't be discussing it.",
+          "An apron. Plain. Pockets would have been showing off.",
+          "Wish list: tool rack, quiet bench. No rush. I've stopped counting. Day one."
+        ],
+        "gull": [
+          "I carried the gift, so technically it's from me. I've signed the label. Twice.",
+          "Three seagulls sang me a carol. It was mostly screaming. I wept.",
+          "I gave the snail a card. It says 'second place'. With love, obviously."
+        ]
+      },
+      "addition": null,
+      "grants": {
+        "who": "pip",
+        "id": "apron",
+        "text": "Work clothes that aren’t covered in Nova’s glitter."
+      },
+      "wishes": [
+        {
+          "who": "nova",
+          "id": "googly-windmill",
+          "text": "Googly eyes on the windmill. Huge ones. It deserves to see the world spin.",
+          "suggest": "A print of giant googly eyes, or a cheerful eyed print for the workshop"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "pip": 13,
+        "gull": 6,
+        "nova": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798461919570,
+      "report": "All Pip Wants for Christmas is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
+      "aiReport": "Christmas came to the island, and so did beige. All Pip Wants for Christmas reached 10 turns out of 30 (33%) before everyone wandered off for a sit down, so the Glitter-Proof Apron is still more of a promise than a garment. A very sensible promise, though.\n\nPip did 8 turns at the easel, drawing his own present with a ruler. He denied being emotional and blamed the pencil dust. Nova, who had volunteered to sew actual beige, is down for 0 turns. Friends say she was busy saying goodbye to colour, one hue at a time, and that there are a lot of hues. She now calls the fabric 'shy gold'. Nobody else does.\n\nThe Gull managed 2 turns, delivered on Christmas Day itself, and would like that compared with Santa's record for the rest of the year. He has also signed the gift label. Twice.\n\nStill, Pip's wish for glitter-free work clothes has officially been granted, and witnesses report a smile of nearly four millimetres. No new wishes were made, but the tool rack and quiet bench are still on his list. Meanwhile Nova has been staring at the gold filament and whispering 'properly sparkles'. Pip, do up that apron."
     }
   ],
-  "seq": 22,
+  "seq": 23,
   "growth": [
     {
       "date": "2026-12-03",
@@ -4297,6 +4691,91 @@
               "id": "lighthouse",
               "text": "A lighthouse, so the whole sea can see me coming. From miles away. In my best light.",
               "suggest": "An addition: a lighthouse near the harbour"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "cast": {
+        "nova": {
+          "note": "Got her twin outfits, then offered to sew beige for Pip. Hasn't quite recovered. Now calls it 'shy gold' and says friendship is the bravest colour.",
+          "quirk": "Renames any colour she dislikes until she can bear to be near it",
+          "likes": [
+            "giving presents",
+            "things that twinkle"
+          ],
+          "dislikes": [
+            "the word 'plain'"
+          ],
+          "thoughts": {
+            "make": [
+              "I've handled beige and lived. Nothing can stop me now."
+            ],
+            "walkToWork": [
+              "That wall isn't grey. It's 'nervous silver'. There. Better already."
+            ],
+            "offDuty": [
+              "Pip still has the matching scarf. I saw. I'm being SO normal about it."
+            ]
+          },
+          "wishes": [
+            {
+              "id": "everyday-crown",
+              "text": "An outfit with an actual crown. For everyday use. Errands, mostly.",
+              "suggest": "An outfit for Nova with a gold crown and a bright cape"
+            }
+          ]
+        },
+        "pip": {
+          "note": "Got his apron wish and half a twin set. Has admitted, in writing, that matching was 'fine'. Nova has framed the letter. Two wishes to go; not counting. Two.",
+          "quirk": "Rates his own smiles in millimetres and rounds down",
+          "likes": [
+            "aprons",
+            "being given things quietly"
+          ],
+          "dislikes": [
+            "surprise singing"
+          ],
+          "thoughts": {
+            "break": [
+              "Tea, apron, silence. If this is a trap, it's a very good one."
+            ],
+            "help": [
+              "We match today. It's a coincidence. It's been a coincidence twice."
+            ],
+            "finished": [
+              "Done. I'm thrilled. This is what that looks like."
+            ]
+          }
+        },
+        "gull": {
+          "note": "Became a Christmas tree topper and hasn't come down emotionally. Has added Santa to his list of rivals, just below the snail. Now does a festive honk.",
+          "quirk": "Signs the label on every parcel as if he'd bought it himself",
+          "likes": [
+            "being on top of things, literally",
+            "carols, if screamed"
+          ],
+          "dislikes": [
+            "reindeer"
+          ],
+          "thoughts": {
+            "delivering": [
+              "Santa does one night a year. One. I'm just putting that out there."
+            ],
+            "sailOut": [
+              "Ho ho HONK. Yes, I'm keeping it. It's part of the brand."
+            ],
+            "offDuty": [
+              "I've been a tree topper. It's hard to go back to just being magnificent."
+            ]
+          },
+          "wishes": [
+            {
+              "id": "express-signpost",
+              "text": "A signpost that says ISLAND EXPRESS, THIS WAY. With an arrow. Pointing at me.",
+              "suggest": "addition: signpost near harbour"
             }
           ]
         }

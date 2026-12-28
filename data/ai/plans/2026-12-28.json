@@ -1,0 +1,93 @@
+{
+  "theme": "print",
+  "title": "The Properly Sparkly Ring",
+  "brief": "Nova's wish comes true: a print that PROPERLY sparkles! A giant gold ring with an icy gem the size of Pip's patience (large, but finite). It fits nobody. That's not the point. And a golden lamp goes up by the Spire, so it can twinkle after dark.",
+  "notes": [
+    "Sparkle level: ALL OF IT - N",
+    "Fits a finger 1.2 metres wide. I've asked around. - Pip",
+    "I carried the gold. Remember me (G)"
+  ],
+  "grants": "nova:sparkle-print",
+  "addition": { "kind": "lamp", "near": "hub", "color": "#ffd166" },
+  "design": {
+    "kind": "print",
+    "name": "The Properly Sparkly Ring",
+    "parts": [
+      { "shape": "cylinder", "radius": 0.6, "height": 0.16, "at": [0, 0.08, 0], "color": "#cdb4db" },
+      { "shape": "cylinder", "radius": 0.45, "height": 0.12, "at": [0, 0.22, 0], "color": "#f1faee" },
+      { "shape": "torus", "radius": 0.7, "tube": 0.1, "at": [0, 1, 0], "color": "#ffd166" },
+      { "shape": "cylinder", "radius": 0.16, "radiusTop": 0.3, "height": 0.2, "at": [0, 1.86, 0], "color": "#e0a458" },
+      { "shape": "cylinder", "radius": 0.14, "radiusTop": 0.62, "height": 0.5, "at": [0, 2.17, 0], "color": "#a8dadc" },
+      { "shape": "cylinder", "radius": 0.62, "height": 0.08, "at": [0, 2.46, 0], "color": "#f1faee" },
+      { "shape": "cylinder", "radius": 0.62, "radiusTop": 0.36, "height": 0.22, "at": [0, 2.61, 0], "color": "#c8f0f5" },
+      { "shape": "cylinder", "radius": 0.3, "height": 0.04, "at": [0, 2.73, 0], "color": "#ffffff" },
+      { "shape": "box", "size": [0.08, 0.75, 0.08], "at": [0.4, 2.17, 0], "rot": [0, 0, -44], "color": "#ffd166" },
+      { "shape": "box", "size": [0.08, 0.75, 0.08], "at": [-0.4, 2.17, 0], "rot": [0, 0, 44], "color": "#ffd166" },
+      { "shape": "box", "size": [0.08, 0.75, 0.08], "at": [0, 2.17, 0.4], "rot": [44, 0, 0], "color": "#ffd166" },
+      { "shape": "box", "size": [0.08, 0.75, 0.08], "at": [0, 2.17, -0.4], "rot": [-44, 0, 0], "color": "#ffd166" },
+      { "shape": "sphere", "radius": 0.09, "at": [0.64, 2.47, 0], "color": "#ffd166" },
+      { "shape": "sphere", "radius": 0.09, "at": [-0.64, 2.47, 0], "color": "#ffd166" },
+      { "shape": "sphere", "radius": 0.09, "at": [0, 2.47, 0.64], "color": "#ffd166" },
+      { "shape": "sphere", "radius": 0.09, "at": [0, 2.47, -0.64], "color": "#ffd166" },
+      { "shape": "sphere", "radius": 0.13, "at": [0.46, 1.65, 0], "color": "#ffc8dd" },
+      { "shape": "sphere", "radius": 0.13, "at": [-0.46, 1.65, 0], "color": "#ffc8dd" },
+      { "shape": "sphere", "radius": 0.1, "at": [0.69, 1.4, 0], "color": "#f1faee" },
+      { "shape": "sphere", "radius": 0.1, "at": [-0.69, 1.4, 0], "color": "#f1faee" },
+      { "shape": "sphere", "radius": 0.06, "at": [0.44, 2.46, 0.44], "color": "#fff3c4" },
+      { "shape": "sphere", "radius": 0.06, "at": [-0.44, 2.46, 0.44], "color": "#fff3c4" },
+      { "shape": "sphere", "radius": 0.06, "at": [0.44, 2.46, -0.44], "color": "#fff3c4" },
+      { "shape": "sphere", "radius": 0.06, "at": [-0.44, 2.46, -0.44], "color": "#fff3c4" }
+    ]
+  },
+  "tasks": [
+    {
+      "who": "nova", "job": "sketch", "at": "easel",
+      "activity": "Sketching a gem in sunglasses",
+      "lines": [
+        "Bigger. No, bigger. It should have its own weather.",
+        "It's not too much. Too much is where I START.",
+        "I'm drawing the twinkle. The twinkle is structural.",
+        "Pale gold, Pip. PALE GOLD. Say beige and I'll scream."
+      ]
+    },
+    {
+      "who": "pip", "job": "make", "at": "printer",
+      "activity": "Printing jewellery for a giant",
+      "prep": "Doing up the apron, tightly",
+      "lines": [
+        "Twenty-four parts. None of them useful. Lovely.",
+        "The apron's on. Do your worst, sparkle.",
+        "Dear printer: sorry about this. Yours, Pip.",
+        "It's a ring. For whom? The Spire?"
+      ]
+    },
+    {
+      "who": "gull", "job": "fetch", "at": "e",
+      "activity": "Smuggling gold. Legally. Loudly.",
+      "lines": [
+        "GOLD aboard! Nobody look! Actually, everybody look!",
+        "I'm basically a treasure ship now. Bow accordingly.",
+        "It'd fit my mast. I'm only saying. It'd fit.",
+        "The snail has never carried gold. Just noting that."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "I wished for sparkle and the island said YES. Finally, some taste around here.",
+      "If I stand at the right angle, I can see eleven of me. All fabulous.",
+      "It needs googly eyes. No. Yes. No. ...One eye."
+    ],
+    "pip": [
+      "She's very happy. It's very shiny. I'm very indoors.",
+      "Apron status: one speck of glitter. It begins.",
+      "I named this print 'Strong Black, Two Cups'. It wasn't a one-cup gem."
+    ],
+    "gull": [
+      "A ring that size is clearly a proposal. The sea and I are very happy together.",
+      "New lamp by the Spire! At last, evening lighting worthy of my arrivals.",
+      "One seagull tried to steal the gem. I respect the ambition."
+    ]
+  },
+  "plannedBy": "Claude"
+}

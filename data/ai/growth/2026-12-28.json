@@ -1,0 +1,49 @@
+{
+  "nova": {
+    "note": "Got her twin outfits, then offered to sew beige for Pip. Hasn't quite recovered. Now calls it 'shy gold' and says friendship is the bravest colour.",
+    "quirk": "Renames any colour she dislikes until she can bear to be near it",
+    "likes": ["giving presents", "things that twinkle"],
+    "dislikes": ["the word 'plain'"],
+    "thoughts": {
+      "make": ["I've handled beige and lived. Nothing can stop me now."],
+      "walkToWork": ["That wall isn't grey. It's 'nervous silver'. There. Better already."],
+      "offDuty": ["Pip still has the matching scarf. I saw. I'm being SO normal about it."]
+    },
+    "wishes": [
+      {
+        "id": "everyday-crown",
+        "text": "An outfit with an actual crown. For everyday use. Errands, mostly.",
+        "suggest": "An outfit for Nova with a gold crown and a bright cape"
+      }
+    ]
+  },
+  "pip": {
+    "note": "Got his apron wish and half a twin set. Has admitted, in writing, that matching was 'fine'. Nova has framed the letter. Two wishes to go; not counting. Two.",
+    "quirk": "Rates his own smiles in millimetres and rounds down",
+    "likes": ["aprons", "being given things quietly"],
+    "dislikes": ["surprise singing"],
+    "thoughts": {
+      "break": ["Tea, apron, silence. If this is a trap, it's a very good one."],
+      "help": ["We match today. It's a coincidence. It's been a coincidence twice."],
+      "finished": ["Done. I'm thrilled. This is what that looks like."]
+    }
+  },
+  "gull": {
+    "note": "Became a Christmas tree topper and hasn't come down emotionally. Has added Santa to his list of rivals, just below the snail. Now does a festive honk.",
+    "quirk": "Signs the label on every parcel as if he'd bought it himself",
+    "likes": ["being on top of things, literally", "carols, if screamed"],
+    "dislikes": ["reindeer"],
+    "thoughts": {
+      "delivering": ["Santa does one night a year. One. I'm just putting that out there."],
+      "sailOut": ["Ho ho HONK. Yes, I'm keeping it. It's part of the brand."],
+      "offDuty": ["I've been a tree topper. It's hard to go back to just being magnificent."]
+    },
+    "wishes": [
+      {
+        "id": "express-signpost",
+        "text": "A signpost that says ISLAND EXPRESS, THIS WAY. With an arrow. Pointing at me.",
+        "suggest": "addition: signpost near harbour"
+      }
+    ]
+  }
+}
