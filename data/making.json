@@ -1,344 +1,63 @@
 {
   "day": {
-    "id": "2026-12-28-23",
-    "number": 23,
-    "date": "2026-12-28",
-    "title": "The Properly Sparkly Ring",
-    "brief": "Nova's wish comes true: a print that PROPERLY sparkles! A giant gold ring with an icy gem the size of Pip's patience (large, but finite). It fits nobody. That's not the point. And a golden lamp goes up by the Spire, so it can twinkle after dark.",
+    "id": "2026-12-30-24",
+    "number": 24,
+    "date": "2026-12-30",
+    "title": "Fireworks, But Quietly",
+    "brief": "New Year's Eve is tomorrow, so we're weaving fireworks you can't hear: bright bursts on a plum midnight sky. It's a lap blanket for Pip's wish come true, a thinking bench by the Library where nobody talks to him. Nova has promised to whisper. We'll see.",
     "notes": [
-      "Sparkle level: ALL OF IT - N",
-      "Fits a finger 1.2 metres wide. I've asked around. - Pip",
-      "I carried the gold. Remember me (G)"
+      "Every spot is a BANG. A soft one. - N",
+      "Bench rules: 1. No. - Pip",
+      "Dye delivered in total silence. HONK (G)"
     ],
     "design": {
-      "kind": "print",
-      "name": "The Properly Sparkly Ring",
-      "parts": [
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.08,
-            0
-          ],
-          "color": "#cdb4db",
-          "radius": 0.6,
-          "height": 0.16
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            0.22,
-            0
-          ],
-          "color": "#f1faee",
-          "radius": 0.45,
-          "height": 0.12
-        },
-        {
-          "shape": "torus",
-          "at": [
-            0,
-            1,
-            0
-          ],
-          "color": "#ffd166",
-          "radius": 0.7,
-          "tube": 0.1
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            1.86,
-            0
-          ],
-          "color": "#e0a458",
-          "radius": 0.16,
-          "height": 0.2,
-          "radiusTop": 0.3
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            2.17,
-            0
-          ],
-          "color": "#a8dadc",
-          "radius": 0.14,
-          "height": 0.5,
-          "radiusTop": 0.62
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            2.46,
-            0
-          ],
-          "color": "#f1faee",
-          "radius": 0.62,
-          "height": 0.08
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            2.61,
-            0
-          ],
-          "color": "#c8f0f5",
-          "radius": 0.62,
-          "height": 0.22,
-          "radiusTop": 0.36
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0,
-            2.73,
-            0
-          ],
-          "color": "#ffffff",
-          "radius": 0.3,
-          "height": 0.04
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.4,
-            2.17,
-            0
-          ],
-          "color": "#ffd166",
-          "rot": [
-            0,
-            0,
-            -44
-          ],
-          "size": [
-            0.08,
-            0.75,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.4,
-            2.17,
-            0
-          ],
-          "color": "#ffd166",
-          "rot": [
-            0,
-            0,
-            44
-          ],
-          "size": [
-            0.08,
-            0.75,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0,
-            2.17,
-            0.4
-          ],
-          "color": "#ffd166",
-          "rot": [
-            44,
-            0,
-            0
-          ],
-          "size": [
-            0.08,
-            0.75,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0,
-            2.17,
-            -0.4
-          ],
-          "color": "#ffd166",
-          "rot": [
-            -44,
-            0,
-            0
-          ],
-          "size": [
-            0.08,
-            0.75,
-            0.08
-          ]
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.64,
-            2.47,
-            0
-          ],
-          "color": "#ffd166",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.64,
-            2.47,
-            0
-          ],
-          "color": "#ffd166",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            2.47,
-            0.64
-          ],
-          "color": "#ffd166",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0,
-            2.47,
-            -0.64
-          ],
-          "color": "#ffd166",
-          "radius": 0.09
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.46,
-            1.65,
-            0
-          ],
-          "color": "#ffc8dd",
-          "radius": 0.13
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.46,
-            1.65,
-            0
-          ],
-          "color": "#ffc8dd",
-          "radius": 0.13
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.69,
-            1.4,
-            0
-          ],
-          "color": "#f1faee",
-          "radius": 0.1
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.69,
-            1.4,
-            0
-          ],
-          "color": "#f1faee",
-          "radius": 0.1
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.44,
-            2.46,
-            0.44
-          ],
-          "color": "#fff3c4",
-          "radius": 0.06
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.44,
-            2.46,
-            0.44
-          ],
-          "color": "#fff3c4",
-          "radius": 0.06
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.44,
-            2.46,
-            -0.44
-          ],
-          "color": "#fff3c4",
-          "radius": 0.06
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            -0.44,
-            2.46,
-            -0.44
-          ],
-          "color": "#fff3c4",
-          "radius": 0.06
-        }
-      ]
+      "kind": "fabric",
+      "name": "Quiet Fireworks",
+      "pattern": "spots",
+      "colors": [
+        "#2b1b4d",
+        "#ff7b54",
+        "#7bdff2",
+        "#fff1a8"
+      ],
+      "scale": 5
     },
     "tasks": [
       {
         "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching a gem in sunglasses",
+        "activity": "Sketching explosions in a whisper",
         "lines": [
-          "Bigger. No, bigger. It should have its own weather.",
-          "It's not too much. Too much is where I START.",
-          "I'm drawing the twinkle. The twinkle is structural.",
-          "Pale gold, Pip. PALE GOLD. Say beige and I'll scream."
+          "Bang! Sorry. *bang.*",
+          "This is my whisper. It has range.",
+          "Midnight isn't black, darling. It's plum with ambition.",
+          "I'd never sit on his bench. I'd perch. Briefly. Loudly."
         ]
       },
       {
         "who": "pip",
         "job": "make",
-        "at": "printer",
-        "activity": "Printing jewellery for a giant",
-        "prep": "Doing up the apron, tightly",
+        "at": "loom",
+        "activity": "Weaving some peace and quiet",
+        "prep": "Measuring the bench for exactly one person",
         "lines": [
-          "Twenty-four parts. None of them useful. Lovely.",
-          "The apron's on. Do your worst, sparkle.",
-          "Dear printer: sorry about this. Yours, Pip.",
-          "It's a ring. For whom? The Spire?"
+          "Clack. That's the most conversation I need today.",
+          "A firework with no noise. Finally, a sensible one.",
+          "Found the pink thread. Row six. Hello, Nova.",
+          "The bench seats one. I checked. Then I checked again."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "e",
-        "activity": "Smuggling gold. Legally. Loudly.",
+        "at": "nw",
+        "activity": "Sneaking dye ashore, magnificently",
         "lines": [
-          "GOLD aboard! Nobody look! Actually, everybody look!",
-          "I'm basically a treasure ship now. Bow accordingly.",
-          "It'd fit my mast. I'm only saying. It'd fit.",
-          "The snail has never carried gold. Just noting that."
+          "Shhh! STEALTH DELIVERY COMING THROUGH!",
+          "I am the night. The night has a very nice sail.",
+          "One plum midnight, signed by me. You're welcome.",
+          "The snail is quiet too, but does he have PRESENCE?"
         ]
       }
     ],
@@ -347,30 +66,30 @@
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "I wished for sparkle and the island said YES. Finally, some taste around here.",
-        "If I stand at the right angle, I can see eleven of me. All fabulous.",
-        "It needs googly eyes. No. Yes. No. ...One eye."
+        "I can absolutely be quiet. I've just never seen the point.",
+        "I hid the pink thread somewhere clever this time. He'll never look in row six.",
+        "Next year's colour is all of them. I've decided. You're welcome, next year."
       ],
       "pip": [
-        "She's very happy. It's very shiny. I'm very indoors.",
-        "Apron status: one speck of glitter. It begins.",
-        "I named this print 'Strong Black, Two Cups'. It wasn't a one-cup gem."
+        "A bench where nobody talks to me. I'd tell someone how pleased I am, but. Well.",
+        "Smile today: four millimetres. Rounded down from five.",
+        "New Year's resolution: same as last year, but with a blanket."
       ],
       "gull": [
-        "A ring that size is clearly a proposal. The sea and I are very happy together.",
-        "New lamp by the Spire! At last, evening lighting worthy of my arrivals.",
-        "One seagull tried to steal the gem. I respect the ambition."
+        "Fireworks are just the sky applauding me. A quiet version feels like a snub.",
+        "I'll wave at Pip's bench from the harbour. Waving isn't talking. I checked.",
+        "Resolution: be more humble. I'll be the best at it anyone has ever seen."
       ]
     },
     "addition": {
-      "kind": "lamp",
-      "near": "hub",
-      "color": "#ffd166"
+      "kind": "bench",
+      "near": "library",
+      "color": "#7a5ba6"
     },
     "grants": {
-      "who": "nova",
-      "id": "sparkle-print",
-      "text": "I want to print something that sparkles. Like, properly sparkles."
+      "who": "pip",
+      "id": "quiet-bench",
+      "text": "A bench by the Library where nobody talks to me. For thinking."
     },
     "wishes": [],
     "done": 14,
@@ -4444,9 +4163,395 @@
       "finishedAt": 1798461919570,
       "report": "All Pip Wants for Christmas is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Pip is wearing it around the island.",
       "aiReport": "Christmas came to the island, and so did beige. All Pip Wants for Christmas reached 10 turns out of 30 (33%) before everyone wandered off for a sit down, so the Glitter-Proof Apron is still more of a promise than a garment. A very sensible promise, though.\n\nPip did 8 turns at the easel, drawing his own present with a ruler. He denied being emotional and blamed the pencil dust. Nova, who had volunteered to sew actual beige, is down for 0 turns. Friends say she was busy saying goodbye to colour, one hue at a time, and that there are a lot of hues. She now calls the fabric 'shy gold'. Nobody else does.\n\nThe Gull managed 2 turns, delivered on Christmas Day itself, and would like that compared with Santa's record for the rest of the year. He has also signed the gift label. Twice.\n\nStill, Pip's wish for glitter-free work clothes has officially been granted, and witnesses report a smile of nearly four millimetres. No new wishes were made, but the tool rack and quiet bench are still on his list. Meanwhile Nova has been staring at the gold filament and whispering 'properly sparkles'. Pip, do up that apron."
+    },
+    {
+      "id": "2026-12-28-23",
+      "number": 23,
+      "date": "2026-12-28",
+      "title": "The Properly Sparkly Ring",
+      "brief": "Nova's wish comes true: a print that PROPERLY sparkles! A giant gold ring with an icy gem the size of Pip's patience (large, but finite). It fits nobody. That's not the point. And a golden lamp goes up by the Spire, so it can twinkle after dark.",
+      "notes": [
+        "Sparkle level: ALL OF IT - N",
+        "Fits a finger 1.2 metres wide. I've asked around. - Pip",
+        "I carried the gold. Remember me (G)"
+      ],
+      "design": {
+        "kind": "print",
+        "name": "The Properly Sparkly Ring",
+        "parts": [
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.08,
+              0
+            ],
+            "color": "#cdb4db",
+            "radius": 0.6,
+            "height": 0.16
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              0.22,
+              0
+            ],
+            "color": "#f1faee",
+            "radius": 0.45,
+            "height": 0.12
+          },
+          {
+            "shape": "torus",
+            "at": [
+              0,
+              1,
+              0
+            ],
+            "color": "#ffd166",
+            "radius": 0.7,
+            "tube": 0.1
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              1.86,
+              0
+            ],
+            "color": "#e0a458",
+            "radius": 0.16,
+            "height": 0.2,
+            "radiusTop": 0.3
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              2.17,
+              0
+            ],
+            "color": "#a8dadc",
+            "radius": 0.14,
+            "height": 0.5,
+            "radiusTop": 0.62
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              2.46,
+              0
+            ],
+            "color": "#f1faee",
+            "radius": 0.62,
+            "height": 0.08
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              2.61,
+              0
+            ],
+            "color": "#c8f0f5",
+            "radius": 0.62,
+            "height": 0.22,
+            "radiusTop": 0.36
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0,
+              2.73,
+              0
+            ],
+            "color": "#ffffff",
+            "radius": 0.3,
+            "height": 0.04
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.4,
+              2.17,
+              0
+            ],
+            "color": "#ffd166",
+            "rot": [
+              0,
+              0,
+              -44
+            ],
+            "size": [
+              0.08,
+              0.75,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.4,
+              2.17,
+              0
+            ],
+            "color": "#ffd166",
+            "rot": [
+              0,
+              0,
+              44
+            ],
+            "size": [
+              0.08,
+              0.75,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0,
+              2.17,
+              0.4
+            ],
+            "color": "#ffd166",
+            "rot": [
+              44,
+              0,
+              0
+            ],
+            "size": [
+              0.08,
+              0.75,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0,
+              2.17,
+              -0.4
+            ],
+            "color": "#ffd166",
+            "rot": [
+              -44,
+              0,
+              0
+            ],
+            "size": [
+              0.08,
+              0.75,
+              0.08
+            ]
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.64,
+              2.47,
+              0
+            ],
+            "color": "#ffd166",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.64,
+              2.47,
+              0
+            ],
+            "color": "#ffd166",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              2.47,
+              0.64
+            ],
+            "color": "#ffd166",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0,
+              2.47,
+              -0.64
+            ],
+            "color": "#ffd166",
+            "radius": 0.09
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.46,
+              1.65,
+              0
+            ],
+            "color": "#ffc8dd",
+            "radius": 0.13
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.46,
+              1.65,
+              0
+            ],
+            "color": "#ffc8dd",
+            "radius": 0.13
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.69,
+              1.4,
+              0
+            ],
+            "color": "#f1faee",
+            "radius": 0.1
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.69,
+              1.4,
+              0
+            ],
+            "color": "#f1faee",
+            "radius": 0.1
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.44,
+              2.46,
+              0.44
+            ],
+            "color": "#fff3c4",
+            "radius": 0.06
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.44,
+              2.46,
+              0.44
+            ],
+            "color": "#fff3c4",
+            "radius": 0.06
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.44,
+              2.46,
+              -0.44
+            ],
+            "color": "#fff3c4",
+            "radius": 0.06
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              -0.44,
+              2.46,
+              -0.44
+            ],
+            "color": "#fff3c4",
+            "radius": 0.06
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching a gem in sunglasses",
+          "lines": [
+            "Bigger. No, bigger. It should have its own weather.",
+            "It's not too much. Too much is where I START.",
+            "I'm drawing the twinkle. The twinkle is structural.",
+            "Pale gold, Pip. PALE GOLD. Say beige and I'll scream."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "printer",
+          "activity": "Printing jewellery for a giant",
+          "prep": "Doing up the apron, tightly",
+          "lines": [
+            "Twenty-four parts. None of them useful. Lovely.",
+            "The apron's on. Do your worst, sparkle.",
+            "Dear printer: sorry about this. Yours, Pip.",
+            "It's a ring. For whom? The Spire?"
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "e",
+          "activity": "Smuggling gold. Legally. Loudly.",
+          "lines": [
+            "GOLD aboard! Nobody look! Actually, everybody look!",
+            "I'm basically a treasure ship now. Bow accordingly.",
+            "It'd fit my mast. I'm only saying. It'd fit.",
+            "The snail has never carried gold. Just noting that."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "I wished for sparkle and the island said YES. Finally, some taste around here.",
+          "If I stand at the right angle, I can see eleven of me. All fabulous.",
+          "It needs googly eyes. No. Yes. No. ...One eye."
+        ],
+        "pip": [
+          "She's very happy. It's very shiny. I'm very indoors.",
+          "Apron status: one speck of glitter. It begins.",
+          "I named this print 'Strong Black, Two Cups'. It wasn't a one-cup gem."
+        ],
+        "gull": [
+          "A ring that size is clearly a proposal. The sea and I are very happy together.",
+          "New lamp by the Spire! At last, evening lighting worthy of my arrivals.",
+          "One seagull tried to steal the gem. I respect the ambition."
+        ]
+      },
+      "addition": {
+        "kind": "lamp",
+        "near": "hub",
+        "color": "#ffd166"
+      },
+      "grants": {
+        "who": "nova",
+        "id": "sparkle-print",
+        "text": "I want to print something that sparkles. Like, properly sparkles."
+      },
+      "wishes": [],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798635391312,
+      "report": "The Properly Sparkly Ring is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
+      "aiReport": "Jewellery news! Nova's wish for a print that PROPERLY sparkles was granted, and the island set to work on a gold ring big enough to propose to a lighthouse. Nova took 9 turns, most of them spent saying \"bigger\" to an easel. Witnesses confirm the gem was given its own weather.\n\nPip put in 3 turns at the making, apron tied tightly, after a short written apology to the printer. Asked for a comment on the sparkle, he said it was \"very shiny\" and that he was \"very indoors\". The Gull managed 2 turns, both described by the Gull as historic. He would like it known that he carried GOLD, that the snail never has, and that it would look marvellous on his mast.\n\nAlas, true glamour cannot be rushed. The day closed at 14 turns out of 30, so the ring is 47% finished and 100% talked about. Nova insists it isn't incomplete, it's \"making an entrance\". Pip calls it \"a bracket with ambitions\", which from him is practically a love poem.\n\nNext? Sources near the Library say someone in an apron has been measuring a spot for a bench, and asking everyone, very politely, to stop talking."
     }
   ],
-  "seq": 23,
+  "seq": 24,
   "growth": [
     {
       "date": "2026-12-03",

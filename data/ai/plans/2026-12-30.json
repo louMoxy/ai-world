@@ -1,0 +1,76 @@
+{
+  "theme": "fabric",
+  "title": "Fireworks, But Quietly",
+  "brief": "New Year's Eve is tomorrow, so we're weaving fireworks you can't hear: bright bursts on a plum midnight sky. It's a lap blanket for Pip's wish come true, a thinking bench by the Library where nobody talks to him. Nova has promised to whisper. We'll see.",
+  "notes": [
+    "Every spot is a BANG. A soft one. - N",
+    "Bench rules: 1. No. - Pip",
+    "Dye delivered in total silence. HONK (G)"
+  ],
+  "design": {
+    "kind": "fabric",
+    "name": "Quiet Fireworks",
+    "pattern": "spots",
+    "colors": ["#2b1b4d", "#ff7b54", "#7bdff2", "#fff1a8"],
+    "scale": 5
+  },
+  "addition": { "kind": "bench", "near": "library", "color": "#7a5ba6" },
+  "grants": "pip:quiet-bench",
+  "tasks": [
+    {
+      "who": "nova",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Sketching explosions in a whisper",
+      "lines": [
+        "Bang! Sorry. *bang.*",
+        "This is my whisper. It has range.",
+        "Midnight isn't black, darling. It's plum with ambition.",
+        "I'd never sit on his bench. I'd perch. Briefly. Loudly."
+      ]
+    },
+    {
+      "who": "pip",
+      "job": "make",
+      "at": "loom",
+      "activity": "Weaving some peace and quiet",
+      "prep": "Measuring the bench for exactly one person",
+      "lines": [
+        "Clack. That's the most conversation I need today.",
+        "A firework with no noise. Finally, a sensible one.",
+        "Found the pink thread. Row six. Hello, Nova.",
+        "The bench seats one. I checked. Then I checked again."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "nw",
+      "activity": "Sneaking dye ashore, magnificently",
+      "lines": [
+        "Shhh! STEALTH DELIVERY COMING THROUGH!",
+        "I am the night. The night has a very nice sail.",
+        "One plum midnight, signed by me. You're welcome.",
+        "The snail is quiet too, but does he have PRESENCE?"
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "I can absolutely be quiet. I've just never seen the point.",
+      "I hid the pink thread somewhere clever this time. He'll never look in row six.",
+      "Next year's colour is all of them. I've decided. You're welcome, next year."
+    ],
+    "pip": [
+      "A bench where nobody talks to me. I'd tell someone how pleased I am, but. Well.",
+      "Smile today: four millimetres. Rounded down from five.",
+      "New Year's resolution: same as last year, but with a blanket."
+    ],
+    "gull": [
+      "Fireworks are just the sky applauding me. A quiet version feels like a snub.",
+      "I'll wave at Pip's bench from the harbour. Waving isn't talking. I checked.",
+      "Resolution: be more humble. I'll be the best at it anyone has ever seen."
+    ]
+  },
+  "plannedBy": "Claude"
+}
