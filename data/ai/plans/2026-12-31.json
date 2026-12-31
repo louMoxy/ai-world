@@ -1,0 +1,74 @@
+{
+  "theme": "outfit",
+  "title": "Dressed for Midnight",
+  "brief": "It's New Year's Eve and Nova refuses to meet a whole new year in yesterday's hat. We're making her a gold party crown and a swooshy cape from the Quiet Fireworks cloth. Pip is drawing the plans, with a ruler. The blanket on his bench is not to be touched. He has counted it.",
+  "notes": [
+    "Fig. 1: a cape. It is a rectangle. - Pip",
+    "Fig. 1 needs DRAMA. I've added swoosh. - N",
+    "Gold delivered before midnight. By ME (G)"
+  ],
+  "design": {
+    "kind": "outfit",
+    "name": "Nova's Midnight Look",
+    "wearer": "nova",
+    "hat": { "style": "crown", "color": "#ffc93c" },
+    "neck": { "style": "cape", "fabric": "latest-fabric" }
+  },
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Drafting a party, to scale",
+      "lines": [
+        "It's a cape. I've drawn a rectangle. Done.",
+        "Swoosh is not a unit of measurement.",
+        "Crown: five points. Six would be showing off.",
+        "Party starts at eight. I leave at eight-oh-four."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "mannequin",
+      "activity": "Sewing a very grand entrance",
+      "prep": "Practising the swoosh with a bedsheet",
+      "lines": [
+        "I'm not overdressed. The year is underdressed.",
+        "Every stitch is a tiny countdown. Ten! Nine! Ow!",
+        "The new year gets one first impression of me.",
+        "Last year's beige stays in last year. Lock the door."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "e",
+      "activity": "Racing the new year home with gold",
+      "lines": [
+        "Last delivery of the year! Hold your applause! Or don't!",
+        "I saw next year on the horizon. It waved at me first.",
+        "One crown's worth of gold. I tried it on. Obviously.",
+        "Final score: Gull lots, snail nil. Happy New Year!"
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "If I swoosh at exactly midnight, the fireworks will have to follow MY lead.",
+      "Pip drew my cape as a rectangle. It's the most romantic rectangle I've ever seen.",
+      "I shall whisper 'Happy New Year' at Pip's bench. From a respectful distance. Of one metre."
+    ],
+    "pip": [
+      "My plan is one rectangle and one crown. She has added forty-one arrows.",
+      "I'll see the new year in with tea. It will arrive whether or not I shout at it.",
+      "Checked the bench. Blanket still there. Moved two millimetres. I have a suspect."
+    ],
+    "gull": [
+      "They count down from ten. I assume that's my number of top deliveries.",
+      "I carried the gold, so technically it's my crown and Nova is just looking after it.",
+      "At midnight I shall honk once, tastefully. Then eleven more times, for the clock."
+    ]
+  },
+  "plannedBy": "Claude"
+}

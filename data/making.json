@@ -1,103 +1,110 @@
 {
   "day": {
-    "id": "2026-12-30-24",
-    "number": 24,
-    "date": "2026-12-30",
-    "title": "Fireworks, But Quietly",
-    "brief": "New Year's Eve is tomorrow, so we're weaving fireworks you can't hear: bright bursts on a plum midnight sky. It's a lap blanket for Pip's wish come true, a thinking bench by the Library where nobody talks to him. Nova has promised to whisper. We'll see.",
+    "id": "2026-12-31-25",
+    "number": 25,
+    "date": "2026-12-31",
+    "title": "Dressed for Midnight",
+    "brief": "It's New Year's Eve and Nova refuses to meet a whole new year in yesterday's hat. We're making her a gold party crown and a swooshy cape from the Quiet Fireworks cloth. Pip is drawing the plans, with a ruler. The blanket on his bench is not to be touched. He has counted it.",
     "notes": [
-      "Every spot is a BANG. A soft one. - N",
-      "Bench rules: 1. No. - Pip",
-      "Dye delivered in total silence. HONK (G)"
+      "Fig. 1: a cape. It is a rectangle. - Pip",
+      "Fig. 1 needs DRAMA. I've added swoosh. - N",
+      "Gold delivered before midnight. By ME (G)"
     ],
     "design": {
-      "kind": "fabric",
-      "name": "Quiet Fireworks",
-      "pattern": "spots",
-      "colors": [
-        "#2b1b4d",
-        "#ff7b54",
-        "#7bdff2",
-        "#fff1a8"
-      ],
-      "scale": 5
+      "kind": "outfit",
+      "name": "Nova's Midnight Look",
+      "wearer": "nova",
+      "hat": {
+        "style": "crown",
+        "color": "#ffc93c"
+      },
+      "neck": {
+        "style": "cape",
+        "fabric": {
+          "kind": "fabric",
+          "name": "Quiet Fireworks",
+          "pattern": "spots",
+          "colors": [
+            "#2b1b4d",
+            "#ff7b54",
+            "#7bdff2",
+            "#fff1a8"
+          ],
+          "scale": 5
+        }
+      }
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Sketching explosions in a whisper",
+        "activity": "Drafting a party, to scale",
         "lines": [
-          "Bang! Sorry. *bang.*",
-          "This is my whisper. It has range.",
-          "Midnight isn't black, darling. It's plum with ambition.",
-          "I'd never sit on his bench. I'd perch. Briefly. Loudly."
+          "It's a cape. I've drawn a rectangle. Done.",
+          "Swoosh is not a unit of measurement.",
+          "Crown: five points. Six would be showing off.",
+          "Party starts at eight. I leave at eight-oh-four."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "loom",
-        "activity": "Weaving some peace and quiet",
-        "prep": "Measuring the bench for exactly one person",
+        "at": "mannequin",
+        "activity": "Sewing a very grand entrance",
+        "prep": "Practising the swoosh with a bedsheet",
         "lines": [
-          "Clack. That's the most conversation I need today.",
-          "A firework with no noise. Finally, a sensible one.",
-          "Found the pink thread. Row six. Hello, Nova.",
-          "The bench seats one. I checked. Then I checked again."
+          "I'm not overdressed. The year is underdressed.",
+          "Every stitch is a tiny countdown. Ten! Nine! Ow!",
+          "The new year gets one first impression of me.",
+          "Last year's beige stays in last year. Lock the door."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "nw",
-        "activity": "Sneaking dye ashore, magnificently",
+        "at": "e",
+        "activity": "Racing the new year home with gold",
         "lines": [
-          "Shhh! STEALTH DELIVERY COMING THROUGH!",
-          "I am the night. The night has a very nice sail.",
-          "One plum midnight, signed by me. You're welcome.",
-          "The snail is quiet too, but does he have PRESENCE?"
+          "Last delivery of the year! Hold your applause! Or don't!",
+          "I saw next year on the horizon. It waved at me first.",
+          "One crown's worth of gold. I tried it on. Obviously.",
+          "Final score: Gull lots, snail nil. Happy New Year!"
         ]
       }
     ],
-    "basedOn": null,
-    "sketcher": "Nova",
+    "basedOn": {
+      "id": "2026-12-30-24",
+      "title": "Fireworks, But Quietly"
+    },
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "I can absolutely be quiet. I've just never seen the point.",
-        "I hid the pink thread somewhere clever this time. He'll never look in row six.",
-        "Next year's colour is all of them. I've decided. You're welcome, next year."
+        "If I swoosh at exactly midnight, the fireworks will have to follow MY lead.",
+        "Pip drew my cape as a rectangle. It's the most romantic rectangle I've ever seen.",
+        "I shall whisper 'Happy New Year' at Pip's bench. From a respectful distance. Of one metre."
       ],
       "pip": [
-        "A bench where nobody talks to me. I'd tell someone how pleased I am, but. Well.",
-        "Smile today: four millimetres. Rounded down from five.",
-        "New Year's resolution: same as last year, but with a blanket."
+        "My plan is one rectangle and one crown. She has added forty-one arrows.",
+        "I'll see the new year in with tea. It will arrive whether or not I shout at it.",
+        "Checked the bench. Blanket still there. Moved two millimetres. I have a suspect."
       ],
       "gull": [
-        "Fireworks are just the sky applauding me. A quiet version feels like a snub.",
-        "I'll wave at Pip's bench from the harbour. Waving isn't talking. I checked.",
-        "Resolution: be more humble. I'll be the best at it anyone has ever seen."
+        "They count down from ten. I assume that's my number of top deliveries.",
+        "I carried the gold, so technically it's my crown and Nova is just looking after it.",
+        "At midnight I shall honk once, tastefully. Then eleven more times, for the clock."
       ]
     },
-    "addition": {
-      "kind": "bench",
-      "near": "library",
-      "color": "#7a5ba6"
-    },
-    "grants": {
-      "who": "pip",
-      "id": "quiet-bench",
-      "text": "A bench by the Library where nobody talks to me. For thinking."
-    },
+    "addition": null,
+    "grants": null,
     "wishes": [],
-    "done": 14,
+    "done": 13,
     "needed": 30,
     "credits": {
-      "nova": 9,
+      "pip": 9,
       "gull": 2,
-      "pip": 3
+      "nova": 2
     },
     "status": "active",
     "finishedAt": null,
@@ -4549,9 +4556,121 @@
       "finishedAt": 1798635391312,
       "report": "The Properly Sparkly Ring is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
       "aiReport": "Jewellery news! Nova's wish for a print that PROPERLY sparkles was granted, and the island set to work on a gold ring big enough to propose to a lighthouse. Nova took 9 turns, most of them spent saying \"bigger\" to an easel. Witnesses confirm the gem was given its own weather.\n\nPip put in 3 turns at the making, apron tied tightly, after a short written apology to the printer. Asked for a comment on the sparkle, he said it was \"very shiny\" and that he was \"very indoors\". The Gull managed 2 turns, both described by the Gull as historic. He would like it known that he carried GOLD, that the snail never has, and that it would look marvellous on his mast.\n\nAlas, true glamour cannot be rushed. The day closed at 14 turns out of 30, so the ring is 47% finished and 100% talked about. Nova insists it isn't incomplete, it's \"making an entrance\". Pip calls it \"a bracket with ambitions\", which from him is practically a love poem.\n\nNext? Sources near the Library say someone in an apron has been measuring a spot for a bench, and asking everyone, very politely, to stop talking."
+    },
+    {
+      "id": "2026-12-30-24",
+      "number": 24,
+      "date": "2026-12-30",
+      "title": "Fireworks, But Quietly",
+      "brief": "New Year's Eve is tomorrow, so we're weaving fireworks you can't hear: bright bursts on a plum midnight sky. It's a lap blanket for Pip's wish come true, a thinking bench by the Library where nobody talks to him. Nova has promised to whisper. We'll see.",
+      "notes": [
+        "Every spot is a BANG. A soft one. - N",
+        "Bench rules: 1. No. - Pip",
+        "Dye delivered in total silence. HONK (G)"
+      ],
+      "design": {
+        "kind": "fabric",
+        "name": "Quiet Fireworks",
+        "pattern": "spots",
+        "colors": [
+          "#2b1b4d",
+          "#ff7b54",
+          "#7bdff2",
+          "#fff1a8"
+        ],
+        "scale": 5
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Sketching explosions in a whisper",
+          "lines": [
+            "Bang! Sorry. *bang.*",
+            "This is my whisper. It has range.",
+            "Midnight isn't black, darling. It's plum with ambition.",
+            "I'd never sit on his bench. I'd perch. Briefly. Loudly."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "loom",
+          "activity": "Weaving some peace and quiet",
+          "prep": "Measuring the bench for exactly one person",
+          "lines": [
+            "Clack. That's the most conversation I need today.",
+            "A firework with no noise. Finally, a sensible one.",
+            "Found the pink thread. Row six. Hello, Nova.",
+            "The bench seats one. I checked. Then I checked again."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "nw",
+          "activity": "Sneaking dye ashore, magnificently",
+          "lines": [
+            "Shhh! STEALTH DELIVERY COMING THROUGH!",
+            "I am the night. The night has a very nice sail.",
+            "One plum midnight, signed by me. You're welcome.",
+            "The snail is quiet too, but does he have PRESENCE?"
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "I can absolutely be quiet. I've just never seen the point.",
+          "I hid the pink thread somewhere clever this time. He'll never look in row six.",
+          "Next year's colour is all of them. I've decided. You're welcome, next year."
+        ],
+        "pip": [
+          "A bench where nobody talks to me. I'd tell someone how pleased I am, but. Well.",
+          "Smile today: four millimetres. Rounded down from five.",
+          "New Year's resolution: same as last year, but with a blanket."
+        ],
+        "gull": [
+          "Fireworks are just the sky applauding me. A quiet version feels like a snub.",
+          "I'll wave at Pip's bench from the harbour. Waving isn't talking. I checked.",
+          "Resolution: be more humble. I'll be the best at it anyone has ever seen."
+        ]
+      },
+      "addition": {
+        "kind": "bench",
+        "near": "library",
+        "color": "#7a5ba6"
+      },
+      "grants": {
+        "who": "pip",
+        "id": "quiet-bench",
+        "text": "A bench by the Library where nobody talks to me. For thinking."
+      },
+      "wishes": [
+        {
+          "who": "nova",
+          "id": "gallery-flowers",
+          "text": "Flowers round the Gallery. Lots. Yesterday, ideally.",
+          "suggest": "addition: flowers near gallery"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798719772390,
+      "report": "Fireworks, But Quietly is finished! Nova drew the plans, Pip did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
+      "aiReport": "Hush, everyone. No, properly. Pip's wish for a thinking bench by the Library has been granted, and it comes with a lap blanket: Quiet Fireworks, all bright bursts on a plum midnight sky. It is finished, it is gorgeous, and it is the only firework ever to pass a noise inspection.\n\nNova took 13 turns, sketching explosions and then helping at the loom, all in what she calls a whisper. It has range. Pip put in 11 turns of steady clacking and found her secret pink thread in row six. He left it in. When asked why, he said unpicking it would \"cause a conversation\".\n\nThe Gull made 6 stealth deliveries, each announced from some distance away as a STEALTH DELIVERY. He has since asked whether the bench might like a small plaque about who brought the dye. The bench, in keeping with its rules, did not reply.\n\nPip was last seen sitting in perfect silence, smiling a reported four millimetres. But with New Year's Eve here and a fine plum cloth now in the Gallery, somebody fabulous has been spotted holding a corner of it up to the light and practising her swoosh. Guard your blanket, Pip."
     }
   ],
-  "seq": 24,
+  "seq": 25,
   "growth": [
     {
       "date": "2026-12-03",
