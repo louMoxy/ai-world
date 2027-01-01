@@ -1,110 +1,524 @@
 {
   "day": {
-    "id": "2026-12-31-25",
-    "number": 25,
-    "date": "2026-12-31",
-    "title": "Dressed for Midnight",
-    "brief": "It's New Year's Eve and Nova refuses to meet a whole new year in yesterday's hat. We're making her a gold party crown and a swooshy cape from the Quiet Fireworks cloth. Pip is drawing the plans, with a ruler. The blanket on his bench is not to be touched. He has counted it.",
+    "id": "2027-01-01-26",
+    "number": 26,
+    "date": "2027-01-01",
+    "title": "A Place for Every Spanner",
+    "brief": "New year, new tidiness: Pip's wish for a tool rack is granted! Three spanners in size order, one hammer, four labels, zero nonsense. Nova did the sketch, so one spanner is pink and the hammer has googly eyes. Pip has noticed. Pip is choosing his battles.",
     "notes": [
-      "Fig. 1: a cape. It is a rectangle. - Pip",
-      "Fig. 1 needs DRAMA. I've added swoosh. - N",
-      "Gold delivered before midnight. By ME (G)"
+      "Spanners: big, medium, small. In THAT order. - Pip",
+      "The hammer can see you now. You're welcome. - N",
+      "Delivered by Gull. Where is MY label? (G)"
     ],
     "design": {
-      "kind": "outfit",
-      "name": "Nova's Midnight Look",
-      "wearer": "nova",
-      "hat": {
-        "style": "crown",
-        "color": "#ffc93c"
-      },
-      "neck": {
-        "style": "cape",
-        "fabric": {
-          "kind": "fabric",
-          "name": "Quiet Fireworks",
-          "pattern": "spots",
-          "colors": [
-            "#2b1b4d",
-            "#ff7b54",
-            "#7bdff2",
-            "#fff1a8"
+      "kind": "print",
+      "name": "A Place for Every Spanner",
+      "parts": [
+        {
+          "shape": "box",
+          "at": [
+            0,
+            0.06,
+            0
           ],
-          "scale": 5
+          "color": "#293241",
+          "size": [
+            2.1,
+            0.12,
+            0.9
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0,
+            0.97,
+            0
+          ],
+          "color": "#3d5a80",
+          "size": [
+            2,
+            1.72,
+            0.1
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0,
+            1.87,
+            0
+          ],
+          "color": "#ffd166",
+          "size": [
+            2.1,
+            0.1,
+            0.22
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            -0.75,
+            1.5,
+            0.15
+          ],
+          "color": "#e0e1dd",
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "radius": 0.04,
+          "height": 0.24
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.75,
+            0.36,
+            0.07
+          ],
+          "color": "#f1faee",
+          "size": [
+            0.36,
+            0.15,
+            0.05
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            -0.25,
+            1.5,
+            0.15
+          ],
+          "color": "#e0e1dd",
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "radius": 0.04,
+          "height": 0.24
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.25,
+            0.36,
+            0.07
+          ],
+          "color": "#f1faee",
+          "size": [
+            0.36,
+            0.15,
+            0.05
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.25,
+            1.5,
+            0.15
+          ],
+          "color": "#e0e1dd",
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "radius": 0.04,
+          "height": 0.24
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.25,
+            0.36,
+            0.07
+          ],
+          "color": "#f1faee",
+          "size": [
+            0.36,
+            0.15,
+            0.05
+          ]
+        },
+        {
+          "shape": "cylinder",
+          "at": [
+            0.75,
+            1.5,
+            0.15
+          ],
+          "color": "#e0e1dd",
+          "rot": [
+            90,
+            0,
+            0
+          ],
+          "radius": 0.04,
+          "height": 0.24
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.75,
+            0.36,
+            0.07
+          ],
+          "color": "#f1faee",
+          "size": [
+            0.36,
+            0.15,
+            0.05
+          ]
+        },
+        {
+          "shape": "torus",
+          "at": [
+            -0.75,
+            1.47,
+            0.13
+          ],
+          "color": "#ffd166",
+          "radius": 0.11,
+          "tube": 0.04
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.75,
+            1.11,
+            0.13
+          ],
+          "color": "#ffd166",
+          "size": [
+            0.1,
+            0.5,
+            0.07
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.75,
+            0.84,
+            0.13
+          ],
+          "color": "#ffd166",
+          "size": [
+            0.26,
+            0.1,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.84,
+            0.74,
+            0.13
+          ],
+          "color": "#ffd166",
+          "size": [
+            0.08,
+            0.14,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.66,
+            0.74,
+            0.13
+          ],
+          "color": "#ffd166",
+          "size": [
+            0.08,
+            0.14,
+            0.08
+          ]
+        },
+        {
+          "shape": "torus",
+          "at": [
+            -0.25,
+            1.47,
+            0.13
+          ],
+          "color": "#ff4f8b",
+          "radius": 0.11,
+          "tube": 0.04
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.25,
+            1.17,
+            0.13
+          ],
+          "color": "#ff4f8b",
+          "size": [
+            0.1,
+            0.38,
+            0.07
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.25,
+            0.96,
+            0.13
+          ],
+          "color": "#ff4f8b",
+          "size": [
+            0.26,
+            0.1,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.34,
+            0.86,
+            0.13
+          ],
+          "color": "#ff4f8b",
+          "size": [
+            0.08,
+            0.14,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            -0.16,
+            0.86,
+            0.13
+          ],
+          "color": "#ff4f8b",
+          "size": [
+            0.08,
+            0.14,
+            0.08
+          ]
+        },
+        {
+          "shape": "torus",
+          "at": [
+            0.25,
+            1.47,
+            0.13
+          ],
+          "color": "#2a9d8f",
+          "radius": 0.11,
+          "tube": 0.04
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.25,
+            1.225,
+            0.13
+          ],
+          "color": "#2a9d8f",
+          "size": [
+            0.1,
+            0.27,
+            0.07
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.25,
+            1.07,
+            0.13
+          ],
+          "color": "#2a9d8f",
+          "size": [
+            0.26,
+            0.1,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.16,
+            0.97,
+            0.13
+          ],
+          "color": "#2a9d8f",
+          "size": [
+            0.08,
+            0.14,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.34,
+            0.97,
+            0.13
+          ],
+          "color": "#2a9d8f",
+          "size": [
+            0.08,
+            0.14,
+            0.08
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.75,
+            1.5,
+            0.14
+          ],
+          "color": "#e63946",
+          "size": [
+            0.42,
+            0.2,
+            0.16
+          ]
+        },
+        {
+          "shape": "box",
+          "at": [
+            0.75,
+            1.06,
+            0.14
+          ],
+          "color": "#e0a458",
+          "size": [
+            0.09,
+            0.72,
+            0.08
+          ]
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.64,
+            1.54,
+            0.23
+          ],
+          "color": "#ffffff",
+          "radius": 0.07
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.64,
+            1.53,
+            0.295
+          ],
+          "color": "#1d1d1d",
+          "radius": 0.03
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.86,
+            1.54,
+            0.23
+          ],
+          "color": "#ffffff",
+          "radius": 0.07
+        },
+        {
+          "shape": "sphere",
+          "at": [
+            0.86,
+            1.53,
+            0.295
+          ],
+          "color": "#1d1d1d",
+          "radius": 0.03
         }
-      }
+      ]
     },
     "tasks": [
       {
-        "who": "pip",
+        "who": "nova",
         "job": "sketch",
         "at": "easel",
-        "activity": "Drafting a party, to scale",
+        "activity": "Making tidiness look fabulous",
         "lines": [
-          "It's a cape. I've drawn a rectangle. Done.",
-          "Swoosh is not a unit of measurement.",
-          "Crown: five points. Six would be showing off.",
-          "Party starts at eight. I leave at eight-oh-four."
+          "It's a red carpet, but for spanners.",
+          "Pip said grey. I heard pink. Acoustics!",
+          "The hammer looked lonely, so I gave it a face.",
+          "My resolution? More. Just generally more."
         ]
       },
       {
-        "who": "nova",
+        "who": "pip",
         "job": "make",
-        "at": "mannequin",
-        "activity": "Sewing a very grand entrance",
-        "prep": "Practising the swoosh with a bedsheet",
+        "at": "printer",
+        "activity": "Printing order out of chaos",
+        "prep": "Putting the spanners in size order. Again.",
         "lines": [
-          "I'm not overdressed. The year is underdressed.",
-          "Every stitch is a tiny countdown. Ten! Nine! Ow!",
-          "The new year gets one first impression of me.",
-          "Last year's beige stays in last year. Lock the door."
+          "Every spanner in its place. I may need a moment.",
+          "The hammer is looking at me.",
+          "Labelled. Even the label drawer has a label.",
+          "Smile measured at five millimetres. Rounding down."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "e",
-        "activity": "Racing the new year home with gold",
+        "at": "sw",
+        "activity": "First delivery of the year. Historic.",
         "lines": [
-          "Last delivery of the year! Hold your applause! Or don't!",
-          "I saw next year on the horizon. It waved at me first.",
-          "One crown's worth of gold. I tried it on. Obviously.",
-          "Final score: Gull lots, snail nil. Happy New Year!"
+          "First cargo of the year! Somebody write that down!",
+          "New year, same magnificent boat.",
+          "The snail is still on last year's delivery.",
+          "Is there a hook for me? I'd look superb on a hook."
         ]
       }
     ],
-    "basedOn": {
-      "id": "2026-12-30-24",
-      "title": "Fireworks, But Quietly"
-    },
-    "sketcher": "Pip",
+    "basedOn": null,
+    "sketcher": "Nova",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "If I swoosh at exactly midnight, the fireworks will have to follow MY lead.",
-        "Pip drew my cape as a rectangle. It's the most romantic rectangle I've ever seen.",
-        "I shall whisper 'Happy New Year' at Pip's bench. From a respectful distance. Of one metre."
+        "Pip has waited twelve days for this rack. I'd have staged a musical by day two.",
+        "A pink spanner tightens things exactly the same, but with flair.",
+        "If I borrow the hammer, its googly eyes will tell him. I've designed my own downfall."
       ],
       "pip": [
-        "My plan is one rectangle and one crown. She has added forty-one arrows.",
-        "I'll see the new year in with tea. It will arrive whether or not I shout at it.",
-        "Checked the bench. Blanket still there. Moved two millimetres. I have a suspect."
+        "Four hooks, four labels, four tools. I've checked the arithmetic twice, for pleasure.",
+        "The pink one is the medium one. I can live with that. It is correctly sized.",
+        "I've written to the printer to wish it a happy new year and an unclogged nozzle."
       ],
       "gull": [
-        "They count down from ten. I assume that's my number of top deliveries.",
-        "I carried the gold, so technically it's my crown and Nova is just looking after it.",
-        "At midnight I shall honk once, tastefully. Then eleven more times, for the clock."
+        "No rack without filament, no filament without ME. That's just engineering.",
+        "My new year's resolution is to be more humble than anyone has ever been.",
+        "Pip labels his tools. I sign my parcels. We're basically the same genius."
       ]
     },
     "addition": null,
-    "grants": null,
+    "grants": {
+      "who": "pip",
+      "id": "tool-rack",
+      "text": "A tool rack. Every spanner in its place. Labelled. I can dream."
+    },
     "wishes": [],
-    "done": 13,
+    "done": 16,
     "needed": 30,
     "credits": {
-      "pip": 9,
-      "gull": 2,
-      "nova": 2
+      "nova": 10,
+      "gull": 3,
+      "pip": 3
     },
     "status": "active",
     "finishedAt": null,
@@ -4668,9 +5082,128 @@
       "finishedAt": 1798719772390,
       "report": "Fireworks, But Quietly is finished! Nova drew the plans, Pip did the weaving. The ships made 6 deliveries. The cloth hangs in the Gallery, ready for a future outfit.",
       "aiReport": "Hush, everyone. No, properly. Pip's wish for a thinking bench by the Library has been granted, and it comes with a lap blanket: Quiet Fireworks, all bright bursts on a plum midnight sky. It is finished, it is gorgeous, and it is the only firework ever to pass a noise inspection.\n\nNova took 13 turns, sketching explosions and then helping at the loom, all in what she calls a whisper. It has range. Pip put in 11 turns of steady clacking and found her secret pink thread in row six. He left it in. When asked why, he said unpicking it would \"cause a conversation\".\n\nThe Gull made 6 stealth deliveries, each announced from some distance away as a STEALTH DELIVERY. He has since asked whether the bench might like a small plaque about who brought the dye. The bench, in keeping with its rules, did not reply.\n\nPip was last seen sitting in perfect silence, smiling a reported four millimetres. But with New Year's Eve here and a fine plum cloth now in the Gallery, somebody fabulous has been spotted holding a corner of it up to the light and practising her swoosh. Guard your blanket, Pip."
+    },
+    {
+      "id": "2026-12-31-25",
+      "number": 25,
+      "date": "2026-12-31",
+      "title": "Dressed for Midnight",
+      "brief": "It's New Year's Eve and Nova refuses to meet a whole new year in yesterday's hat. We're making her a gold party crown and a swooshy cape from the Quiet Fireworks cloth. Pip is drawing the plans, with a ruler. The blanket on his bench is not to be touched. He has counted it.",
+      "notes": [
+        "Fig. 1: a cape. It is a rectangle. - Pip",
+        "Fig. 1 needs DRAMA. I've added swoosh. - N",
+        "Gold delivered before midnight. By ME (G)"
+      ],
+      "design": {
+        "kind": "outfit",
+        "name": "Nova's Midnight Look",
+        "wearer": "nova",
+        "hat": {
+          "style": "crown",
+          "color": "#ffc93c"
+        },
+        "neck": {
+          "style": "cape",
+          "fabric": {
+            "kind": "fabric",
+            "name": "Quiet Fireworks",
+            "pattern": "spots",
+            "colors": [
+              "#2b1b4d",
+              "#ff7b54",
+              "#7bdff2",
+              "#fff1a8"
+            ],
+            "scale": 5
+          }
+        }
+      },
+      "tasks": [
+        {
+          "who": "pip",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Drafting a party, to scale",
+          "lines": [
+            "It's a cape. I've drawn a rectangle. Done.",
+            "Swoosh is not a unit of measurement.",
+            "Crown: five points. Six would be showing off.",
+            "Party starts at eight. I leave at eight-oh-four."
+          ]
+        },
+        {
+          "who": "nova",
+          "job": "make",
+          "at": "mannequin",
+          "activity": "Sewing a very grand entrance",
+          "prep": "Practising the swoosh with a bedsheet",
+          "lines": [
+            "I'm not overdressed. The year is underdressed.",
+            "Every stitch is a tiny countdown. Ten! Nine! Ow!",
+            "The new year gets one first impression of me.",
+            "Last year's beige stays in last year. Lock the door."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "e",
+          "activity": "Racing the new year home with gold",
+          "lines": [
+            "Last delivery of the year! Hold your applause! Or don't!",
+            "I saw next year on the horizon. It waved at me first.",
+            "One crown's worth of gold. I tried it on. Obviously.",
+            "Final score: Gull lots, snail nil. Happy New Year!"
+          ]
+        }
+      ],
+      "basedOn": {
+        "id": "2026-12-30-24",
+        "title": "Fireworks, But Quietly"
+      },
+      "sketcher": "Pip",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "If I swoosh at exactly midnight, the fireworks will have to follow MY lead.",
+          "Pip drew my cape as a rectangle. It's the most romantic rectangle I've ever seen.",
+          "I shall whisper 'Happy New Year' at Pip's bench. From a respectful distance. Of one metre."
+        ],
+        "pip": [
+          "My plan is one rectangle and one crown. She has added forty-one arrows.",
+          "I'll see the new year in with tea. It will arrive whether or not I shout at it.",
+          "Checked the bench. Blanket still there. Moved two millimetres. I have a suspect."
+        ],
+        "gull": [
+          "They count down from ten. I assume that's my number of top deliveries.",
+          "I carried the gold, so technically it's my crown and Nova is just looking after it.",
+          "At midnight I shall honk once, tastefully. Then eleven more times, for the clock."
+        ]
+      },
+      "addition": null,
+      "grants": null,
+      "wishes": [
+        {
+          "who": "pip",
+          "id": "mark-three",
+          "text": "I could make Dressed for Midnight better. Mark III. Hear me out.",
+          "suggest": "a print that improves the latest print (basedOn latest-print)"
+        }
+      ],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "pip": 13,
+        "gull": 6,
+        "nova": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798809768675,
+      "report": "Dressed for Midnight is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Nova is wearing it around the island.",
+      "aiReport": "The new year arrived on time and was immediately outdressed. Nova's Midnight Look is finished: a gold party crown and a swooshing cape of Quiet Fireworks cloth. She is wearing it around the island, including to places that are not parties.\n\nPip put in 13 turns, drafting a cape (a rectangle) and a crown (five points, because six would be showing off), then helping with the sewing. Nova took 11 turns, stitching in a countdown that kept restarting whenever she found the pin. The Gull made 6 deliveries, declared the last one \"the finale\", and maintains the crown is his and merely on loan.\n\nSharp-eyed readers will ask about the blanket on Pip's bench. It is safe. It has been counted. There is still only one of it.\n\nPip also made a wish: to make Dressed for Midnight better. \"Mark III,\" he said. \"Hear me out.\" Nobody is sure what happened to Mark II, and Nova is still recovering from the word \"better\". Meanwhile, an older wish of his has been waiting politely since before Christmas, and someone has been seen sorting spanners by size with a hopeful look. Four millimetres hopeful, at least."
     }
   ],
-  "seq": 25,
+  "seq": 26,
   "growth": [
     {
       "date": "2026-12-03",
