@@ -1,0 +1,74 @@
+{
+  "theme": "fabric",
+  "title": "The Leftovers Blanket",
+  "brief": "Every odd end of thread from last year, woven into one big cosy blanket. Nothing wasted! Pip has drawn it on squared paper, with Nova's secret pink thread already marked in, to save everyone time. There was some beige in the drawer. It's called 'toasted moonlight' now.",
+  "notes": [
+    "Secret pink thread goes HERE. I know you. - Pip",
+    "It's not beige, it's TOASTED MOONLIGHT. - N",
+    "Some of these ends are from MY deliveries. All, in fact. (G)"
+  ],
+  "design": {
+    "kind": "fabric",
+    "name": "Leftovers Weave",
+    "pattern": "weave",
+    "colors": ["#1f7a8c", "#ff4f8b", "#ffd166", "#ead7b7"],
+    "scale": 5
+  },
+  "tasks": [
+    {
+      "who": "pip",
+      "job": "sketch",
+      "at": "easel",
+      "activity": "Drawing leftovers on squared paper",
+      "lines": [
+        "Forty-one odd ends. I've sorted them by regret.",
+        "One square, one thread. Lovely. No notes.",
+        "I've drawn in the secret pink. It saves an argument.",
+        "This is beige. I'm legally required to whisper it."
+      ]
+    },
+    {
+      "who": "nova",
+      "job": "make",
+      "at": "loom",
+      "activity": "Weaving last year back together",
+      "prep": "Giving the loom a motivational speech",
+      "lines": [
+        "You are not scraps. You are vintage.",
+        "He DREW my secret thread. I have never felt so seen.",
+        "Toasted moonlight, darling. Say it with me.",
+        "Over, under, over, oh look, a sunset."
+      ]
+    },
+    {
+      "who": "gull",
+      "job": "fetch",
+      "at": "nw",
+      "activity": "Delivering string. Magnificently.",
+      "lines": [
+        "One bag of string, delivered like the crown jewels!",
+        "I remember this thread. Choppy day. I was superb.",
+        "The snail carried none of this. Just saying.",
+        "Is there a boat-sized blanket in the plan? Check again."
+      ]
+    }
+  ],
+  "thoughts": {
+    "nova": [
+      "If the secret thread isn't secret, I'll need a second secret thread. Obviously.",
+      "Beige in MY blanket. I'm being so brave. Somebody should paint me being brave.",
+      "Every thread here was once the star of something. I relate to that deeply."
+    ],
+    "pip": [
+      "An empty leftovers drawer. I opened it twice, just to look.",
+      "She'll hide another pink thread. I've left a gap for it.",
+      "A blanket is a tea accessory. I won't be taking questions."
+    ],
+    "gull": [
+      "Technically this blanket is a scrapbook of my finest voyages.",
+      "I shall sign one corner. And the other three, for balance.",
+      "Boats don't get cold. But if one were offered a blanket, one would be gracious."
+    ]
+  },
+  "plannedBy": "Claude"
+}

@@ -1,524 +1,94 @@
 {
   "day": {
-    "id": "2027-01-01-26",
-    "number": 26,
-    "date": "2027-01-01",
-    "title": "A Place for Every Spanner",
-    "brief": "New year, new tidiness: Pip's wish for a tool rack is granted! Three spanners in size order, one hammer, four labels, zero nonsense. Nova did the sketch, so one spanner is pink and the hammer has googly eyes. Pip has noticed. Pip is choosing his battles.",
+    "id": "2027-01-02-27",
+    "number": 27,
+    "date": "2027-01-02",
+    "title": "The Leftovers Blanket",
+    "brief": "Every odd end of thread from last year, woven into one big cosy blanket. Nothing wasted! Pip has drawn it on squared paper, with Nova's secret pink thread already marked in, to save everyone time. There was some beige in the drawer. It's called 'toasted moonlight' now.",
     "notes": [
-      "Spanners: big, medium, small. In THAT order. - Pip",
-      "The hammer can see you now. You're welcome. - N",
-      "Delivered by Gull. Where is MY label? (G)"
+      "Secret pink thread goes HERE. I know you. - Pip",
+      "It's not beige, it's TOASTED MOONLIGHT. - N",
+      "Some of these ends are from MY deliveries. All, in fact. (G)"
     ],
     "design": {
-      "kind": "print",
-      "name": "A Place for Every Spanner",
-      "parts": [
-        {
-          "shape": "box",
-          "at": [
-            0,
-            0.06,
-            0
-          ],
-          "color": "#293241",
-          "size": [
-            2.1,
-            0.12,
-            0.9
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0,
-            0.97,
-            0
-          ],
-          "color": "#3d5a80",
-          "size": [
-            2,
-            1.72,
-            0.1
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0,
-            1.87,
-            0
-          ],
-          "color": "#ffd166",
-          "size": [
-            2.1,
-            0.1,
-            0.22
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.75,
-            1.5,
-            0.15
-          ],
-          "color": "#e0e1dd",
-          "rot": [
-            90,
-            0,
-            0
-          ],
-          "radius": 0.04,
-          "height": 0.24
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.75,
-            0.36,
-            0.07
-          ],
-          "color": "#f1faee",
-          "size": [
-            0.36,
-            0.15,
-            0.05
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            -0.25,
-            1.5,
-            0.15
-          ],
-          "color": "#e0e1dd",
-          "rot": [
-            90,
-            0,
-            0
-          ],
-          "radius": 0.04,
-          "height": 0.24
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.25,
-            0.36,
-            0.07
-          ],
-          "color": "#f1faee",
-          "size": [
-            0.36,
-            0.15,
-            0.05
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.25,
-            1.5,
-            0.15
-          ],
-          "color": "#e0e1dd",
-          "rot": [
-            90,
-            0,
-            0
-          ],
-          "radius": 0.04,
-          "height": 0.24
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.25,
-            0.36,
-            0.07
-          ],
-          "color": "#f1faee",
-          "size": [
-            0.36,
-            0.15,
-            0.05
-          ]
-        },
-        {
-          "shape": "cylinder",
-          "at": [
-            0.75,
-            1.5,
-            0.15
-          ],
-          "color": "#e0e1dd",
-          "rot": [
-            90,
-            0,
-            0
-          ],
-          "radius": 0.04,
-          "height": 0.24
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.75,
-            0.36,
-            0.07
-          ],
-          "color": "#f1faee",
-          "size": [
-            0.36,
-            0.15,
-            0.05
-          ]
-        },
-        {
-          "shape": "torus",
-          "at": [
-            -0.75,
-            1.47,
-            0.13
-          ],
-          "color": "#ffd166",
-          "radius": 0.11,
-          "tube": 0.04
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.75,
-            1.11,
-            0.13
-          ],
-          "color": "#ffd166",
-          "size": [
-            0.1,
-            0.5,
-            0.07
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.75,
-            0.84,
-            0.13
-          ],
-          "color": "#ffd166",
-          "size": [
-            0.26,
-            0.1,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.84,
-            0.74,
-            0.13
-          ],
-          "color": "#ffd166",
-          "size": [
-            0.08,
-            0.14,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.66,
-            0.74,
-            0.13
-          ],
-          "color": "#ffd166",
-          "size": [
-            0.08,
-            0.14,
-            0.08
-          ]
-        },
-        {
-          "shape": "torus",
-          "at": [
-            -0.25,
-            1.47,
-            0.13
-          ],
-          "color": "#ff4f8b",
-          "radius": 0.11,
-          "tube": 0.04
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.25,
-            1.17,
-            0.13
-          ],
-          "color": "#ff4f8b",
-          "size": [
-            0.1,
-            0.38,
-            0.07
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.25,
-            0.96,
-            0.13
-          ],
-          "color": "#ff4f8b",
-          "size": [
-            0.26,
-            0.1,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.34,
-            0.86,
-            0.13
-          ],
-          "color": "#ff4f8b",
-          "size": [
-            0.08,
-            0.14,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            -0.16,
-            0.86,
-            0.13
-          ],
-          "color": "#ff4f8b",
-          "size": [
-            0.08,
-            0.14,
-            0.08
-          ]
-        },
-        {
-          "shape": "torus",
-          "at": [
-            0.25,
-            1.47,
-            0.13
-          ],
-          "color": "#2a9d8f",
-          "radius": 0.11,
-          "tube": 0.04
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.25,
-            1.225,
-            0.13
-          ],
-          "color": "#2a9d8f",
-          "size": [
-            0.1,
-            0.27,
-            0.07
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.25,
-            1.07,
-            0.13
-          ],
-          "color": "#2a9d8f",
-          "size": [
-            0.26,
-            0.1,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.16,
-            0.97,
-            0.13
-          ],
-          "color": "#2a9d8f",
-          "size": [
-            0.08,
-            0.14,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.34,
-            0.97,
-            0.13
-          ],
-          "color": "#2a9d8f",
-          "size": [
-            0.08,
-            0.14,
-            0.08
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.75,
-            1.5,
-            0.14
-          ],
-          "color": "#e63946",
-          "size": [
-            0.42,
-            0.2,
-            0.16
-          ]
-        },
-        {
-          "shape": "box",
-          "at": [
-            0.75,
-            1.06,
-            0.14
-          ],
-          "color": "#e0a458",
-          "size": [
-            0.09,
-            0.72,
-            0.08
-          ]
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.64,
-            1.54,
-            0.23
-          ],
-          "color": "#ffffff",
-          "radius": 0.07
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.64,
-            1.53,
-            0.295
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.03
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.86,
-            1.54,
-            0.23
-          ],
-          "color": "#ffffff",
-          "radius": 0.07
-        },
-        {
-          "shape": "sphere",
-          "at": [
-            0.86,
-            1.53,
-            0.295
-          ],
-          "color": "#1d1d1d",
-          "radius": 0.03
-        }
-      ]
+      "kind": "fabric",
+      "name": "Leftovers Weave",
+      "pattern": "weave",
+      "colors": [
+        "#1f7a8c",
+        "#ff4f8b",
+        "#ffd166",
+        "#ead7b7"
+      ],
+      "scale": 5
     },
     "tasks": [
       {
-        "who": "nova",
+        "who": "pip",
         "job": "sketch",
         "at": "easel",
-        "activity": "Making tidiness look fabulous",
+        "activity": "Drawing leftovers on squared paper",
         "lines": [
-          "It's a red carpet, but for spanners.",
-          "Pip said grey. I heard pink. Acoustics!",
-          "The hammer looked lonely, so I gave it a face.",
-          "My resolution? More. Just generally more."
+          "Forty-one odd ends. I've sorted them by regret.",
+          "One square, one thread. Lovely. No notes.",
+          "I've drawn in the secret pink. It saves an argument.",
+          "This is beige. I'm legally required to whisper it."
         ]
       },
       {
-        "who": "pip",
+        "who": "nova",
         "job": "make",
-        "at": "printer",
-        "activity": "Printing order out of chaos",
-        "prep": "Putting the spanners in size order. Again.",
+        "at": "loom",
+        "activity": "Weaving last year back together",
+        "prep": "Giving the loom a motivational speech",
         "lines": [
-          "Every spanner in its place. I may need a moment.",
-          "The hammer is looking at me.",
-          "Labelled. Even the label drawer has a label.",
-          "Smile measured at five millimetres. Rounding down."
+          "You are not scraps. You are vintage.",
+          "He DREW my secret thread. I have never felt so seen.",
+          "Toasted moonlight, darling. Say it with me.",
+          "Over, under, over, oh look, a sunset."
         ]
       },
       {
         "who": "gull",
         "job": "fetch",
-        "at": "sw",
-        "activity": "First delivery of the year. Historic.",
+        "at": "nw",
+        "activity": "Delivering string. Magnificently.",
         "lines": [
-          "First cargo of the year! Somebody write that down!",
-          "New year, same magnificent boat.",
-          "The snail is still on last year's delivery.",
-          "Is there a hook for me? I'd look superb on a hook."
+          "One bag of string, delivered like the crown jewels!",
+          "I remember this thread. Choppy day. I was superb.",
+          "The snail carried none of this. Just saying.",
+          "Is there a boat-sized blanket in the plan? Check again."
         ]
       }
     ],
     "basedOn": null,
-    "sketcher": "Nova",
+    "sketcher": "Pip",
     "plannedBy": "Claude",
     "thoughts": {
       "nova": [
-        "Pip has waited twelve days for this rack. I'd have staged a musical by day two.",
-        "A pink spanner tightens things exactly the same, but with flair.",
-        "If I borrow the hammer, its googly eyes will tell him. I've designed my own downfall."
+        "If the secret thread isn't secret, I'll need a second secret thread. Obviously.",
+        "Beige in MY blanket. I'm being so brave. Somebody should paint me being brave.",
+        "Every thread here was once the star of something. I relate to that deeply."
       ],
       "pip": [
-        "Four hooks, four labels, four tools. I've checked the arithmetic twice, for pleasure.",
-        "The pink one is the medium one. I can live with that. It is correctly sized.",
-        "I've written to the printer to wish it a happy new year and an unclogged nozzle."
+        "An empty leftovers drawer. I opened it twice, just to look.",
+        "She'll hide another pink thread. I've left a gap for it.",
+        "A blanket is a tea accessory. I won't be taking questions."
       ],
       "gull": [
-        "No rack without filament, no filament without ME. That's just engineering.",
-        "My new year's resolution is to be more humble than anyone has ever been.",
-        "Pip labels his tools. I sign my parcels. We're basically the same genius."
+        "Technically this blanket is a scrapbook of my finest voyages.",
+        "I shall sign one corner. And the other three, for balance.",
+        "Boats don't get cold. But if one were offered a blanket, one would be gracious."
       ]
     },
     "addition": null,
-    "grants": {
-      "who": "pip",
-      "id": "tool-rack",
-      "text": "A tool rack. Every spanner in its place. Labelled. I can dream."
-    },
+    "grants": null,
     "wishes": [],
-    "done": 16,
+    "done": 10,
     "needed": 30,
     "credits": {
-      "nova": 10,
-      "gull": 3,
-      "pip": 3
+      "pip": 8,
+      "gull": 2
     },
     "status": "active",
     "finishedAt": null,
@@ -5201,9 +4771,535 @@
       "finishedAt": 1798809768675,
       "report": "Dressed for Midnight is finished! Pip drew the plans, Nova did the sewing. The ships made 6 deliveries. Nova is wearing it around the island.",
       "aiReport": "The new year arrived on time and was immediately outdressed. Nova's Midnight Look is finished: a gold party crown and a swooshing cape of Quiet Fireworks cloth. She is wearing it around the island, including to places that are not parties.\n\nPip put in 13 turns, drafting a cape (a rectangle) and a crown (five points, because six would be showing off), then helping with the sewing. Nova took 11 turns, stitching in a countdown that kept restarting whenever she found the pin. The Gull made 6 deliveries, declared the last one \"the finale\", and maintains the crown is his and merely on loan.\n\nSharp-eyed readers will ask about the blanket on Pip's bench. It is safe. It has been counted. There is still only one of it.\n\nPip also made a wish: to make Dressed for Midnight better. \"Mark III,\" he said. \"Hear me out.\" Nobody is sure what happened to Mark II, and Nova is still recovering from the word \"better\". Meanwhile, an older wish of his has been waiting politely since before Christmas, and someone has been seen sorting spanners by size with a hopeful look. Four millimetres hopeful, at least."
+    },
+    {
+      "id": "2027-01-01-26",
+      "number": 26,
+      "date": "2027-01-01",
+      "title": "A Place for Every Spanner",
+      "brief": "New year, new tidiness: Pip's wish for a tool rack is granted! Three spanners in size order, one hammer, four labels, zero nonsense. Nova did the sketch, so one spanner is pink and the hammer has googly eyes. Pip has noticed. Pip is choosing his battles.",
+      "notes": [
+        "Spanners: big, medium, small. In THAT order. - Pip",
+        "The hammer can see you now. You're welcome. - N",
+        "Delivered by Gull. Where is MY label? (G)"
+      ],
+      "design": {
+        "kind": "print",
+        "name": "A Place for Every Spanner",
+        "parts": [
+          {
+            "shape": "box",
+            "at": [
+              0,
+              0.06,
+              0
+            ],
+            "color": "#293241",
+            "size": [
+              2.1,
+              0.12,
+              0.9
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0,
+              0.97,
+              0
+            ],
+            "color": "#3d5a80",
+            "size": [
+              2,
+              1.72,
+              0.1
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0,
+              1.87,
+              0
+            ],
+            "color": "#ffd166",
+            "size": [
+              2.1,
+              0.1,
+              0.22
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.75,
+              1.5,
+              0.15
+            ],
+            "color": "#e0e1dd",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "radius": 0.04,
+            "height": 0.24
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.75,
+              0.36,
+              0.07
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.36,
+              0.15,
+              0.05
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              -0.25,
+              1.5,
+              0.15
+            ],
+            "color": "#e0e1dd",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "radius": 0.04,
+            "height": 0.24
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.25,
+              0.36,
+              0.07
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.36,
+              0.15,
+              0.05
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.25,
+              1.5,
+              0.15
+            ],
+            "color": "#e0e1dd",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "radius": 0.04,
+            "height": 0.24
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.25,
+              0.36,
+              0.07
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.36,
+              0.15,
+              0.05
+            ]
+          },
+          {
+            "shape": "cylinder",
+            "at": [
+              0.75,
+              1.5,
+              0.15
+            ],
+            "color": "#e0e1dd",
+            "rot": [
+              90,
+              0,
+              0
+            ],
+            "radius": 0.04,
+            "height": 0.24
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.75,
+              0.36,
+              0.07
+            ],
+            "color": "#f1faee",
+            "size": [
+              0.36,
+              0.15,
+              0.05
+            ]
+          },
+          {
+            "shape": "torus",
+            "at": [
+              -0.75,
+              1.47,
+              0.13
+            ],
+            "color": "#ffd166",
+            "radius": 0.11,
+            "tube": 0.04
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.75,
+              1.11,
+              0.13
+            ],
+            "color": "#ffd166",
+            "size": [
+              0.1,
+              0.5,
+              0.07
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.75,
+              0.84,
+              0.13
+            ],
+            "color": "#ffd166",
+            "size": [
+              0.26,
+              0.1,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.84,
+              0.74,
+              0.13
+            ],
+            "color": "#ffd166",
+            "size": [
+              0.08,
+              0.14,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.66,
+              0.74,
+              0.13
+            ],
+            "color": "#ffd166",
+            "size": [
+              0.08,
+              0.14,
+              0.08
+            ]
+          },
+          {
+            "shape": "torus",
+            "at": [
+              -0.25,
+              1.47,
+              0.13
+            ],
+            "color": "#ff4f8b",
+            "radius": 0.11,
+            "tube": 0.04
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.25,
+              1.17,
+              0.13
+            ],
+            "color": "#ff4f8b",
+            "size": [
+              0.1,
+              0.38,
+              0.07
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.25,
+              0.96,
+              0.13
+            ],
+            "color": "#ff4f8b",
+            "size": [
+              0.26,
+              0.1,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.34,
+              0.86,
+              0.13
+            ],
+            "color": "#ff4f8b",
+            "size": [
+              0.08,
+              0.14,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              -0.16,
+              0.86,
+              0.13
+            ],
+            "color": "#ff4f8b",
+            "size": [
+              0.08,
+              0.14,
+              0.08
+            ]
+          },
+          {
+            "shape": "torus",
+            "at": [
+              0.25,
+              1.47,
+              0.13
+            ],
+            "color": "#2a9d8f",
+            "radius": 0.11,
+            "tube": 0.04
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.25,
+              1.225,
+              0.13
+            ],
+            "color": "#2a9d8f",
+            "size": [
+              0.1,
+              0.27,
+              0.07
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.25,
+              1.07,
+              0.13
+            ],
+            "color": "#2a9d8f",
+            "size": [
+              0.26,
+              0.1,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.16,
+              0.97,
+              0.13
+            ],
+            "color": "#2a9d8f",
+            "size": [
+              0.08,
+              0.14,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.34,
+              0.97,
+              0.13
+            ],
+            "color": "#2a9d8f",
+            "size": [
+              0.08,
+              0.14,
+              0.08
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.75,
+              1.5,
+              0.14
+            ],
+            "color": "#e63946",
+            "size": [
+              0.42,
+              0.2,
+              0.16
+            ]
+          },
+          {
+            "shape": "box",
+            "at": [
+              0.75,
+              1.06,
+              0.14
+            ],
+            "color": "#e0a458",
+            "size": [
+              0.09,
+              0.72,
+              0.08
+            ]
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.64,
+              1.54,
+              0.23
+            ],
+            "color": "#ffffff",
+            "radius": 0.07
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.64,
+              1.53,
+              0.295
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.03
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.86,
+              1.54,
+              0.23
+            ],
+            "color": "#ffffff",
+            "radius": 0.07
+          },
+          {
+            "shape": "sphere",
+            "at": [
+              0.86,
+              1.53,
+              0.295
+            ],
+            "color": "#1d1d1d",
+            "radius": 0.03
+          }
+        ]
+      },
+      "tasks": [
+        {
+          "who": "nova",
+          "job": "sketch",
+          "at": "easel",
+          "activity": "Making tidiness look fabulous",
+          "lines": [
+            "It's a red carpet, but for spanners.",
+            "Pip said grey. I heard pink. Acoustics!",
+            "The hammer looked lonely, so I gave it a face.",
+            "My resolution? More. Just generally more."
+          ]
+        },
+        {
+          "who": "pip",
+          "job": "make",
+          "at": "printer",
+          "activity": "Printing order out of chaos",
+          "prep": "Putting the spanners in size order. Again.",
+          "lines": [
+            "Every spanner in its place. I may need a moment.",
+            "The hammer is looking at me.",
+            "Labelled. Even the label drawer has a label.",
+            "Smile measured at five millimetres. Rounding down."
+          ]
+        },
+        {
+          "who": "gull",
+          "job": "fetch",
+          "at": "sw",
+          "activity": "First delivery of the year. Historic.",
+          "lines": [
+            "First cargo of the year! Somebody write that down!",
+            "New year, same magnificent boat.",
+            "The snail is still on last year's delivery.",
+            "Is there a hook for me? I'd look superb on a hook."
+          ]
+        }
+      ],
+      "basedOn": null,
+      "sketcher": "Nova",
+      "plannedBy": "Claude",
+      "thoughts": {
+        "nova": [
+          "Pip has waited twelve days for this rack. I'd have staged a musical by day two.",
+          "A pink spanner tightens things exactly the same, but with flair.",
+          "If I borrow the hammer, its googly eyes will tell him. I've designed my own downfall."
+        ],
+        "pip": [
+          "Four hooks, four labels, four tools. I've checked the arithmetic twice, for pleasure.",
+          "The pink one is the medium one. I can live with that. It is correctly sized.",
+          "I've written to the printer to wish it a happy new year and an unclogged nozzle."
+        ],
+        "gull": [
+          "No rack without filament, no filament without ME. That's just engineering.",
+          "My new year's resolution is to be more humble than anyone has ever been.",
+          "Pip labels his tools. I sign my parcels. We're basically the same genius."
+        ]
+      },
+      "addition": null,
+      "grants": {
+        "who": "pip",
+        "id": "tool-rack",
+        "text": "A tool rack. Every spanner in its place. Labelled. I can dream."
+      },
+      "wishes": [],
+      "done": 30,
+      "needed": 30,
+      "credits": {
+        "nova": 13,
+        "gull": 6,
+        "pip": 11
+      },
+      "status": "finished",
+      "finishedAt": 1798889303220,
+      "report": "A Place for Every Spanner is finished! Nova drew the plans, Pip did the printing. The ships made 6 deliveries. It now stands in the Gallery.",
+      "aiReport": "New year, new rack, and a cliffhanger. Pip's long-held wish for a tool rack was granted on the first of January, and by the end of the day A Place for Every Spanner was a little over half made: 16 turns of 30. Some of the places are still pending.\n\nNova put in 10 turns, which explains why a tool rack has a red carpet mood, a pink spanner and a hammer with googly eyes. She says Pip asked for grey and the acoustics were bad. Pip managed 3 careful turns while the hammer watched. Sources put his smile at five millimetres. He has rounded it down.\n\nThe Gull made 3 deliveries, announced each as the first historic cargo of the year, and asked whether there might be a hook for him. There are four hooks. They are all labelled. None of the labels says Gull. He is being very humble about it, loudly.\n\nNo shame in an unfinished rack: it was a holiday, and even spanners deserve a lie-in. Meanwhile, Pip has been seen eyeing a drawer full of odd thread ends like someone who has tasted tidiness and wants more. Nova has been warned that some of it is beige."
     }
   ],
-  "seq": 26,
+  "seq": 27,
   "growth": [
     {
       "date": "2026-12-03",
